@@ -429,6 +429,39 @@
     </div>
   </div>
 </header>
+<script>/* Shared exam navigation. Each portal retains its existing origin and study records. */
+(() => {
+  if (document.querySelector('.pe-exam-switch')) return;
+  const rrb=!!document.getElementById('peHeader');
+  const header=document.querySelector('body > header');
+  if (!header) return;
+  const style=document.createElement('style');
+  style.textContent=`
+    .pe-exam-switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 2%;background:#203753;color:#ebf4ff;border-top:1px solid #ffffff20;font:600 13px/1.35 system-ui,sans-serif;box-sizing:border-box}
+    .pe-exam-switch .pe-exam-label{color:#d0dfef;letter-spacing:.02em;margin-right:4px}
+    .pe-exam-switch a,.pe-exam-switch .pe-exam-active{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:7px 14px;border-radius:8px;border:1px solid #ffffff45;text-decoration:none;color:#fff;background:#ffffff0c;box-sizing:border-box;font:inherit;white-space:normal;text-align:center}
+    .pe-exam-switch .pe-exam-active{background:#a4eddd;color:#102c37;border-color:#a4eddd;font-weight:750}
+    .pe-exam-switch a:hover{background:#ffffff22;border-color:#94bfe9}
+    .pe-exam-switch a:focus-visible{outline:3px solid #f5d187;outline-offset:2px}
+    body.dark .pe-exam-switch{background:#14243c}
+    body.focus .pe-exam-switch{display:none}
+    @media(max-width:550px){.pe-exam-switch{gap:6px;padding:8px 3%}.pe-exam-switch .pe-exam-label{flex-basis:100%;font-size:12px}.pe-exam-switch a,.pe-exam-switch .pe-exam-active{flex:1 1 100px;min-width:0;min-height:42px;padding:6px 8px}}
+    @media print{.pe-exam-switch{display:none!important}}
+  `;
+  document.head.append(style);
+  const nav=document.createElement('nav');
+  nav.className='pe-exam-switch';nav.setAttribute('aria-label','Choose exam portal');
+  const label=document.createElement('span');label.className='pe-exam-label';label.textContent='Exam portal';nav.append(label);
+  const portals=[['BPSC · General Studies','https://edutech.dipanshupriyadarshi.co.in/',false],['RRB JE · Civil Engineering','https://dipanshupriyadarshi.github.io/rrb-je-ce/',false],['Current','https://dipanshupriyadarshi.github.io/priyadarshi-current-affairs/',true]];
+  portals.forEach(([title,url,active])=>{
+    const el=document.createElement(active?'span':'a');el.textContent=title;
+    if(active){el.className='pe-exam-active';el.setAttribute('aria-current','page')}else{el.href=url;const arrow=document.createElement('span');arrow.textContent='→';arrow.setAttribute('aria-hidden','true');el.append(arrow)}
+    nav.append(el);
+  });
+  header.after(nav);
+})();
+
+</script>
 
 <main class="container">
   <!-- Exam Countdown & Daily Study Goal Widget -->
@@ -556,7 +589,7 @@
 
     <div class="heatmap-panel hidden" id="heatmapPanel">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:0.8rem;">
-        <strong id="heatmapSummary">🔥 Current Streak: 0 days • Today: 0 min</strong>
+        <label>Daily goal <input id="studyGoal" type="number" min="1" max="1440" style="width:5em" value="30"> min</label> <progress aria-label="Daily study progress" id="studyProgress" max="30" value="0"></progress> <strong id="heatmapSummary">🔥 Current Streak: 0 days • Today: 0 min</strong>
         <span style="color:var(--text-muted);font-size:0.74rem;">Last 84 days activity (Pomodoro, Mocks &amp; PDF Study)</span>
       </div>
       <div class="heatmap-grid" id="heatmapGrid"></div>
@@ -963,6 +996,9 @@
     return streak;
   }
 
+  const goalInput=document.getElementById('studyGoal');
+  try{goalInput.value=localStorage.getItem('pe.current.goal')||30}catch{}
+  goalInput.onchange=()=>{goalInput.value=Math.max(1,Math.min(1440,Math.round(+goalInput.value||30)));localStorage.setItem('pe.current.goal',goalInput.value);renderHeatmap()};
   function renderHeatmap() {
     const log = state.studyLog || {};
     const grid = document.getElementById("heatmapGrid");
@@ -981,6 +1017,7 @@
     grid.innerHTML = cells.join("");
     const st = calcStreak();
     const todayMin = log[todayKey()] || 0;
+    const progress=document.getElementById('studyProgress'); progress.max=+goalInput.value||30;progress.value=todayMin;
     document.getElementById("heatmapSummary").textContent = `🔥 Current Streak: ${st} day${st === 1 ? "" : "s"} • Today: ${todayMin} min • 84-Day Total: ${(totalMins / 60).toFixed(1)} hrs`;
   }
 
@@ -1087,7 +1124,7 @@
   function renderPills() {
     const years = [...new Set(QUIZZES.map(q => q.year))].sort((a, b) => b - a);
     const yearWrap = document.getElementById("yearPills");
-    yearWrap.innerHTML = ["All", ...years.map(String)].map(y => {
+    yearWrap.innerHTML = ["All", ...new Set(["2027", ...years.map(String)])].map(y => {
       const count = y === "All" ? QUIZZES.length : QUIZZES.filter(q => String(q.year) === y).length;
       return `<button class="pill year-pill ${activeYear === y ? 'active' : ''}" data-year="${y}">${y} (${count})</button>`;
     }).join("");
@@ -1203,11 +1240,25 @@
     currentViewerIndex = -1;
   }
 
+  document.getElementById('quizGrid').addEventListener('click',async e=>{
+    const btn=e.target.closest('[data-save-module]'); if(!btn)return;
+    const item=QUIZZES.find(q=>q.id===decodeURIComponent(btn.dataset.saveModule));
+    btn.disabled=true;btn.textContent='Saving…';
+    try {
+      if(!navigator.serviceWorker?.controller)throw Error('Reload once online to enable offline study.');
+      const cache=await caches.open('pe-current-modules');
+      const urls=[item.file,item.pdf].filter(Boolean).map(x=>new URL(x,location.href));
+      if(urls.some(u=>u.origin!==location.origin))throw Error('External PDFs require internet.');
+      await cache.addAll(urls.map(u=>u.href));
+      btn.textContent='Saved offline';
+    }catch(err){btn.textContent='Retry save';btn.disabled=false;alert(err.message)}
+  });
   function renderGrid() {
     currentFilteredList = getFilteredQuizzes();
     document.getElementById("visibleCount").textContent = currentFilteredList.length;
     const grid = document.getElementById("quizGrid");
     if (!currentFilteredList.length) {
+      if(activeYear==="2027" && !QUIZZES.some(q=>String(q.year)==="2027")){grid.innerHTML='<div class="empty-state">2027 modules will appear here when published.</div>';return;}
       grid.innerHTML = `<div class="empty-state"><h3>No matching modules found</h3><p>Try clearing your search or switch to <strong>Global All-PDF Content Search</strong> above.</p></div>`;
       return;
     }
@@ -1244,6 +1295,7 @@
           <div class="card-footer">
             ${item.pdf ? `<a class="btn-pdf" href="reader.html?id=${encId}" title="Open Built-in Annotated PDF Reader">📖 Read PDF</a>` : ''}
             ${item.file ? `<button class="btn-primary" onclick="openViewerById('${safeId}')">📝 Start Quiz</button>` : ''}
+            <button class="btn-secondary" data-save-module="${encId}">Save offline</button>
             ${item.pdf && item.file ? `<a class="btn-secondary" href="reader.html?id=${encId}&split=1" title="Open PDF & Quiz Side-by-Side">⚡ Split</a>` : ''}
             ${item.file ? `<a class="btn-secondary" href="mock.html?test=${encId}" title="Tracked Practice (Auto-saves Wrong & Skipped)">🎯</a>` : ''}
           </div>
@@ -1571,8 +1623,8 @@
     }
 
     // 1. Clear all localStorage keys for this website
-    try { localStorage.clear(); } catch (e) {}
-    try { sessionStorage.clear(); } catch (e) {}
+    try { [STATE_KEY,GIST_CFG_KEY,"pe.current.goal"].forEach(k=>localStorage.removeItem(k)); } catch (e) {}
+    
 
     // 2. Delete IndexedDB annotations database cleanly
     try {
@@ -1584,7 +1636,7 @@
     try {
       if ("caches" in window) {
         const keys = await caches.keys();
-        await Promise.all(keys.map(k => caches.delete(k)));
+        await Promise.all(keys.filter(k=>k==="pe-current-modules"||k==="priyadarshi-edutech-v7").map(k => caches.delete(k)));
       }
     } catch (e) {}
 
