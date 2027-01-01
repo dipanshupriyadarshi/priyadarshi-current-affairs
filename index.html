@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyadarshi Edutech Current Affairs Portal</title>
+<meta name="description" content="UPSC & BPSC Prelims Current Affairs Portal with 98+ Mock Tests, Random Mock Builder, Direct Wrong/Skip/Bookmarked Vault, Global All-PDF Search, Spaced Repetition, Study Streak & Built-in Annotated PDF Reader.">
+<meta property="og:title" content="Priyadarshi Edutech Current Affairs Portal">
+<meta property="og:description" content="UPSC & BPSC Prelims Portal — Quizzes, Random 150-Q Mock Builder, Wrong/Skip/Bookmarked Vault, Global PDF Search & Interactive PDF Annotator.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-hover: #172554;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --amber: #f59e0b;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --amber: #fbbf24;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    min-height: 100vh;
+  }
+
+  /* Top Navigation Bar */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 13px 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid var(--amber);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+  }
+  .topbar-inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand { display: flex; flex-direction: column; gap: 2px; }
+  .brand-title { display: flex; align-items: center; gap: 9px; font-size: 1.12rem; font-weight: 800; letter-spacing: 0.2px; }
+  .brand-badge { background: var(--amber); color: #0f172a; font-size: 0.7rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .brand-sub { font-size: 0.78rem; color: #94a3b8; }
+  .top-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .top-btn {
+    background: #1e293b; color: #f8fafc; border: 1px solid #334155;
+    padding: 6px 11px; border-radius: 999px; font-size: 0.79rem; font-weight: 600;
+    cursor: pointer; transition: all 0.18s; display: inline-flex; align-items: center; gap: 5px;
+    text-decoration: none; white-space: nowrap;
+  }
+  .top-btn:hover { background: #334155; border-color: var(--amber); }
+  .top-btn.highlight { background: #1d4ed8; border-color: #60a5fa; }
+  .top-btn.highlight:hover { background: #2563eb; }
+  .top-btn.pomo-running { background: #0f766e; border-color: #2dd4bf; }
+  .top-btn.reset-btn { background: #7f1d1d; border-color: #f87171; }
+  .top-btn.reset-btn:hover { background: #991b1b; }
+  .mini-count { background: rgba(255,255,255,0.22); padding: 1px 6px; border-radius: 999px; font-size: 0.71rem; }
+
+  .container { max-width: 1340px; margin: 0 auto; padding: 20px 18px 60px; }
+
+  /* Exam Countdown + Daily Goal Strip */
+  .goal-strip {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 13px 18px; margin-bottom: 16px; box-shadow: var(--shadow);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .countdown-box { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .days-badge {
+    background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff;
+    padding: 6px 13px; border-radius: 10px; font-size: 0.96rem; font-weight: 900;
+    letter-spacing: 0.3px; white-space: nowrap;
+  }
+  .daily-bars { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; flex: 1; justify-content: flex-end; }
+  .dg-item { min-width: 155px; display: flex; flex-direction: column; gap: 4px; font-size: 0.76rem; font-weight: 700; }
+  .dg-track { height: 7px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+  .dg-fill { height: 100%; background: var(--accent); border-radius: 999px; transition: width 0.3s; }
+  .dg-fill.mcq { background: var(--primary); }
+  .best-tag {
+    background: var(--success-bg); border: 1px solid var(--success); color: var(--success);
+    font-size: 0.7rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+  }
+
+  /* Continue Reading Banner */
+  .resume-banner {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #f8fafc; border: 1px solid #334155; border-left: 5px solid var(--amber);
+    border-radius: var(--radius); padding: 12px 17px; margin-bottom: 16px;
+    display: none; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    box-shadow: var(--shadow);
+  }
+  .resume-banner.show { display: flex; }
+
+  /* Due Today Spaced Repetition Banner */
+  .due-banner {
+    background: var(--warn-bg); border: 1.5px solid var(--amber);
+    border-radius: var(--radius); padding: 13px 17px; margin-bottom: 16px;
+    display: none; flex-direction: column; gap: 10px; box-shadow: var(--shadow);
+  }
+  .due-banner.show { display: flex; }
+  .due-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .due-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .due-chip {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 7px 11px; display: inline-flex; align-items: center; gap: 8px; font-size: 0.8rem;
+  }
+
+  /* Direct Wrong / Skip / Bookmarked Section */
+  .vault-section {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px 18px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .vault-sec-header {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;
+  }
+  .vault-sec-title { font-size: 0.96rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+  .vault-cards {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;
+  }
+  .vault-box {
+    background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 12px;
+    padding: 14px 15px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    text-decoration: none; color: inherit; transition: all 0.16s;
+  }
+  .vault-box:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .vault-box.wrong { border-left: 4px solid var(--danger); }
+  .vault-box.wrong:hover { border-color: var(--danger); background: var(--danger-bg); }
+  .vault-box.skipped { border-left: 4px solid var(--amber); }
+  .vault-box.skipped:hover { border-color: var(--amber); background: var(--warn-bg); }
+  .vault-box.bookmarked { border-left: 4px solid var(--primary); }
+  .vault-box.bookmarked:hover { border-color: var(--primary); background: var(--primary-light); }
+  .vb-left { display: flex; flex-direction: column; gap: 2px; }
+  .vb-title { font-size: 0.9rem; font-weight: 800; }
+  .vb-sub { font-size: 0.76rem; color: var(--text-muted); }
+  .vb-num { font-size: 1.6rem; font-weight: 900; min-width: 44px; text-align: right; }
+
+  /* Stats Dashboard */
+  .hero-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 13px; margin-bottom: 16px;
+  }
+  .stat-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; gap: 3px; text-decoration: none; color: inherit;
+  }
+  .stat-card.clickable:hover { border-color: var(--primary); }
+  .stat-label { font-size: 0.73rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .stat-value { font-size: 1.48rem; font-weight: 800; color: var(--primary); }
+  .stat-sub { font-size: 0.77rem; color: var(--text-muted); }
+
+  /* Progress + Streak Heatmap Panel */
+  .progress-wrap {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px 18px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  .progress-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; font-weight: 600; margin-bottom: 8px; flex-wrap: wrap; gap: 8px; }
+  .progress-track { width: 100%; height: 10px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+  .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 999px; transition: width 0.35s ease; }
+
+  .heatmap-panel {
+    margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .heatmap-grid {
+    display: grid; grid-template-columns: repeat(28, 1fr); gap: 4px; max-width: 720px;
+  }
+  .hm-cell {
+    aspect-ratio: 1; border-radius: 3px; background: var(--surface-2); border: 1px solid var(--border);
+  }
+  .hm-cell.l1 { background: #bbf7d0; border-color: #86efac; }
+  .hm-cell.l2 { background: #4ade80; border-color: #22c55e; }
+  .hm-cell.l3 { background: #16a34a; border-color: #15803d; }
+  .hm-cell.l4 { background: #14532d; border-color: #166534; }
+  [data-theme="dark"] .hm-cell.l1 { background: #064e3b; border-color: #065f46; }
+  [data-theme="dark"] .hm-cell.l2 { background: #047857; border-color: #059669; }
+  [data-theme="dark"] .hm-cell.l3 { background: #10b981; border-color: #34d399; }
+  [data-theme="dark"] .hm-cell.l4 { background: #6ee7b7; border-color: #a7f3d0; }
+
+  /* Filter & Global Search Panel */
+  .filter-panel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 18px; margin-bottom: 18px;
+    box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 13px;
+  }
+  .search-mode-tabs { display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+  .sm-tab {
+    padding: 7px 14px; border-radius: 9px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text-muted); font-size: 0.83rem; font-weight: 700; cursor: pointer;
+  }
+  .sm-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .sm-tab.pdf-tab.active { background: var(--accent); border-color: var(--accent); }
+
+  .search-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .search-input {
+    flex: 1; min-width: 240px; padding: 10px 14px; border-radius: 10px;
+    border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 0.92rem; outline: none;
+  }
+  .search-input:focus { border-color: var(--primary); }
+  .status-select {
+    padding: 10px 13px; border-radius: 10px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); font-size: 0.86rem; font-weight: 600; cursor: pointer;
+  }
+  .filter-group { display: flex; flex-direction: column; gap: 6px; }
+  .filter-label { font-size: 0.73rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .pill {
+    padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--text-muted); font-size: 0.79rem; font-weight: 600; cursor: pointer;
+  }
+  .pill:hover { border-color: var(--primary); color: var(--primary); }
+  .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .pill.year-pill.active { background: var(--accent); border-color: var(--accent); }
+
+  /* Global PDF Search Results */
+  .pdf-search-results { display: flex; flex-direction: column; gap: 12px; }
+  .pdf-hit-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 4px solid var(--accent); border-radius: 12px; padding: 15px 17px;
+    box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px;
+  }
+  .pdf-hit-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pdf-snippet {
+    font-size: 0.88rem; color: var(--text); background: var(--surface-2);
+    padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); line-height: 1.55;
+  }
+  .pdf-snippet mark { background: #fde047; color: #0f172a; padding: 0 3px; border-radius: 3px; font-weight: 700; }
+
+  .results-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 14px; font-size: 0.86rem; color: var(--text-muted); flex-wrap: wrap; gap: 8px;
+  }
+  .results-count strong { color: var(--text); }
+
+  /* Cards Grid */
+  .quiz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(345px, 1fr)); gap: 16px; }
+  .quiz-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 17px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 13px;
+    transition: transform 0.18s, border-color 0.18s;
+  }
+  .quiz-card:hover { transform: translateY(-2px); border-color: var(--primary); }
+  .quiz-card.completed { border-left: 4px solid var(--success); }
+
+  .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .card-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .test-num { background: var(--primary-light); color: var(--primary); font-size: 0.76rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .month-tag { background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted); font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  .due-tag { background: var(--warn-bg); border: 1px solid var(--amber); color: var(--warn); font-size: 0.7rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; }
+  .rev-pill {
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted);
+    font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; cursor: pointer;
+  }
+  .rev-pill.rev-1 { background: #eff6ff; color: #1d4ed8; border-color: #93c5fd; }
+  .rev-pill.rev-2 { background: #fffbeb; color: #b45309; border-color: #fcd34d; }
+  .rev-pill.rev-3 { background: var(--success-bg); color: var(--success); border-color: var(--success); }
+
+  .card-icons { display: flex; gap: 5px; }
+  .icon-btn {
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted);
+    width: 29px; height: 29px; border-radius: 8px; cursor: pointer; font-size: 0.88rem;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .icon-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .icon-btn.done-active { background: var(--success-bg); border-color: var(--success); color: var(--success); }
+  .icon-btn.bm-active { background: var(--warn-bg); border-color: var(--amber); color: #d97706; }
+
+  .card-title { font-size: 0.96rem; font-weight: 700; color: var(--text); line-height: 1.44; margin-top: 9px; }
+  .topic-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
+  .topic-chip { font-size: 0.71rem; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); color: var(--accent); border: 1px solid var(--border); }
+
+  .card-footer { display: flex; gap: 7px; padding-top: 10px; border-top: 1px solid var(--border); flex-wrap: wrap; }
+  .btn-pdf {
+    flex: 1.1; background: #0f766e; color: #fff; border: none; padding: 8px 10px; border-radius: 9px;
+    font-size: 0.81rem; font-weight: 700; cursor: pointer; text-align: center; text-decoration: none;
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  }
+  .btn-pdf:hover { background: #115e59; }
+  .btn-primary {
+    flex: 1.1; background: var(--primary); color: #fff; border: none; padding: 8px 10px; border-radius: 9px;
+    font-size: 0.81rem; font-weight: 700; cursor: pointer; text-align: center; text-decoration: none;
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-secondary {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    padding: 8px 10px; border-radius: 9px; font-size: 0.8rem; font-weight: 600;
+    cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+  }
+  .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+  .btn-danger {
+    background: var(--danger); color: #fff; border: none; padding: 10px 16px; border-radius: 9px;
+    font-size: 0.86rem; font-weight: 800; cursor: pointer;
+  }
+  .btn-danger:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  .empty-state {
+    grid-column: 1 / -1; text-align: center; padding: 48px 20px;
+    background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); color: var(--text-muted);
+  }
+
+  /* Focus Mode Quiz Modal */
+  .viewer-modal { position: fixed; inset: 0; z-index: 999; background: var(--bg); display: none; flex-direction: column; }
+  .viewer-modal.open { display: flex; }
+  .viewer-bar {
+    background: #0f172a; color: #f8fafc; padding: 10px 16px; border-bottom: 2px solid var(--amber);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+  .viewer-title { font-size: 0.9rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 42vw; }
+  .viewer-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .viewer-iframe { flex: 1; width: 100%; border: none; background: #fff; }
+
+  /* Center Modal (Pomodoro / Cloud Sync / Master Reset) */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.58); z-index: 1050;
+    display: none; align-items: center; justify-content: center; padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    width: min(560px, 96vw); max-height: 90vh; overflow-y: auto;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.35); padding: 20px 22px; display: flex; flex-direction: column; gap: 14px;
+  }
+  .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+  .modal-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .m-tab {
+    padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--text-muted); font-size: 0.8rem; font-weight: 700; cursor: pointer;
+  }
+  .m-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .m-tab.danger.active { background: var(--danger); border-color: var(--danger); }
+
+  .m-field { display: flex; flex-direction: column; gap: 5px; }
+  .m-field label { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; }
+  .m-field input {
+    padding: 9px 12px; border-radius: 8px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); font-size: 0.88rem; outline: none;
+  }
+  .m-field input:focus { border-color: var(--primary); }
+
+  .danger-zone {
+    background: var(--danger-bg); border: 1.5px solid var(--danger); border-radius: 12px;
+    padding: 14px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .pomo-big {
+    font-size: 3rem; font-weight: 900; text-align: center; color: var(--primary);
+    letter-spacing: 2px; font-variant-numeric: tabular-nums;
+  }
+
+  .hidden { display: none !important; }
+  footer {
+    text-align: center; padding: 24px 16px; color: var(--text-muted);
+    font-size: 0.84rem; border-top: 1px solid var(--border); margin-top: 40px;
+  }
+  @media (max-width: 640px) {
+    .quiz-grid { grid-template-columns: 1fr; }
+    .viewer-title { max-width: 85vw; }
+    .heatmap-grid { grid-template-columns: repeat(14, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">रुक जाना नहीं</span>
+        <span>Priyadarshi Edutech Current Affairs Portal</span>
+      </div>
+      <div class="brand-sub" id="brandSub">Loading modules, PDFs &amp; question bank...</div>
+    </div>
+    <div class="top-actions">
+      <a href="mock.html" class="top-btn highlight">⚡ Mock Builder</a>
+      <a href="rapid.html" class="top-btn" style="background:#0f766e;border-color:#2dd4bf;">🔥 Rapid-Fire</a>
+      <a href="notes.html" class="top-btn">🗒 My Notes</a>
+      <a href="mock.html?tab=vault" class="top-btn" style="background:#3b0764;border-color:#c084fc;">🎯 Vault <span class="mini-count" id="navVaultCount">0</span></a>
+      <a href="mock.html?tab=history" class="top-btn">📊 Analytics</a>
+      <button id="pomoTopBtn" class="top-btn" title="Study / Pomodoro Timer">⏱ <span id="pomoTopLabel">25:00</span></button>
+      <button id="cloudSyncTopBtn" class="top-btn" title="Cloud Sync (GitHub Gist) & Local Backup">☁ Sync</button>
+      <button id="masterResetTopBtn" class="top-btn reset-btn" title="Complete Website Master Reset">🧨 Reset</button>
+      <button id="installPwaBtn" class="top-btn" style="display:none;background:#0f766e;border-color:#2dd4bf;">📲 Install</button>
+      <button id="themeBtn" class="top-btn">🌙 Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Exam Countdown & Daily Study Goal Widget -->
+  <section class="goal-strip">
+    <div class="countdown-box">
+      <div class="days-badge" id="examDaysBadge">🎯 Set Exam Date</div>
+      <div>
+        <div id="examNameLabel" style="font-size:0.88rem;font-weight:800;">Target Prelims Exam</div>
+        <div id="examDateSub" style="font-size:0.74rem;color:var(--text-muted);">Click ⚙ Goal to set your target exam date &amp; daily quota</div>
+      </div>
+    </div>
+    <div class="daily-bars">
+      <div class="dg-item">
+        <div style="display:flex;justify-content:space-between;"><span>📖 PDFs Today</span><span id="dgPdfText">0 / 2</span></div>
+        <div class="dg-track"><div class="dg-fill" id="dgPdfFill" style="width:0%;"></div></div>
+      </div>
+      <div class="dg-item">
+        <div style="display:flex;justify-content:space-between;"><span>📝 MCQs Today</span><span id="dgMcqText">0 / 50</span></div>
+        <div class="dg-track"><div class="dg-fill mcq" id="dgMcqFill" style="width:0%;"></div></div>
+      </div>
+      <button id="editGoalBtn" class="btn-secondary" style="padding:6px 10px;font-size:0.77rem;">⚙ Goal</button>
+    </div>
+  </section>
+
+  <!-- Continue Reading Banner -->
+  <section class="resume-banner" id="resumeBanner">
+    <div>
+      <div style="font-size:0.72rem;text-transform:uppercase;color:#fbbf24;font-weight:800;letter-spacing:0.6px;">▶ Continue Reading</div>
+      <div id="resumeText" style="font-size:0.95rem;font-weight:700;margin-top:2px;"></div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <a id="resumeLink" href="#" class="top-btn highlight" style="border-radius:9px;">📖 Resume PDF →</a>
+      <button id="dismissResumeBtn" class="top-btn" style="border-radius:9px;padding:6px 10px;" title="Dismiss">✕</button>
+    </div>
+  </section>
+
+  <!-- Spaced Repetition: Due Today Queue (3 -> 7 -> 21 Days) -->
+  <section class="due-banner" id="dueBanner">
+    <div class="due-header">
+      <div>
+        <strong style="color:var(--warn);font-size:0.94rem;">🔔 Due for Spaced Repetition Today (<span id="dueCountText">0</span> tests)</strong>
+        <div style="font-size:0.78rem;color:var(--text-muted);">3 → 7 → 21 day memory cycle based on your last revision date</div>
+      </div>
+      <button id="toggleDueListBtn" class="btn-secondary" style="padding:5px 10px;font-size:0.78rem;">Hide</button>
+    </div>
+    <div class="due-list" id="dueList"></div>
+  </section>
+
+  <!-- DIRECT SECTION: WRONG / SKIPPED / BOOKMARKED VAULT -->
+  <section class="vault-section">
+    <div class="vault-sec-header">
+      <div class="vault-sec-title">🎯 Direct Revision Vault — Wrong, Skipped &amp; Bookmarked</div>
+      <div style="display:flex;gap:7px;flex-wrap:wrap;">
+        <a href="mock.html?weakest=1" class="btn-pdf" style="flex:0 0 auto;padding:6px 12px;font-size:0.79rem;">🩺 Fix Weakest Subject</a>
+        <a href="mock.html?retest=wrong_skipped" class="btn-primary" style="flex:0 0 auto;padding:6px 12px;font-size:0.79rem;">🔥 Re-Test Wrong + Skipped</a>
+        <a href="mock.html?tab=vault&sub=wrong" class="btn-secondary" style="padding:6px 11px;font-size:0.79rem;">🖨 Print A4</a>
+      </div>
+    </div>
+    <div class="vault-cards">
+      <a href="mock.html?tab=vault&sub=wrong" class="vault-box wrong">
+        <div class="vb-left">
+          <span class="vb-title" style="color:var(--danger);">📕 Wrong Questions</span>
+          <span class="vb-sub">Auto-collected from Mock Tests →</span>
+        </div>
+        <div class="vb-num" id="vaultWrongNum" style="color:var(--danger);">0</div>
+      </a>
+      <a href="mock.html?tab=vault&sub=skipped" class="vault-box skipped">
+        <div class="vb-left">
+          <span class="vb-title" style="color:var(--warn);">⏭ Skipped Questions</span>
+          <span class="vb-sub">Unattempted MCQs to conquer →</span>
+        </div>
+        <div class="vb-num" id="vaultSkippedNum" style="color:var(--warn);">0</div>
+      </a>
+      <a href="mock.html?tab=vault&sub=bookmarked" class="vault-box bookmarked">
+        <div class="vb-left">
+          <span class="vb-title" style="color:var(--primary);">★ Bookmarked Vault</span>
+          <span class="vb-sub" id="vaultBmSub">Saved MCQs • 0 modules • 0 PDF pages →</span>
+        </div>
+        <div class="vb-num" id="vaultBmNum" style="color:var(--primary);">0</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Stats Dashboard -->
+  <section class="hero-grid">
+    <div class="stat-card">
+      <div class="stat-label">Tests &amp; PDFs</div>
+      <div class="stat-value" id="statTotalTests">0</div>
+      <div class="stat-sub" id="statCoverage">All Years Linked</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Question Bank</div>
+      <div class="stat-value" id="statTotalQuestions">0</div>
+      <div class="stat-sub" id="statTotalPages">PDF Pages Searchable</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Completed</div>
+      <div class="stat-value" id="statCompleted">0</div>
+      <div class="stat-sub" id="statCompletedPct">0% revised</div>
+    </div>
+    <a href="mock.html?tab=history" class="stat-card clickable">
+      <div class="stat-label">Mocks &amp; Streak</div>
+      <div class="stat-value" id="statStreak" style="color:var(--success);">0🔥</div>
+      <div class="stat-sub" id="statMocksSub">0 custom mocks • 0m today</div>
+    </a>
+    <div class="stat-card">
+      <div class="stat-label">Flashcards &amp; Rev 2+</div>
+      <div class="stat-value" id="statFlashcards">0</div>
+      <div class="stat-sub" id="statMultiRevSub">0 tests at Rev 2+</div>
+    </div>
+  </section>
+
+  <!-- Progress Bar + Collapsible 84-Day Streak Heatmap -->
+  <section class="progress-wrap">
+    <div class="progress-header">
+      <span>Overall Preparation Progress</span>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span id="progressText">0 / 0 Tests Completed (0%)</span>
+        <button id="toggleHeatmapBtn" class="btn-secondary" style="padding:4px 9px;font-size:0.75rem;">🟩 Study Streak Heatmap</button>
+      </div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="heatmap-panel hidden" id="heatmapPanel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:0.8rem;">
+        <strong id="heatmapSummary">🔥 Current Streak: 0 days • Today: 0 min</strong>
+        <span style="color:var(--text-muted);font-size:0.74rem;">Last 84 days activity (Pomodoro, Mocks &amp; PDF Study)</span>
+      </div>
+      <div class="heatmap-grid" id="heatmapGrid"></div>
+    </div>
+  </section>
+
+  <!-- Unified Search & Filters Panel -->
+  <section class="filter-panel">
+    <div class="search-mode-tabs">
+      <button class="sm-tab active" id="modeModulesTab">📋 Browse &amp; Filter Modules</button>
+      <button class="sm-tab pdf-tab" id="modePdfSearchTab">🔍 Global All-PDF Content Search</button>
+    </div>
+
+    <div id="moduleFiltersWrap" style="display:flex;flex-direction:column;gap:13px;">
+      <div class="search-row">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search by Year, Test number, topic, keyword (e.g. Budget, Ramsar, Bihar, BRICS, Map, 45)...">
+        <select id="statusFilter" class="status-select">
+          <option value="all">Status: All</option>
+          <option value="pending">Pending Only</option>
+          <option value="completed">Completed Only</option>
+          <option value="due-today">🔔 Due for Revision Today</option>
+          <option value="due-rev">Needs Revision (Rev 0–1)</option>
+          <option value="bookmarked">★ Bookmarked Modules</option>
+        </select>
+        <select id="sortOrder" class="status-select">
+          <option value="default">Sort: Year (Newest) • Test ↑</option>
+          <option value="test-desc">Sort: Test Number ↓</option>
+          <option value="year-asc">Sort: Year (Oldest) • Test ↑</option>
+        </select>
+        <button id="clearFiltersBtn" class="btn-secondary">Reset</button>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label">Filter by Year</div>
+        <div class="pill-row" id="yearPills"></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label">Filter by Month</div>
+        <div class="pill-row" id="monthPills"></div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label">Filter by Subject / Theme</div>
+        <div class="pill-row" id="topicPills"></div>
+      </div>
+    </div>
+
+    <div id="globalPdfSearchWrap" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div class="search-row">
+        <input type="text" id="globalPdfInput" class="search-input" placeholder="Search inside ALL PDF pages (e.g. Saat Nischay, Ramsar, 16th Finance, Artemis, Nitish Setu, BRICS)...">
+        <select id="globalPdfYear" class="status-select"><option value="All">All Years</option></select>
+        <button id="clearGlobalPdfBtn" class="btn-secondary">Clear</button>
+      </div>
+      <div id="globalPdfStatus" style="font-size:0.84rem;color:var(--text-muted);">Type at least 2 characters to search across every page of all indexed PDFs.</div>
+    </div>
+  </section>
+
+  <section id="globalPdfResults" class="pdf-search-results hidden"></section>
+
+  <div id="modulesSection">
+    <div class="results-bar">
+      <div class="results-count">Showing <strong id="visibleCount">0</strong> of <strong id="totalCountText">0</strong> modules</div>
+      <div>Click <strong>Read PDF</strong> for Annotator + Audio TTS, <strong>Start Quiz</strong> for Focus Mode, or <strong>⚡ Split</strong> for PDF + Quiz side-by-side.</div>
+    </div>
+    <section class="quiz-grid" id="quizGrid"></section>
+  </div>
+</main>
+
+<!-- Focus Mode Quiz Modal -->
+<div class="viewer-modal" id="viewerModal">
+  <div class="viewer-bar">
+    <div class="viewer-controls">
+      <button id="closeViewerBtn" class="top-btn">← Back to Portal</button>
+      <span class="viewer-title" id="viewerTitle">Test</span>
+    </div>
+    <div class="viewer-controls">
+      <a id="viewerOpenPdfBtn" href="#" class="top-btn" style="background:#0f766e;border-color:#2dd4bf;">📖 Open PDF Reader</a>
+      <a id="viewerTrackedBtn" href="#" class="top-btn highlight" title="Open in Tracked Mode to record Wrong/Skip Vault & Score">📊 Tracked Mode</a>
+      <button id="prevTestBtn" class="top-btn">◀ Prev</button>
+      <button id="nextTestBtn" class="top-btn">Next ▶</button>
+      <button id="viewerDoneBtn" class="top-btn">✓ Mark Done</button>
+      <a id="viewerOpenTab" href="#" target="_blank" rel="noopener" class="top-btn">↗ Full Tab</a>
+    </div>
+  </div>
+  <iframe id="viewerIframe" class="viewer-iframe" title="Quiz Viewer"></iframe>
+</div>
+
+<!-- Unified Utility Modal: Pomodoro Timer | Cloud Sync & Local Backup | Complete Website Master Reset -->
+<div class="modal-backdrop" id="utilModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-tabs">
+        <button class="m-tab active" data-mtab="pomo">⏱ Timer</button>
+        <button class="m-tab" data-mtab="goal">🎯 Exam &amp; Goal</button>
+        <button class="m-tab" data-mtab="sync">☁ Cloud Sync</button>
+        <button class="m-tab danger" data-mtab="reset">🧨 Master Reset</button>
+      </div>
+      <button id="closeUtilModalBtn" class="btn-secondary" style="padding:4px 10px;">✕</button>
+    </div>
+
+    <!-- Modal Tab 1: Pomodoro Timer -->
+    <div id="mtabPomo" style="display:flex;flex-direction:column;gap:14px;">
+      <div class="pomo-big" id="pomoModalDisplay">25:00</div>
+      <div class="pill-row" style="justify-content:center;">
+        <button class="pill active" data-pmin="25">25 min Focus</button>
+        <button class="pill" data-pmin="50">50 min Deep Study</button>
+        <button class="pill" data-pmin="10">10 min Break</button>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:center;">
+        <button id="pomoStartPauseBtn" class="btn-primary" style="flex:0 0 auto;padding:10px 24px;">▶ Start Focus</button>
+        <button id="pomoResetBtn" class="btn-secondary">↺ Reset</button>
+      </div>
+      <div id="pomoTodayInfo" style="text-align:center;font-size:0.82rem;color:var(--text-muted);">Completed focus minutes automatically log to your Daily Study Streak!</div>
+    </div>
+
+    <!-- Modal Tab: Target Exam Countdown & Daily Study Goals -->
+    <div id="mtabGoal" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div class="m-field">
+        <label>Target Exam Name</label>
+        <input type="text" id="goalExamNameIn" placeholder="e.g. 72nd BPSC Prelims / UPSC CSE Prelims">
+      </div>
+      <div class="m-field">
+        <label>Target Exam Date</label>
+        <input type="date" id="goalExamDateIn">
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <div class="m-field">
+          <label>Daily PDFs Target</label>
+          <input type="number" id="goalPdfsIn" min="1" max="50" value="2">
+        </div>
+        <div class="m-field">
+          <label>Daily MCQs Target</label>
+          <input type="number" id="goalMcqsIn" min="5" max="500" value="50">
+        </div>
+      </div>
+      <button id="saveGoalBtn" class="btn-primary" style="justify-content:center;">✓ Save Exam Countdown &amp; Daily Goals</button>
+    </div>
+
+    <!-- Modal Tab 2: Free Cloud Sync (GitHub Gist) & Local JSON Backup -->
+    <div id="mtabSync" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:12px;">
+        <strong style="font-size:0.86rem;">💾 Local File Backup &amp; Restore (Recommended)</strong>
+        <p style="font-size:0.78rem;color:var(--text-muted);margin:4px 0 10px;">Exports Progress, Wrong/Skipped/Bookmarked Vault, Mock History, Flashcards, Study Streak &amp; all PDF Annotations in one JSON file.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="exportBtn" class="btn-primary" style="flex:0 0 auto;padding:8px 14px;">⬇ Download Full Backup JSON</button>
+          <button id="importBtn" class="btn-secondary">⬆ Restore Backup JSON</button>
+          <input type="file" id="importFile" accept=".json" style="display:none;">
+        </div>
+      </div>
+
+      <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:10px;">
+        <div>
+          <strong style="font-size:0.86rem;">☁ Free PC ↔ Mobile Cloud Sync (Private GitHub Gist)</strong>
+          <p style="font-size:0.76rem;color:var(--text-muted);margin-top:3px;">Create a GitHub Personal Access Token (classic) with <code>gist</code> scope only. Leave Gist ID blank on first Push — it auto-creates a private Gist for you.</p>
+        </div>
+        <div class="m-field">
+          <label>GitHub Personal Access Token (stored only in this browser)</label>
+          <input type="password" id="gistTokenInput" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx">
+        </div>
+        <div class="m-field">
+          <label>Private Gist ID (auto-filled on first Push; paste same ID on Phone)</label>
+          <input type="text" id="gistIdInput" placeholder="Leave blank to create new private Gist">
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="gistPushBtn" class="btn-primary" style="flex:1;">⬆ Push to Cloud</button>
+          <button id="gistPullBtn" class="btn-secondary" style="flex:1;justify-content:center;">⬇ Pull from Cloud</button>
+        </div>
+        <div id="gistStatusText" style="font-size:0.78rem;color:var(--text-muted);">Ready to sync.</div>
+      </div>
+    </div>
+
+    <!-- Modal Tab 3: Complete Website Master Reset -->
+    <div id="mtabReset" class="hidden" style="display:flex;flex-direction:column;gap:12px;">
+      <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px;">
+        <strong style="font-size:0.86rem;">🧹 Quick Partial Resets (Selective)</strong>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <button id="resetProgressOnlyBtn" class="btn-secondary" style="font-size:0.78rem;">Reset Quiz &amp; Vault Only</button>
+          <button id="resetAnnotsOnlyBtn" class="btn-secondary" style="font-size:0.78rem;">Reset PDF Annotations Only</button>
+          <button id="resetStreakOnlyBtn" class="btn-secondary" style="font-size:0.78rem;">Reset Streak &amp; History Only</button>
+        </div>
+      </div>
+
+      <div class="danger-zone">
+        <strong style="color:var(--danger);font-size:0.95rem;">🧨 Complete Website Master Reset (Factory Wipe)</strong>
+        <p style="font-size:0.8rem;line-height:1.5;">
+          This permanently clears <strong>ALL user data</strong> stored on this browser for this website:
+          Completed Tests, Revision Rounds, Wrong / Skipped / Bookmarked Vault, Mock Score History, Flashcards, Study Streak, Cloud Sync Token, <strong>all 98 PDFs' Highlights / Drawings / Notes / Images (IndexedDB)</strong>, and PWA Caches.
+          <br><em>(Your original 98 HTML quizzes and 98 clean PDFs remain completely untouched.)</em>
+        </p>
+        <label style="display:flex;align-items:center;gap:7px;font-size:0.8rem;font-weight:600;cursor:pointer;">
+          <input type="checkbox" id="resetAutoBackupChk" checked> Download safety backup JSON automatically before wiping
+        </label>
+        <div class="m-field">
+          <label style="color:var(--danger);">Type RESET below to unlock Master Reset</label>
+          <input type="text" id="masterResetConfirmInput" placeholder="Type RESET here...">
+        </div>
+        <button id="executeMasterResetBtn" class="btn-danger" disabled>🧨 WIPE EVERYTHING &amp; RESET WEBSITE</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Priyadarshi Edutech Current Affairs Portal</strong> &bull; रुक जाना नहीं &bull; Quizzes, Mock Builder, Direct Wrong/Skip/Bookmarked Vault, Spaced Repetition &amp; Annotated PDF Reader
+</footer>
+
+<script src="quizzes-data.js"></script>
+<script>
+  const MONTH_ORDER = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const STATE_KEY = "priyadarshi_edutech_v3";
+  const GIST_CFG_KEY = "priyadarshi_gist_cfg_v6";
+  const IDB_NAME = "PriyadarshiEdutechAnnotationsV3";
+  const IDB_STORE = "pdfs";
+
+  let QUIZZES = [];
+  let currentFilteredList = [];
+  let currentViewerIndex = -1;
+  let pdfIndexLoaded = false;
+  let pdfIndexLoading = false;
+
+  let activeYear = "All";
+  let activeMonth = "All";
+  let activeTopic = "All";
+  let activeStatus = "all";
+  let sortMode = "default";
+  let searchQuery = "";
+
+  let state = {
+    completed: [],
+    revisions: {},
+    lastRevisedAt: {},
+    bookmarked: [],
+    flashcards: [],
+    mistakes: {},
+    skipped: {},
+    qBookmarks: [],
+    attempted: [],
+    mockHistory: [],
+    pdfBookmarks: {},
+    studyLog: {},
+    dailyStats: {},
+    testBestScores: {},
+    examGoal: { name: "72nd BPSC / UPSC Prelims", date: "", dailyPdfs: 2, dailyMcqs: 50 },
+    lastRead: null,
+    theme: "light"
+  };
+
+  function todayKey(d = new Date()) {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  function logStudyMinutes(mins) {
+    if (!state.studyLog || typeof state.studyLog !== "object") state.studyLog = {};
+    const k = todayKey();
+    state.studyLog[k] = (state.studyLog[k] || 0) + Math.max(1, Math.round(mins));
+  }
+
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STATE_KEY));
+      if (saved) {
+        state = {
+          ...state, ...saved,
+          completed: Array.isArray(saved.completed) ? saved.completed : [],
+          revisions: saved.revisions && typeof saved.revisions === "object" ? saved.revisions : {},
+          lastRevisedAt: saved.lastRevisedAt && typeof saved.lastRevisedAt === "object" ? saved.lastRevisedAt : {},
+          bookmarked: Array.isArray(saved.bookmarked) ? saved.bookmarked : [],
+          flashcards: Array.isArray(saved.flashcards) ? saved.flashcards : [],
+          mistakes: saved.mistakes && typeof saved.mistakes === "object" ? saved.mistakes : {},
+          skipped: saved.skipped && typeof saved.skipped === "object" ? saved.skipped : {},
+          qBookmarks: Array.isArray(saved.qBookmarks) ? saved.qBookmarks : [],
+          attempted: Array.isArray(saved.attempted) ? saved.attempted : [],
+          mockHistory: Array.isArray(saved.mockHistory) ? saved.mockHistory : [],
+          pdfBookmarks: saved.pdfBookmarks && typeof saved.pdfBookmarks === "object" ? saved.pdfBookmarks : {},
+          studyLog: saved.studyLog && typeof saved.studyLog === "object" ? saved.studyLog : {},
+          dailyStats: saved.dailyStats && typeof saved.dailyStats === "object" ? saved.dailyStats : {},
+          testBestScores: saved.testBestScores && typeof saved.testBestScores === "object" ? saved.testBestScores : {},
+          examGoal: saved.examGoal && typeof saved.examGoal === "object" ? { name: "72nd BPSC / UPSC Prelims", date: "", dailyPdfs: 2, dailyMcqs: 50, ...saved.examGoal } : state.examGoal,
+          theme: saved.theme === "dark" ? "dark" : "light"
+        };
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+    updateStats();
+  }
+
+  // IndexedDB Helpers
+  function openDB() {
+    return new Promise((resolve, reject) => {
+      const req = indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = (e) => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE, { keyPath: "quizId" });
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+  }
+  async function idbGetAll() {
+    try {
+      const db = await openDB();
+      return await new Promise((res, rej) => {
+        const req = db.transaction(IDB_STORE, "readonly").objectStore(IDB_STORE).getAll();
+        req.onsuccess = () => res(req.result || []);
+        req.onerror = () => rej(req.error);
+      });
+    } catch (e) { return []; }
+  }
+  async function idbBulkPut(records) {
+    const db = await openDB();
+    return new Promise((res, rej) => {
+      const tx = db.transaction(IDB_STORE, "readwrite");
+      const st = tx.objectStore(IDB_STORE);
+      records.forEach(r => { if (r && r.quizId) st.put(r); });
+      tx.oncomplete = () => res();
+      tx.onerror = () => rej(tx.error);
+    });
+  }
+  async function idbClearAll() {
+    try {
+      const db = await openDB();
+      await new Promise((res, rej) => {
+        const tx = db.transaction(IDB_STORE, "readwrite");
+        tx.objectStore(IDB_STORE).clear();
+        tx.oncomplete = () => res();
+        tx.onerror = () => rej(tx.error);
+      });
+    } catch (e) {}
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀ Light" : "🌙 Dark";
+  }
+
+  function parseMonthSortKey(mStr) {
+    const parts = mStr.split(" ");
+    const mIdx = MONTH_ORDER.indexOf(parts[0]);
+    const yr = parseInt(parts[1], 10) || 0;
+    return yr * 100 + (mIdx >= 0 ? mIdx : 99);
+  }
+
+  // Spaced Repetition (3 -> 7 -> 21 days)
+  function isItemDueToday(id) {
+    const rev = state.revisions[id] || 0;
+    const lastTs = state.lastRevisedAt && state.lastRevisedAt[id];
+    if (rev <= 0 || !lastTs) return false;
+    const intervalDays = rev === 1 ? 3 : (rev === 2 ? 7 : 21);
+    const daysElapsed = (Date.now() - lastTs) / (1000 * 60 * 60 * 24);
+    return daysElapsed >= intervalDays;
+  }
+
+  function getDueItems() {
+    return QUIZZES.filter(q => isItemDueToday(q.id));
+  }
+
+  function markRevisedToday(id) {
+    const cur = state.revisions[id] || 0;
+    state.revisions[id] = Math.min(3, cur + 1);
+    state.lastRevisedAt[id] = Date.now();
+    if (!state.completed.includes(id)) state.completed.push(id);
+    logStudyMinutes(5);
+    saveState();
+    renderGrid();
+  }
+
+  function renderDueBanner() {
+    const due = getDueItems();
+    const banner = document.getElementById("dueBanner");
+    document.getElementById("dueCountText").textContent = due.length;
+    if (!due.length) {
+      banner.classList.remove("show");
+      return;
+    }
+    banner.classList.add("show");
+    document.getElementById("dueList").innerHTML = due.slice(0, 12).map(q => {
+      const safeId = q.id.replace(/'/g, "\\'");
+      const encId = encodeURIComponent(q.id);
+      return `
+        <div class="due-chip">
+          <strong>${q.code}</strong>
+          <span style="color:var(--text-muted);">(Rev ${state.revisions[q.id] || 1})</span>
+          ${q.pdf ? `<a href="reader.html?id=${encId}" class="btn-secondary" style="padding:3px 7px;font-size:0.73rem;">📖 PDF</a>` : ""}
+          <button class="btn-secondary" style="padding:3px 7px;font-size:0.73rem;color:var(--success);" onclick="markRevisedToday('${safeId}')">✓ Done</button>
+        </div>`;
+    }).join("") + (due.length > 12 ? `<span style="font-size:0.78rem;color:var(--text-muted);align-self:center;">+${due.length - 12} more due</span>` : "");
+  }
+
+  // Daily Study Streak & 84-Day Heatmap
+  function calcStreak() {
+    const log = state.studyLog || {};
+    let streak = 0;
+    const d = new Date();
+    // If today has activity, start from today; else allow yesterday to keep streak alive
+    if (!log[todayKey(d)]) d.setDate(d.getDate() - 1);
+    while (log[todayKey(d)] > 0) {
+      streak++;
+      d.setDate(d.getDate() - 1);
+    }
+    return streak;
+  }
+
+  function renderHeatmap() {
+    const log = state.studyLog || {};
+    const grid = document.getElementById("heatmapGrid");
+    const cells = [];
+    let totalMins = 0;
+    const today = new Date();
+    for (let i = 83; i >= 0; i--) {
+      const d = new Date(today);
+      d.setDate(today.getDate() - i);
+      const k = todayKey(d);
+      const mins = log[k] || 0;
+      totalMins += mins;
+      const lvl = mins >= 90 ? "l4" : (mins >= 45 ? "l3" : (mins >= 15 ? "l2" : (mins > 0 ? "l1" : "")));
+      cells.push(`<div class="hm-cell ${lvl}" title="${k}: ${mins} min studied"></div>`);
+    }
+    grid.innerHTML = cells.join("");
+    const st = calcStreak();
+    const todayMin = log[todayKey()] || 0;
+    document.getElementById("heatmapSummary").textContent = `🔥 Current Streak: ${st} day${st === 1 ? "" : "s"} • Today: ${todayMin} min • 84-Day Total: ${(totalMins / 60).toFixed(1)} hrs`;
+  }
+
+  function renderResumeBanner() {
+    const banner = document.getElementById("resumeBanner");
+    if (state.lastRead && state.lastRead.id) {
+      document.getElementById("resumeText").textContent = `${state.lastRead.code || state.lastRead.id} — ${state.lastRead.title || ""} (Page ${state.lastRead.page || 1})`;
+      document.getElementById("resumeLink").href = `reader.html?id=${encodeURIComponent(state.lastRead.id)}&page=${state.lastRead.page || 1}`;
+      banner.classList.add("show");
+    } else {
+      banner.classList.remove("show");
+    }
+  }
+
+  function updateStats() {
+    const totalTests = QUIZZES.length;
+    const totalQs = QUIZZES.reduce((a, q) => a + (q.questions || 0), 0);
+    const totalPdfs = QUIZZES.filter(q => q.pdf).length;
+    const totalPages = QUIZZES.reduce((a, q) => a + (q.pdfPages || 0), 0);
+
+    const validIds = new Set(QUIZZES.map(q => q.id));
+    const done = state.completed.filter(id => validIds.has(id)).length;
+    const multiRev = Object.entries(state.revisions).filter(([id, c]) => validIds.has(id) && c >= 2).length;
+    const pct = totalTests > 0 ? Math.round((done / totalTests) * 100) : 0;
+
+    const wCount = Object.keys(state.mistakes || {}).length;
+    const sCount = Object.keys(state.skipped || {}).length;
+    const bqCount = (state.qBookmarks || []).length;
+    const modBmCount = state.bookmarked.filter(id => validIds.has(id)).length;
+    const pdfStarCount = Object.values(state.pdfBookmarks || {}).reduce((a, arr) => a + (Array.isArray(arr) ? arr.length : 0), 0);
+    const uniqueVault = new Set([...Object.keys(state.mistakes || {}), ...Object.keys(state.skipped || {}), ...(state.qBookmarks || [])]).size;
+
+    const years = [...new Set(QUIZZES.map(q => q.year))].sort((a, b) => a - b);
+    const yearRange = years.length > 1 ? `${years[0]} – ${years[years.length - 1]}` : (years[0] ? `${years[0]} Complete` : "Ready");
+
+    document.getElementById("navVaultCount").textContent = uniqueVault;
+    document.getElementById("vaultWrongNum").textContent = wCount;
+    document.getElementById("vaultSkippedNum").textContent = sCount;
+    document.getElementById("vaultBmNum").textContent = bqCount;
+    document.getElementById("vaultBmSub").textContent = `${bqCount} MCQs • ${modBmCount} modules • ${pdfStarCount} PDF pages →`;
+
+    document.getElementById("statTotalTests").textContent = `${totalTests}`;
+    document.getElementById("statCoverage").textContent = `${totalPdfs} PDFs linked • ${yearRange}`;
+    document.getElementById("statTotalQuestions").textContent = totalQs.toLocaleString();
+    document.getElementById("statTotalPages").textContent = totalPages ? `${totalPages} searchable PDF pages` : "UPSC & BPSC Prelims";
+    document.getElementById("statCompleted").textContent = done;
+    document.getElementById("statCompletedPct").textContent = `${pct}% revised`;
+
+    const st = calcStreak();
+    const todayMin = (state.studyLog || {})[todayKey()] || 0;
+    document.getElementById("statStreak").textContent = `${st}🔥`;
+    document.getElementById("statMocksSub").textContent = `${(state.mockHistory || []).length} mocks • ${todayMin}m today →`;
+
+    document.getElementById("statFlashcards").textContent = state.flashcards.length;
+    document.getElementById("statMultiRevSub").textContent = `${multiRev} tests at Rev 2+`;
+    document.getElementById("brandSub").textContent = `UPSC & BPSC Prelims • ${totalTests} Quizzes (${totalQs.toLocaleString()} MCQs) + ${totalPdfs} Annotated PDFs (${yearRange})`;
+    document.getElementById("progressText").textContent = `${done} / ${totalTests} Tests Completed (${pct}%)`;
+    document.getElementById("progressFill").style.width = `${pct}%`;
+    document.getElementById("totalCountText").textContent = totalTests;
+
+    renderGoalStrip();
+    renderResumeBanner();
+    renderDueBanner();
+    renderHeatmap();
+  }
+
+  function renderGoalStrip() {
+    const g = state.examGoal || { name: "Target Prelims Exam", date: "", dailyPdfs: 2, dailyMcqs: 50 };
+    document.getElementById("examNameLabel").textContent = g.name || "Target Prelims Exam";
+    const badge = document.getElementById("examDaysBadge");
+    const sub = document.getElementById("examDateSub");
+    if (g.date) {
+      const target = new Date(g.date + "T00:00:00");
+      const now = new Date();
+      now.setHours(0, 0, 0, 0);
+      const diffDays = Math.ceil((target - now) / (1000 * 60 * 60 * 24));
+      if (diffDays > 0) {
+        badge.textContent = `⏳ ${diffDays} Days Left`;
+        sub.textContent = `Target Date: ${target.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" })}`;
+      } else if (diffDays === 0) {
+        badge.textContent = "🔥 EXAM DAY!";
+        sub.textContent = "All the best — stay calm & trust your preparation!";
+      } else {
+        badge.textContent = "✅ Target Passed";
+        sub.textContent = `Update your next exam date via ⚙ Goal`;
+      }
+    } else {
+      badge.textContent = "🎯 Set Exam Date";
+      sub.textContent = "Click ⚙ Goal to set countdown & daily quota";
+    }
+
+    const ds = (state.dailyStats && state.dailyStats[todayKey()]) || { pdfs: [], mcqs: 0 };
+    const pdfDone = Array.isArray(ds.pdfs) ? ds.pdfs.length : 0;
+    const mcqDone = ds.mcqs || 0;
+    const pdfTarget = Math.max(1, Number(g.dailyPdfs) || 2);
+    const mcqTarget = Math.max(1, Number(g.dailyMcqs) || 50);
+
+    document.getElementById("dgPdfText").textContent = `${pdfDone} / ${pdfTarget}`;
+    document.getElementById("dgPdfFill").style.width = `${Math.min(100, Math.round((pdfDone / pdfTarget) * 100))}%`;
+    document.getElementById("dgMcqText").textContent = `${mcqDone} / ${mcqTarget}`;
+    document.getElementById("dgMcqFill").style.width = `${Math.min(100, Math.round((mcqDone / mcqTarget) * 100))}%`;
+  }
+
+  function renderPills() {
+    const years = [...new Set(QUIZZES.map(q => q.year))].sort((a, b) => b - a);
+    const yearWrap = document.getElementById("yearPills");
+    yearWrap.innerHTML = ["All", ...years.map(String)].map(y => {
+      const count = y === "All" ? QUIZZES.length : QUIZZES.filter(q => String(q.year) === y).length;
+      return `<button class="pill year-pill ${activeYear === y ? 'active' : ''}" data-year="${y}">${y} (${count})</button>`;
+    }).join("");
+    yearWrap.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => { activeYear = btn.dataset.year; activeMonth = "All"; renderPills(); renderGrid(); });
+    });
+
+    document.getElementById("globalPdfYear").innerHTML = `<option value="All">All Years</option>` + years.map(y => `<option value="${y}">${y}</option>`).join("");
+
+    const yearPool = activeYear === "All" ? QUIZZES : QUIZZES.filter(q => String(q.year) === activeYear);
+    const uniqueMonths = [...new Set(yearPool.map(q => q.month))].sort((a, b) => parseMonthSortKey(a) - parseMonthSortKey(b));
+    if (activeMonth !== "All" && !uniqueMonths.includes(activeMonth)) activeMonth = "All";
+    const monthWrap = document.getElementById("monthPills");
+    monthWrap.innerHTML = ["All", ...uniqueMonths].map(m => {
+      const count = m === "All" ? yearPool.length : yearPool.filter(q => q.month === m).length;
+      return `<button class="pill ${activeMonth === m ? 'active' : ''}" data-month="${m}">${m} (${count})</button>`;
+    }).join("");
+    monthWrap.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => { activeMonth = btn.dataset.month; renderPills(); renderGrid(); });
+    });
+
+    const topicSet = new Set();
+    QUIZZES.forEach(q => (q.topics || []).forEach(t => topicSet.add(t)));
+    const topicWrap = document.getElementById("topicPills");
+    topicWrap.innerHTML = ["All", ...Array.from(topicSet).sort()].map(t => `<button class="pill ${activeTopic === t ? 'active' : ''}" data-topic="${t}">${t}</button>`).join("");
+    topicWrap.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => { activeTopic = btn.dataset.topic; renderPills(); renderGrid(); });
+    });
+  }
+
+  function getFilteredQuizzes() {
+    const q = searchQuery.trim().toLowerCase();
+    const list = QUIZZES.filter(item => {
+      if (activeYear !== "All" && String(item.year) !== activeYear) return false;
+      if (activeMonth !== "All" && item.month !== activeMonth) return false;
+      if (activeTopic !== "All" && !(item.topics || []).includes(activeTopic)) return false;
+      const isDone = state.completed.includes(item.id);
+      const isBm = state.bookmarked.includes(item.id);
+      const rev = state.revisions[item.id] || 0;
+      if (activeStatus === "completed" && !isDone) return false;
+      if (activeStatus === "pending" && isDone) return false;
+      if (activeStatus === "bookmarked" && !isBm) return false;
+      if (activeStatus === "due-rev" && rev >= 2) return false;
+      if (activeStatus === "due-today" && !isItemDueToday(item.id)) return false;
+      if (q && !`${item.code} ${item.id} ${item.year} ${item.num} ${item.title} ${item.month} ${(item.topics || []).join(" ")}`.toLowerCase().includes(q)) return false;
+      return true;
+    });
+    if (sortMode === "default") list.sort((a, b) => (b.year - a.year) || (a.num - b.num));
+    else if (sortMode === "test-desc") list.sort((a, b) => (b.year - a.year) || (b.num - a.num));
+    else if (sortMode === "year-asc") list.sort((a, b) => (a.year - b.year) || (a.num - b.num));
+    return list;
+  }
+
+  function toggleComplete(id) {
+    if (state.completed.includes(id)) state.completed = state.completed.filter(x => x !== id);
+    else {
+      state.completed.push(id);
+      if (!state.revisions[id]) state.revisions[id] = 1;
+      state.lastRevisedAt[id] = Date.now();
+      logStudyMinutes(5);
+    }
+    saveState(); renderGrid(); updateViewerDoneBtn();
+  }
+
+  function cycleRevision(id) {
+    const next = ((state.revisions[id] || 0) + 1) % 4;
+    state.revisions[id] = next;
+    if (next > 0) {
+      if (!state.completed.includes(id)) state.completed.push(id);
+      state.lastRevisedAt[id] = Date.now();
+      logStudyMinutes(5);
+    }
+    saveState(); renderGrid();
+  }
+
+  function toggleBookmark(id) {
+    state.bookmarked = state.bookmarked.includes(id) ? state.bookmarked.filter(x => x !== id) : [...state.bookmarked, id];
+    saveState(); renderGrid();
+  }
+
+  function openViewerById(id) {
+    const idx = currentFilteredList.findIndex(q => q.id === id);
+    if (idx !== -1) openViewerAtIndex(idx);
+  }
+  function openViewerAtIndex(idx) {
+    if (idx < 0 || idx >= currentFilteredList.length) return;
+    currentViewerIndex = idx;
+    const quiz = currentFilteredList[idx];
+    document.getElementById("viewerTitle").textContent = `${quiz.code} — ${quiz.title}`;
+    document.getElementById("viewerIframe").src = quiz.file;
+    document.getElementById("viewerOpenTab").href = quiz.file;
+    document.getElementById("viewerTrackedBtn").href = `mock.html?test=${encodeURIComponent(quiz.id)}`;
+    const pdfBtn = document.getElementById("viewerOpenPdfBtn");
+    if (quiz.pdf) { pdfBtn.style.display = "inline-flex"; pdfBtn.href = `reader.html?id=${encodeURIComponent(quiz.id)}`; }
+    else pdfBtn.style.display = "none";
+    document.getElementById("prevTestBtn").disabled = idx <= 0;
+    document.getElementById("nextTestBtn").disabled = idx >= currentFilteredList.length - 1;
+    updateViewerDoneBtn();
+    document.getElementById("viewerModal").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function updateViewerDoneBtn() {
+    if (currentViewerIndex < 0 || !currentFilteredList[currentViewerIndex]) return;
+    const isDone = state.completed.includes(currentFilteredList[currentViewerIndex].id);
+    const btn = document.getElementById("viewerDoneBtn");
+    btn.textContent = isDone ? "✓ Completed" : "○ Mark Done";
+    btn.style.borderColor = isDone ? "#4ade80" : "";
+  }
+  function closeViewer() {
+    document.getElementById("viewerModal").classList.remove("open");
+    document.getElementById("viewerIframe").src = "about:blank";
+    document.body.style.overflow = "";
+    currentViewerIndex = -1;
+  }
+
+  function renderGrid() {
+    currentFilteredList = getFilteredQuizzes();
+    document.getElementById("visibleCount").textContent = currentFilteredList.length;
+    const grid = document.getElementById("quizGrid");
+    if (!currentFilteredList.length) {
+      grid.innerHTML = `<div class="empty-state"><h3>No matching modules found</h3><p>Try clearing your search or switch to <strong>Global All-PDF Content Search</strong> above.</p></div>`;
+      return;
+    }
+    grid.innerHTML = currentFilteredList.map(item => {
+      const isDone = state.completed.includes(item.id);
+      const isBm = state.bookmarked.includes(item.id);
+      const isDue = isItemDueToday(item.id);
+      const rev = state.revisions[item.id] || 0;
+      const revClass = rev >= 3 ? "rev-3" : (rev === 2 ? "rev-2" : (rev === 1 ? "rev-1" : ""));
+      const topicHtml = (item.topics || []).slice(0, 3).map(t => `<span class="topic-chip">${t}</span>`).join("");
+      const safeId = item.id.replace(/'/g, "\\'");
+      const encId = encodeURIComponent(item.id);
+      const pdfPagesLabel = item.pdfPages ? `${item.pdfPages}p PDF` : "PDF";
+      return `
+        <article class="quiz-card ${isDone ? 'completed' : ''}">
+          <div>
+            <div class="card-top">
+              <div class="card-badges">
+                <span class="test-num">${item.code}</span>
+                <span class="month-tag">${item.month}</span>
+                ${item.pdf ? `<span class="month-tag">${pdfPagesLabel}</span>` : ''}
+                <button class="rev-pill ${revClass}" onclick="cycleRevision('${safeId}')" title="Click to update Revision Round (Spaced Repetition 3→7→21d)">Rev ${rev}</button>
+                ${isDue ? `<span class="due-tag">🔔 Due</span>` : ''}
+                ${state.testBestScores && state.testBestScores[item.id] ? `<span class="best-tag" title="Best score in Tracked Mode">🏆 ${state.testBestScores[item.id].pct}%</span>` : ''}
+              </div>
+              <div class="card-icons">
+                <button class="icon-btn ${isBm ? 'bm-active' : ''}" onclick="toggleBookmark('${safeId}')" title="Bookmark Module">${isBm ? '★' : '☆'}</button>
+                <button class="icon-btn ${isDone ? 'done-active' : ''}" onclick="toggleComplete('${safeId}')" title="Mark Completed">✓</button>
+              </div>
+            </div>
+            <h2 class="card-title">${item.title}</h2>
+            <div class="topic-tags">${topicHtml}</div>
+          </div>
+          <div class="card-footer">
+            ${item.pdf ? `<a class="btn-pdf" href="reader.html?id=${encId}" title="Open Built-in Annotated PDF Reader">📖 Read PDF</a>` : ''}
+            ${item.file ? `<button class="btn-primary" onclick="openViewerById('${safeId}')">📝 Start Quiz</button>` : ''}
+            ${item.pdf && item.file ? `<a class="btn-secondary" href="reader.html?id=${encId}&split=1" title="Open PDF & Quiz Side-by-Side">⚡ Split</a>` : ''}
+            ${item.file ? `<a class="btn-secondary" href="mock.html?test=${encId}" title="Tracked Practice (Auto-saves Wrong & Skipped)">🎯</a>` : ''}
+          </div>
+        </article>`;
+    }).join("");
+  }
+
+  // Global All-PDF Content Search
+  function ensurePdfSearchIndex(cb) {
+    if (pdfIndexLoaded && Array.isArray(window.PDF_SEARCH_INDEX)) { cb(); return; }
+    if (pdfIndexLoading) return;
+    pdfIndexLoading = true;
+    document.getElementById("globalPdfStatus").textContent = "Loading full-text index of all PDFs...";
+    const sc = document.createElement("script");
+    sc.src = "search-index.js";
+    sc.onload = () => {
+      pdfIndexLoaded = true; pdfIndexLoading = false;
+      const totalDocs = (window.PDF_SEARCH_INDEX || []).length;
+      const totalPgs = (window.PDF_SEARCH_INDEX || []).reduce((a, d) => a + (d.pages || []).length, 0);
+      document.getElementById("globalPdfStatus").textContent = `Search index ready (${totalDocs} PDFs, ${totalPgs} pages). Type any keyword to search!`;
+      cb();
+    };
+    sc.onerror = () => { pdfIndexLoading = false; document.getElementById("globalPdfStatus").textContent = "Could not load search-index.js."; };
+    document.body.appendChild(sc);
+  }
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+  }
+  function runGlobalPdfSearch() {
+    const rawQ = document.getElementById("globalPdfInput").value.trim();
+    const yrFilter = document.getElementById("globalPdfYear").value;
+    const statusEl = document.getElementById("globalPdfStatus");
+    const resEl = document.getElementById("globalPdfResults");
+    if (rawQ.length < 2) { resEl.innerHTML = ""; statusEl.textContent = "Type at least 2 characters to search inside every page of all PDFs."; return; }
+    ensurePdfSearchIndex(() => {
+      const idx = window.PDF_SEARCH_INDEX || [], ql = rawQ.toLowerCase(), hits = [];
+      for (const doc of idx) {
+        if (yrFilter !== "All" && String(doc.year) !== yrFilter) continue;
+        (doc.pages || []).forEach((pageText, pIdx) => {
+          const lower = pageText.toLowerCase(), pos = lower.indexOf(ql);
+          if (pos !== -1) {
+            let count = 0, from = 0;
+            while ((from = lower.indexOf(ql, from)) !== -1) { count++; from += ql.length; }
+            const start = Math.max(0, pos - 95), end = Math.min(pageText.length, pos + rawQ.length + 145);
+            const snippetRaw = (start > 0 ? "…" : "") + pageText.slice(start, end) + (end < pageText.length ? "…" : "");
+            const reEsc = rawQ.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            const highlighted = escapeHtml(snippetRaw).replace(new RegExp(`(${reEsc})`, "ig"), "<mark>$1</mark>");
+            hits.push({ id: doc.id, code: doc.code, month: doc.month, title: doc.title, page: pIdx + 1, count, snippet: highlighted });
+          }
+        });
+      }
+      statusEl.innerHTML = `Found <strong>${hits.length}</strong> matching PDF page(s) for "<strong>${escapeHtml(rawQ)}</strong>"`;
+      if (!hits.length) { resEl.innerHTML = `<div class="empty-state"><h3>No matches found</h3><p>Try a shorter or alternate spelling.</p></div>`; return; }
+      resEl.innerHTML = hits.slice(0, 80).map(h => `
+        <article class="pdf-hit-card">
+          <div class="pdf-hit-top">
+            <div class="card-badges">
+              <span class="test-num">${h.code}</span><span class="month-tag">${h.month}</span>
+              <span class="month-tag" style="color:var(--accent);font-weight:700;">Page ${h.page} • ${h.count} match${h.count > 1 ? 'es' : ''}</span>
+            </div>
+            <a class="btn-pdf" style="flex:0 0 auto;padding:6px 12px;" href="reader.html?id=${encodeURIComponent(h.id)}&page=${h.page}&q=${encodeURIComponent(rawQ)}">📖 Jump to Page ${h.page} →</a>
+          </div>
+          <div style="font-size:0.86rem;font-weight:700;color:var(--text-muted);">${escapeHtml(h.title)}</div>
+          <div class="pdf-snippet">${h.snippet}</div>
+        </article>`).join("");
+    });
+  }
+
+  function setSearchMode(mode) {
+    const isPdf = mode === "pdf";
+    document.getElementById("modeModulesTab").classList.toggle("active", !isPdf);
+    document.getElementById("modePdfSearchTab").classList.toggle("active", isPdf);
+    document.getElementById("moduleFiltersWrap").classList.toggle("hidden", isPdf);
+    document.getElementById("modulesSection").classList.toggle("hidden", isPdf);
+    document.getElementById("globalPdfSearchWrap").classList.toggle("hidden", !isPdf);
+    document.getElementById("globalPdfResults").classList.toggle("hidden", !isPdf);
+    if (isPdf) { ensurePdfSearchIndex(() => {}); setTimeout(() => document.getElementById("globalPdfInput").focus(), 40); }
+  }
+
+  // ========================================================
+  // UTILITY MODAL: POMODORO | CLOUD SYNC | MASTER RESET
+  // ========================================================
+  function openUtilModal(tab = "pomo") {
+    document.getElementById("utilModal").classList.add("open");
+    switchUtilTab(tab);
+  }
+  function closeUtilModal() {
+    document.getElementById("utilModal").classList.remove("open");
+  }
+  function switchUtilTab(tab) {
+    document.querySelectorAll(".m-tab").forEach(b => b.classList.toggle("active", b.dataset.mtab === tab));
+    document.getElementById("mtabPomo").classList.toggle("hidden", tab !== "pomo");
+    document.getElementById("mtabGoal").classList.toggle("hidden", tab !== "goal");
+    document.getElementById("mtabSync").classList.toggle("hidden", tab !== "sync");
+    document.getElementById("mtabReset").classList.toggle("hidden", tab !== "reset");
+    if (tab === "goal") {
+      const g = state.examGoal || {};
+      document.getElementById("goalExamNameIn").value = g.name || "";
+      document.getElementById("goalExamDateIn").value = g.date || "";
+      document.getElementById("goalPdfsIn").value = g.dailyPdfs || 2;
+      document.getElementById("goalMcqsIn").value = g.dailyMcqs || 50;
+    }
+    if (tab === "sync") loadGistConfigUI();
+    if (tab === "reset") {
+      document.getElementById("masterResetConfirmInput").value = "";
+      document.getElementById("executeMasterResetBtn").disabled = true;
+    }
+  }
+  document.querySelectorAll(".m-tab").forEach(b => b.onclick = () => switchUtilTab(b.dataset.mtab));
+  document.getElementById("closeUtilModalBtn").onclick = closeUtilModal;
+  document.getElementById("utilModal").addEventListener("click", (e) => { if (e.target.id === "utilModal") closeUtilModal(); });
+  document.getElementById("pomoTopBtn").onclick = () => openUtilModal("pomo");
+  document.getElementById("cloudSyncTopBtn").onclick = () => openUtilModal("sync");
+  document.getElementById("masterResetTopBtn").onclick = () => openUtilModal("reset");
+  document.getElementById("editGoalBtn").onclick = () => openUtilModal("goal");
+  document.getElementById("saveGoalBtn").onclick = () => {
+    state.examGoal = {
+      name: document.getElementById("goalExamNameIn").value.trim() || "Target Prelims Exam",
+      date: document.getElementById("goalExamDateIn").value,
+      dailyPdfs: Math.max(1, parseInt(document.getElementById("goalPdfsIn").value, 10) || 2),
+      dailyMcqs: Math.max(5, parseInt(document.getElementById("goalMcqsIn").value, 10) || 50)
+    };
+    saveState();
+    closeUtilModal();
+  };
+
+  // Pomodoro Timer Logic
+  let pomoDurationMin = 25, pomoRemainSec = 25 * 60, pomoRunning = false, pomoTimer = null;
+  function renderPomoUI() {
+    const m = Math.floor(pomoRemainSec / 60), s = pomoRemainSec % 60;
+    const str = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    document.getElementById("pomoTopLabel").textContent = str;
+    document.getElementById("pomoModalDisplay").textContent = str;
+    document.getElementById("pomoStartPauseBtn").textContent = pomoRunning ? "⏸ Pause" : "▶ Start Focus";
+    document.getElementById("pomoTopBtn").classList.toggle("pomo-running", pomoRunning);
+  }
+  document.querySelectorAll("[data-pmin]").forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll("[data-pmin]").forEach(x => x.classList.remove("active"));
+      btn.classList.add("active");
+      pomoRunning = false; clearInterval(pomoTimer);
+      pomoDurationMin = parseInt(btn.dataset.pmin, 10) || 25;
+      pomoRemainSec = pomoDurationMin * 60;
+      renderPomoUI();
+    };
+  });
+  document.getElementById("pomoStartPauseBtn").onclick = () => {
+    if (pomoRunning) {
+      pomoRunning = false; clearInterval(pomoTimer);
+    } else {
+      pomoRunning = true;
+      pomoTimer = setInterval(() => {
+        if (pomoRemainSec > 0) {
+          pomoRemainSec--;
+          renderPomoUI();
+        } else {
+          pomoRunning = false; clearInterval(pomoTimer);
+          if (pomoDurationMin >= 15) { logStudyMinutes(pomoDurationMin); saveState(); }
+          renderPomoUI();
+          alert(`🎉 Focus session complete! +${pomoDurationMin} minutes logged to your Daily Study Streak.`);
+        }
+      }, 1000);
+    }
+    renderPomoUI();
+  };
+  document.getElementById("pomoResetBtn").onclick = () => {
+    pomoRunning = false; clearInterval(pomoTimer);
+    pomoRemainSec = pomoDurationMin * 60;
+    renderPomoUI();
+  };
+
+  // Full Backup JSON Export Helper
+  async function buildFullBackupPayload() {
+    const allAnnots = await idbGetAll();
+    return { version: 7, exportedAt: new Date().toISOString(), hubState: state, pdfAnnotations: allAnnots };
+  }
+  async function downloadFullBackup() {
+    const payload = await buildFullBackupPayload();
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `priyadarshi-edutech-backup-${todayKey()}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+  async function applyBackupPayload(data) {
+    const hs = data.hubState || data;
+    state = {
+      ...state, ...hs,
+      completed: Array.isArray(hs.completed) ? hs.completed : state.completed,
+      revisions: hs.revisions && typeof hs.revisions === "object" ? hs.revisions : state.revisions,
+      lastRevisedAt: hs.lastRevisedAt && typeof hs.lastRevisedAt === "object" ? hs.lastRevisedAt : state.lastRevisedAt,
+      bookmarked: Array.isArray(hs.bookmarked) ? hs.bookmarked : state.bookmarked,
+      flashcards: Array.isArray(hs.flashcards) ? hs.flashcards : state.flashcards,
+      mistakes: hs.mistakes && typeof hs.mistakes === "object" ? hs.mistakes : state.mistakes,
+      skipped: hs.skipped && typeof hs.skipped === "object" ? hs.skipped : state.skipped,
+      qBookmarks: Array.isArray(hs.qBookmarks) ? hs.qBookmarks : state.qBookmarks,
+      attempted: Array.isArray(hs.attempted) ? hs.attempted : state.attempted,
+      mockHistory: Array.isArray(hs.mockHistory) ? hs.mockHistory : state.mockHistory,
+      pdfBookmarks: hs.pdfBookmarks && typeof hs.pdfBookmarks === "object" ? hs.pdfBookmarks : state.pdfBookmarks,
+      studyLog: hs.studyLog && typeof hs.studyLog === "object" ? hs.studyLog : state.studyLog,
+      dailyStats: hs.dailyStats && typeof hs.dailyStats === "object" ? hs.dailyStats : state.dailyStats,
+      testBestScores: hs.testBestScores && typeof hs.testBestScores === "object" ? hs.testBestScores : state.testBestScores,
+      examGoal: hs.examGoal && typeof hs.examGoal === "object" ? hs.examGoal : state.examGoal
+    };
+    if (Array.isArray(data.pdfAnnotations)) await idbBulkPut(data.pdfAnnotations);
+    applyTheme(); saveState(); renderGrid();
+  }
+
+  document.getElementById("exportBtn").onclick = downloadFullBackup;
+  document.getElementById("importBtn").onclick = () => document.getElementById("importFile").click();
+  document.getElementById("importFile").addEventListener("change", e => {
+    const file = e.target.files[0]; if (!file) return;
+    const reader = new FileReader();
+    reader.onload = async ev => {
+      try {
+        await applyBackupPayload(JSON.parse(ev.target.result));
+        alert("Full backup restored successfully!");
+      } catch (err) { alert("Invalid backup JSON file."); }
+    };
+    reader.readAsText(file);
+  });
+
+  // Free Cloud Sync via Private GitHub Gist API
+  function loadGistConfigUI() {
+    try {
+      const cfg = JSON.parse(localStorage.getItem(GIST_CFG_KEY) || "{}");
+      document.getElementById("gistTokenInput").value = cfg.token || "";
+      document.getElementById("gistIdInput").value = cfg.gistId || "";
+      document.getElementById("gistStatusText").textContent = cfg.lastSync ? `Last synced: ${cfg.lastSync}` : "Ready to sync.";
+    } catch (e) {}
+  }
+  function saveGistConfig(token, gistId, lastSync) {
+    localStorage.setItem(GIST_CFG_KEY, JSON.stringify({ token, gistId, lastSync }));
+  }
+  document.getElementById("gistPushBtn").onclick = async () => {
+    const token = document.getElementById("gistTokenInput").value.trim();
+    let gistId = document.getElementById("gistIdInput").value.trim();
+    const status = document.getElementById("gistStatusText");
+    if (!token) { status.textContent = "Please paste your GitHub Personal Access Token (gist scope)."; return; }
+    status.textContent = "Pushing data to private GitHub Gist...";
+    try {
+      const payload = await buildFullBackupPayload();
+      const body = {
+        description: "Priyadarshi Edutech Current Affairs Portal — Cloud Sync Backup",
+        public: false,
+        files: { "priyadarshi-portal-sync.json": { content: JSON.stringify(payload) } }
+      };
+      const url = gistId ? `https://api.github.com/gists/${encodeURIComponent(gistId)}` : "https://api.github.com/gists";
+      const resp = await fetch(url, {
+        method: gistId ? "PATCH" : "POST",
+        headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      });
+      if (!resp.ok) throw new Error(`GitHub API ${resp.status}`);
+      const resJson = await resp.json();
+      gistId = resJson.id;
+      document.getElementById("gistIdInput").value = gistId;
+      const nowStr = new Date().toLocaleString("en-IN");
+      saveGistConfig(token, gistId, nowStr);
+      status.textContent = `✅ Synced to Private Gist (${gistId}) at ${nowStr}`;
+    } catch (err) {
+      status.textContent = `❌ Push failed: ${err.message}. Verify your token has 'gist' permission.`;
+    }
+  };
+  document.getElementById("gistPullBtn").onclick = async () => {
+    const token = document.getElementById("gistTokenInput").value.trim();
+    const gistId = document.getElementById("gistIdInput").value.trim();
+    const status = document.getElementById("gistStatusText");
+    if (!token || !gistId) { status.textContent = "Enter both your GitHub Token and Gist ID to pull."; return; }
+    status.textContent = "Pulling cloud backup...";
+    try {
+      const resp = await fetch(`https://api.github.com/gists/${encodeURIComponent(gistId)}`, {
+        headers: { "Authorization": `Bearer ${token}`, "Accept": "application/vnd.github+json" }
+      });
+      if (!resp.ok) throw new Error(`GitHub API ${resp.status}`);
+      const resJson = await resp.json();
+      const fileObj = resJson.files && (resJson.files["priyadarshi-portal-sync.json"] || Object.values(resJson.files)[0]);
+      if (!fileObj || !fileObj.content) throw new Error("Sync file empty or missing");
+      await applyBackupPayload(JSON.parse(fileObj.content));
+      const nowStr = new Date().toLocaleString("en-IN");
+      saveGistConfig(token, gistId, nowStr);
+      status.textContent = `✅ Pulled & restored cloud data at ${nowStr}`;
+    } catch (err) {
+      status.textContent = `❌ Pull failed: ${err.message}`;
+    }
+  };
+
+  // ========================================================
+  // COMPLETE WEBSITE MASTER RESET + PARTIAL RESETS
+  // ========================================================
+  document.getElementById("resetProgressOnlyBtn").onclick = () => {
+    if (!confirm("Reset Completed Tests, Revision Rounds, and Wrong / Skipped / Bookmarked Vault? (PDF annotations & flashcards stay safe)")) return;
+    state.completed = []; state.revisions = {}; state.lastRevisedAt = {}; state.bookmarked = [];
+    state.mistakes = {}; state.skipped = {}; state.qBookmarks = []; state.attempted = [];
+    saveState(); renderGrid();
+    alert("Quiz progress & Wrong/Skipped/Bookmarked Vault cleared!");
+  };
+  document.getElementById("resetAnnotsOnlyBtn").onclick = async () => {
+    if (!confirm("Delete ALL PDF highlights, drawings, sticky notes & inserted images across all 98 PDFs?")) return;
+    await idbClearAll();
+    state.pdfBookmarks = {};
+    saveState();
+    alert("All PDF annotations & page bookmarks cleared!");
+  };
+  document.getElementById("resetStreakOnlyBtn").onclick = () => {
+    if (!confirm("Clear Mock Score History and Daily Study Streak Heatmap?")) return;
+    state.mockHistory = []; state.studyLog = {};
+    saveState();
+    alert("Mock score history & study streak cleared!");
+  };
+
+  document.getElementById("masterResetConfirmInput").addEventListener("input", (e) => {
+    document.getElementById("executeMasterResetBtn").disabled = e.target.value.trim().toUpperCase() !== "RESET";
+  });
+
+  document.getElementById("executeMasterResetBtn").onclick = async () => {
+    if (document.getElementById("masterResetConfirmInput").value.trim().toUpperCase() !== "RESET") return;
+    if (!confirm("FINAL WARNING: This will completely wipe ALL progress, Vaults, Flashcards, Score History, Cloud Token, and ALL 98 PDFs' annotations. Proceed?")) return;
+
+    if (document.getElementById("resetAutoBackupChk").checked) {
+      await downloadFullBackup();
+      await new Promise(r => setTimeout(r, 450));
+    }
+
+    // 1. Clear all localStorage keys for this website
+    try { localStorage.clear(); } catch (e) {}
+    try { sessionStorage.clear(); } catch (e) {}
+
+    // 2. Delete IndexedDB annotations database cleanly
+    try {
+      await idbClearAll();
+      indexedDB.deleteDatabase(IDB_NAME);
+    } catch (e) {}
+
+    // 3. Clear PWA / Service Worker caches
+    try {
+      if ("caches" in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map(k => caches.delete(k)));
+      }
+    } catch (e) {}
+
+    alert("✅ Complete Website Master Reset done! Reloading fresh portal...");
+    location.reload();
+  };
+
+  // Wire Remaining Event Listeners
+  document.getElementById("toggleDueListBtn").onclick = () => {
+    const el = document.getElementById("dueList");
+    const hidden = el.classList.toggle("hidden");
+    document.getElementById("toggleDueListBtn").textContent = hidden ? "Show" : "Hide";
+  };
+  document.getElementById("toggleHeatmapBtn").onclick = () => {
+    document.getElementById("heatmapPanel").classList.toggle("hidden");
+  };
+  document.getElementById("modeModulesTab").onclick = () => setSearchMode("modules");
+  document.getElementById("modePdfSearchTab").onclick = () => setSearchMode("pdf");
+  let globalTimer = null;
+  document.getElementById("globalPdfInput").addEventListener("input", () => { clearTimeout(globalTimer); globalTimer = setTimeout(runGlobalPdfSearch, 200); });
+  document.getElementById("globalPdfYear").addEventListener("change", runGlobalPdfSearch);
+  document.getElementById("clearGlobalPdfBtn").onclick = () => { document.getElementById("globalPdfInput").value = ""; document.getElementById("globalPdfYear").value = "All"; runGlobalPdfSearch(); };
+  document.getElementById("dismissResumeBtn").onclick = () => { state.lastRead = null; saveState(); };
+
+  document.getElementById("searchInput").addEventListener("input", e => { searchQuery = e.target.value; renderGrid(); });
+  document.getElementById("statusFilter").addEventListener("change", e => { activeStatus = e.target.value; renderGrid(); });
+  document.getElementById("sortOrder").addEventListener("change", e => { sortMode = e.target.value; renderGrid(); });
+  document.getElementById("clearFiltersBtn").addEventListener("click", () => {
+    activeYear = "All"; activeMonth = "All"; activeTopic = "All"; activeStatus = "all"; sortMode = "default"; searchQuery = "";
+    document.getElementById("searchInput").value = ""; document.getElementById("statusFilter").value = "all"; document.getElementById("sortOrder").value = "default";
+    renderPills(); renderGrid();
+  });
+  document.getElementById("themeBtn").addEventListener("click", () => { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); saveState(); });
+  document.getElementById("closeViewerBtn").addEventListener("click", closeViewer);
+  document.getElementById("prevTestBtn").addEventListener("click", () => { if (currentViewerIndex > 0) openViewerAtIndex(currentViewerIndex - 1); });
+  document.getElementById("nextTestBtn").addEventListener("click", () => { if (currentViewerIndex < currentFilteredList.length - 1) openViewerAtIndex(currentViewerIndex + 1); });
+  document.getElementById("viewerDoneBtn").addEventListener("click", () => { if (currentViewerIndex >= 0 && currentFilteredList[currentViewerIndex]) toggleComplete(currentFilteredList[currentViewerIndex].id); });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      if (currentViewerIndex >= 0) closeViewer();
+      closeUtilModal();
+    }
+  });
+
+  window.addEventListener("storage", (e) => {
+    if (e.key === STATE_KEY) { loadState(); applyTheme(); updateStats(); renderGrid(); }
+  });
+
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault(); deferredPrompt = e;
+    const btn = document.getElementById("installPwaBtn");
+    btn.style.display = "inline-flex";
+    btn.onclick = async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt(); await deferredPrompt.userChoice;
+      deferredPrompt = null; btn.style.display = "none";
+    };
+  });
+
+  async function initApp() {
+    loadState(); applyTheme(); renderPomoUI();
+    try {
+      const resp = await fetch("quizzes.json", { cache: "no-store" });
+      if (!resp.ok) throw new Error("fetch failed");
+      QUIZZES = await resp.json();
+    } catch (err) {
+      QUIZZES = Array.isArray(window.QUIZZES_DATA) ? window.QUIZZES_DATA : [];
+    }
+    updateStats(); renderPills(); renderGrid();
+  }
+
+  initApp();
+</script>
+</body>
+</html>

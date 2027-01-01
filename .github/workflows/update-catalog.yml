@@ -1,0 +1,44 @@
+name: Auto-Update Portal Catalog, Question Bank & PDF Search Index
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'Quizes/**'
+      - 'PDFs/**'
+      - 'external_pdfs.json'
+      - 'update_quizzes.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install PDF text extractors
+        run: pip install --quiet pypdfium2 pypdf
+
+      - name: Run update_quizzes.py
+        run: python update_quizzes.py
+
+      - name: Commit updated catalog, question bank & search index
+        run: |
+          git config user.name "Priyadarshi Edutech Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add quizzes.json quizzes-data.js questions-bank.js search-index.js
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-update catalog, question bank & PDF search index [skip ci]"
+            git push
+          fi

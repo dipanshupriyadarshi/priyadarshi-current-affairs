@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Random Mock Builder &amp; Wrong/Skip/Bookmarked Vault | Priyadarshi Edutech</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-hover: #172554;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --amber: #f59e0b;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --amber: #fbbf24;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  .topbar {
+    background: #0f172a; color: #f8fafc; padding: 13px 20px;
+    position: sticky; top: 0; z-index: 100;
+    border-bottom: 3px solid var(--amber); box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+  }
+  .topbar-inner {
+    max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap;
+    align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand-title { display: flex; align-items: center; gap: 10px; font-size: 1.08rem; font-weight: 800; }
+  .brand-badge {
+    background: var(--amber); color: #0f172a; font-size: 0.7rem; font-weight: 800;
+    padding: 3px 9px; border-radius: 999px; text-transform: uppercase;
+  }
+  .strict-badge {
+    background: #b91c1c; color: #fff; font-size: 0.7rem; font-weight: 800;
+    padding: 3px 9px; border-radius: 999px; display: none;
+  }
+  .strict-badge.show { display: inline-block; }
+  .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .top-btn {
+    background: #1e293b; color: #f8fafc; border: 1px solid #334155;
+    padding: 7px 13px; border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+    cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    transition: all 0.16s;
+  }
+  .top-btn:hover { background: #334155; border-color: var(--amber); }
+  .top-btn.active { background: var(--primary); border-color: var(--primary); }
+  .top-btn.danger { background: #7f1d1d; border-color: #b91c1c; }
+
+  .container { max-width: 1320px; margin: 0 auto; padding: 22px 20px 60px; }
+
+  .tabs-bar { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+  .tab-btn {
+    padding: 10px 17px; border-radius: 10px; border: 1.5px solid var(--border);
+    background: var(--surface); color: var(--text-muted); font-size: 0.9rem; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+    box-shadow: var(--shadow); transition: all 0.16s;
+  }
+  .tab-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .badge-pill { background: rgba(255,255,255,0.22); padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; }
+  .tab-btn:not(.active) .badge-pill { background: var(--surface-2); color: var(--text); }
+
+  .vault-subtabs {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px; margin-bottom: 16px;
+  }
+  .vsub-btn {
+    padding: 13px 15px; border-radius: 12px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); cursor: pointer;
+    display: flex; align-items: center; justify-content: space-between;
+    font-weight: 700; font-size: 0.9rem; transition: all 0.16s;
+  }
+  .vsub-btn:hover { transform: translateY(-1px); }
+  .vsub-btn.wrong.active { background: var(--danger-bg); border-color: var(--danger); color: var(--danger); }
+  .vsub-btn.skipped.active { background: var(--warn-bg); border-color: var(--amber); color: var(--warn); }
+  .vsub-btn.bookmarked.active { background: var(--primary-light); border-color: var(--primary); color: var(--primary); }
+  .vsub-count {
+    font-size: 1.15rem; font-weight: 800; padding: 2px 10px; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--border);
+  }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); margin-bottom: 18px;
+  }
+  .panel-title {
+    font-size: 1.04rem; font-weight: 800; margin-bottom: 12px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+
+  .presets-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .preset-card {
+    background: var(--surface-2); border: 1.5px solid var(--border);
+    border-radius: 12px; padding: 14px; cursor: pointer; text-align: left;
+    transition: all 0.18s; display: flex; flex-direction: column; gap: 4px; color: var(--text);
+  }
+  .preset-card:hover { border-color: var(--primary); transform: translateY(-2px); background: var(--primary-light); }
+  .preset-card strong { font-size: 0.91rem; }
+  .preset-card span { font-size: 0.77rem; color: var(--text-muted); }
+
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 13px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted); }
+  .field select, .field input[type="number"], .field input[type="text"] {
+    padding: 10px 12px; border-radius: 9px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); font-size: 0.87rem; font-weight: 600; outline: none;
+  }
+  .field select:focus, .field input:focus { border-color: var(--primary); }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .pill {
+    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface-2); color: var(--text-muted); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+  }
+  .pill:hover { border-color: var(--primary); color: var(--primary); }
+  .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  .launch-bar {
+    margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+  }
+  .pool-status { font-size: 0.94rem; font-weight: 700; }
+  .pool-status strong { color: var(--accent); font-size: 1.15rem; }
+
+  .btn-primary {
+    background: var(--primary); color: #fff; border: none;
+    padding: 10px 20px; border-radius: 10px; font-size: 0.9rem; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 7px; text-decoration: none;
+  }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+  .btn-secondary {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    padding: 8px 13px; border-radius: 9px; font-size: 0.83rem; font-weight: 600;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+  }
+  .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+  .btn-success {
+    background: var(--success); color: #fff; border: none;
+    padding: 10px 18px; border-radius: 9px; font-size: 0.88rem; font-weight: 700; cursor: pointer;
+  }
+
+  .runner-grid { display: grid; grid-template-columns: 1fr 290px; gap: 18px; align-items: start; }
+  .q-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow);
+  }
+  .q-meta {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+  }
+  .q-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .q-chip {
+    font-size: 0.74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted);
+  }
+  .q-chip.num { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .q-chip.tough { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); }
+  .q-chip.mod { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); }
+  .q-chip.saved { background: var(--primary-light); color: var(--primary); border-color: var(--primary); }
+
+  .q-stem { font-size: 1rem; margin-bottom: 16px; }
+  .q-stem p { margin-bottom: 8px; }
+  .q-ask { font-weight: 700; margin-top: 12px; color: var(--text); }
+  .stmt-list { margin: 10px 0 12px 22px; }
+  .stmt-list li { margin-bottom: 8px; padding-left: 4px; }
+  .stmt-box {
+    background: var(--surface-2); border-left: 4px solid var(--primary);
+    padding: 12px 14px; border-radius: 8px; margin: 10px 0;
+  }
+  .match-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92rem; }
+  .match-table th, .match-table td { border: 1px solid var(--border); padding: 9px 12px; text-align: left; }
+  .match-table th { background: var(--surface-2); font-weight: 700; }
+
+  .options-list { display: flex; flex-direction: column; gap: 10px; }
+  .opt-btn {
+    width: 100%; text-align: left; padding: 13px 15px; border-radius: 10px;
+    border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text);
+    font-size: 0.95rem; cursor: pointer; display: flex; align-items: flex-start; gap: 12px;
+    transition: all 0.14s;
+  }
+  .opt-btn:hover { border-color: var(--primary); }
+  .opt-letter {
+    width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%;
+    background: var(--surface); border: 1.5px solid var(--border);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 0.82rem;
+  }
+  .opt-btn.selected { border-color: var(--primary); background: var(--primary-light); }
+  .opt-btn.selected .opt-letter { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .opt-btn.correct { border-color: var(--success); background: var(--success-bg); }
+  .opt-btn.correct .opt-letter { background: var(--success); color: #fff; border-color: var(--success); }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-bg); }
+  .opt-btn.wrong .opt-letter { background: var(--danger); color: #fff; border-color: var(--danger); }
+  .opt-btn.eliminated { opacity: 0.45; text-decoration: line-through; border-style: dashed; }
+
+  .elim-x {
+    margin-left: auto; background: transparent; border: 1px solid var(--border);
+    color: var(--text-muted); border-radius: 6px; padding: 2px 7px; font-size: 0.72rem; cursor: pointer;
+  }
+  .elim-x:hover { border-color: var(--danger); color: var(--danger); }
+
+  .exp-box {
+    margin-top: 14px; padding: 13px 15px; border-radius: 10px;
+    background: var(--success-bg); border: 1px solid var(--success); font-size: 0.9rem; line-height: 1.65;
+  }
+  .elim-tip-box {
+    margin-top: 10px; padding: 11px 14px; border-radius: 10px;
+    background: var(--warn-bg); border: 1px solid var(--amber); font-size: 0.88rem; line-height: 1.6;
+  }
+
+  .q-nav-bar {
+    margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+
+  .palette-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow);
+    position: sticky; top: 76px;
+  }
+  .palette-grid {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+    max-height: 360px; overflow-y: auto; padding-right: 4px; margin: 12px 0;
+  }
+  .pal-btn {
+    height: 34px; border-radius: 7px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); font-size: 0.78rem; font-weight: 700; cursor: pointer;
+  }
+  .pal-btn.current { border-color: var(--amber); box-shadow: 0 0 0 2px var(--amber); }
+  .pal-btn.answered { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .pal-btn.review { background: var(--review); color: #fff; border-color: var(--review); }
+  .pal-btn.res-correct { background: var(--success); color: #fff; border-color: var(--success); }
+  .pal-btn.res-wrong { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.72rem; color: var(--text-muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 4px; }
+  .dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi-box {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 11px; padding: 14px; text-align: center;
+  }
+  .kpi-box .val { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+  .kpi-box .lbl { font-size: 0.73rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; }
+
+  .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; font-size: 0.84rem; }
+  .bar-lbl { width: 155px; font-weight: 600; flex-shrink: 0; }
+  .bar-track { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); border-radius: 999px; }
+
+  .chart-wrap {
+    width: 100%; overflow-x: auto; background: var(--surface-2);
+    border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 16px;
+  }
+
+  .vault-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 4px solid var(--danger); border-radius: 12px; padding: 18px; margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
+  .vault-card.type-skipped { border-left-color: var(--amber); }
+  .vault-card.type-bookmarked { border-left-color: var(--primary); }
+
+  .history-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .history-table th, .history-table td { border-bottom: 1px solid var(--border); padding: 10px 9px; text-align: left; }
+  .history-table th { font-size: 0.73rem; text-transform: uppercase; color: var(--text-muted); }
+
+  .print-only-header { display: none; }
+  .hidden { display: none !important; }
+
+  @media (max-width: 900px) {
+    .runner-grid { grid-template-columns: 1fr; }
+    .palette-card { position: static; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body { background: #ffffff !important; color: #0f172a !important; font-size: 11pt; }
+    .topbar, .tabs-bar, .no-print, .vault-subtabs, .btn-primary, .btn-secondary { display: none !important; }
+    .container { max-width: 100% !important; padding: 0 !important; }
+    .print-only-header {
+      display: block !important; border-bottom: 2px solid #1e3a8a; padding-bottom: 8px; margin-bottom: 14px;
+    }
+    .vault-card {
+      box-shadow: none !important; border: 1px solid #cbd5e1 !important; border-left: 4px solid #1e3a8a !important;
+      page-break-inside: avoid !important; break-inside: avoid !important; margin-bottom: 12px !important; padding: 12px 14px !important;
+    }
+    .exp-box { background: #f8fafc !important; border: 1px solid #94a3b8 !important; }
+    .elim-tip-box { background: #fffbeb !important; border: 1px solid #d97706 !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-title">
+      <span class="brand-badge">PRIYADARSHI EDUTECH</span>
+      <span>Mock Builder &amp; Question Vault</span>
+      <span id="strictBadge" class="strict-badge">🔒 STRICT EXAM</span>
+    </div>
+    <div class="top-actions" id="hubNavActions">
+      <a href="index.html" class="top-btn">← Back to Portal</a>
+      <button id="themeBtn" class="top-btn">🌙 Dark</button>
+    </div>
+    <div class="top-actions hidden" id="runnerNavActions">
+      <button id="timerBtn" class="top-btn" title="Click to Pause/Resume">⏱ <span id="timerDisplay">00:00</span></button>
+      <span id="qTimePill" class="top-btn" style="cursor:default;background:#0f172a;border-color:#475569;" title="Time spent on this question">⌛ Q: 0s</span>
+      <button id="elimToggleBtn" class="top-btn" title="Click options to strike-through">✂ Eliminate: OFF</button>
+      <button id="submitTopBtn" class="top-btn" style="background:#15803d;border-color:#22c55e;">✓ Submit Test</button>
+      <button id="exitRunnerBtn" class="top-btn danger">✕ Exit</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div id="lobbyView">
+    <div class="tabs-bar">
+      <button class="tab-btn active" data-tab="builder">⚡ Random Mock Builder <span class="badge-pill" id="totalBankBadge">0 Qs</span></button>
+      <button class="tab-btn" data-tab="vault">🎯 Wrong / Skip / Bookmarked <span class="badge-pill" id="vaultTotalBadge">0</span></button>
+      <button class="tab-btn" data-tab="history">📊 Analytics &amp; Score Graph <span class="badge-pill" id="historyCountBadge">0</span></button>
+    </div>
+
+    <section id="tabBuilder">
+      <div class="panel">
+        <div class="panel-title">🚀 One-Click Exam Marathons (Auto-Uses All Available Years &amp; Future Tests)</div>
+        <div class="presets-grid">
+          <button class="preset-card" id="presetBpsc150">
+            <strong>🔥 BPSC 150-Q Full Mock</strong>
+            <span>150 Random Qs • 2 Hours • +1 / -0.33</span>
+          </button>
+          <button class="preset-card" id="presetUpsc100">
+            <strong>🎯 UPSC 100-Q Prelims Mock</strong>
+            <span>100 Shuffled Qs • 2 Hours • +2 / -0.66</span>
+          </button>
+          <button class="preset-card" id="presetBihar100">
+            <strong>🏛 Bihar Special 100-Q Blast</strong>
+            <span>Bihar Special Qs shuffled • BPSC Marking</span>
+          </button>
+          <button class="preset-card" id="presetMap50">
+            <strong>🗺 Map Special Marathon</strong>
+            <span>Map-Based Spatial Qs • Instant Review</span>
+          </button>
+          <button class="preset-card" id="presetWrongSkip">
+            <strong>🎯 Re-Test Wrong + Skipped</strong>
+            <span id="presetWrongSkipSub">Practice your wrong &amp; skipped questions</span>
+          </button>
+          <button class="preset-card" id="presetWeakest" style="border-color:var(--accent);">
+            <strong style="color:var(--accent);">🩺 Fix My Weakest Subject</strong>
+            <span id="presetWeakestSub">Auto-detects lowest accuracy subject (25-Q drill)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">
+          <span>⚙ Custom Random Quiz Generator</span>
+          <button class="btn-secondary" id="resetBuilderBtn" style="padding:5px 11px;font-size:0.78rem;">Reset Filters</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label>Year (Auto-detects 2026, 2025...)</label>
+            <select id="fYear"><option value="All">All Years</option></select>
+          </div>
+          <div class="field">
+            <label>Month</label>
+            <select id="fMonth"><option value="All">All Months</option></select>
+          </div>
+          <div class="field">
+            <label>Subject / Theme</label>
+            <select id="fTopic"><option value="All">All Subjects</option></select>
+          </div>
+          <div class="field">
+            <label>Difficulty</label>
+            <select id="fDiff"><option value="All">All Difficulties</option></select>
+          </div>
+          <div class="field">
+            <label>Question Type</label>
+            <select id="fType"><option value="All">All Types</option></select>
+          </div>
+          <div class="field">
+            <label>Question Pool Source</label>
+            <select id="fPool">
+              <option value="all">All Matching Questions</option>
+              <option value="unattempted">Unattempted Questions Only</option>
+              <option value="wrong">📕 Wrong Questions Only</option>
+              <option value="skipped">⏭ Skipped Questions Only</option>
+              <option value="wrong_skipped">🎯 Wrong + Skipped Combined</option>
+              <option value="bookmarked">★ Bookmarked Questions Only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid" style="margin-top:16px;">
+          <div class="field">
+            <label>Number of Questions</label>
+            <div class="pill-row" id="countPills" style="margin-bottom:6px;">
+              <button class="pill" data-n="25">25 Qs</button>
+              <button class="pill active" data-n="50">50 Qs</button>
+              <button class="pill" data-n="100">100 Qs</button>
+              <button class="pill" data-n="150">150 Qs (BPSC)</button>
+              <button class="pill" data-n="9999">All</button>
+            </div>
+            <input type="number" id="fCount" value="50" min="1" max="5000">
+          </div>
+
+          <div class="field">
+            <label>Test Mode</label>
+            <select id="fMode">
+              <option value="exam">Exam Mode (Submit at End + Score Card)</option>
+              <option value="practice">Practice Mode (Instant Answer &amp; Explanation)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Marking Scheme</label>
+            <select id="fScheme">
+              <option value="bpsc">BPSC (+1 / -0.33)</option>
+              <option value="upsc">UPSC (+2 / -0.66)</option>
+              <option value="none">No Negative (+1 / 0)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Timer (Minutes, 0 = Unlimited)</label>
+            <input type="number" id="fMinutes" value="40" min="0" max="360">
+          </div>
+        </div>
+
+        <div style="margin-top:14px;display:flex;gap:18px;flex-wrap:wrap;font-size:0.84rem;">
+          <label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;">
+            <input type="checkbox" id="optShuffle" checked> Shuffle question order randomly
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;">
+            <input type="checkbox" id="optAutoClean" checked> Auto-clear from Wrong / Skipped when answered correctly
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:7px;cursor:pointer;color:var(--danger);font-weight:700;">
+            <input type="checkbox" id="optStrictExam"> 🔒 Strict Exam Mode (Fullscreen, No Pause, Auto-Submit)
+          </label>
+        </div>
+
+        <div class="launch-bar">
+          <div class="pool-status">Matching Pool: <strong id="matchingPoolCount">0</strong> questions available</div>
+          <div style="display:flex;gap:9px;flex-wrap:wrap;">
+            <button id="printOmrPaperBtn" class="btn-secondary" title="Generate Clean A4 Question Paper + Blank OMR Bubble Sheet + Answer Key">🖨 Print Paper + Blank OMR (A4)</button>
+            <button id="startCustomBtn" class="btn-primary">🚀 Start Custom Mock Test</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tabVault" class="hidden">
+      <div class="print-only-header">
+        <h2 id="printTitle" style="font-size:16pt;margin:0;">Priyadarshi Edutech — Revision Notebook</h2>
+        <div id="printSub" style="font-size:9pt;color:#475569;margin-top:3px;"></div>
+      </div>
+
+      <div class="vault-subtabs">
+        <button class="vsub-btn wrong active" data-sub="wrong">
+          <span>📕 Wrong Questions</span>
+          <span class="vsub-count" id="subWrongCount">0</span>
+        </button>
+        <button class="vsub-btn skipped" data-sub="skipped">
+          <span>⏭ Skipped Questions</span>
+          <span class="vsub-count" id="subSkippedCount">0</span>
+        </button>
+        <button class="vsub-btn bookmarked" data-sub="bookmarked">
+          <span>★ Bookmarked Questions</span>
+          <span class="vsub-count" id="subBookmarkCount">0</span>
+        </button>
+      </div>
+
+      <div class="panel no-print">
+        <div class="panel-title">
+          <span id="vaultPanelHeading">📕 Wrong Questions — Revise &amp; Master</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="retestCurrentVaultBtn" class="btn-primary" style="padding:8px 14px;font-size:0.83rem;">🔥 Re-Test This List</button>
+            <button id="printVaultBtn" class="btn-secondary">🖨 Print / Save A4 PDF</button>
+            <button id="clearCurrentVaultBtn" class="btn-secondary" style="color:var(--danger);">🗑 Clear This Tab</button>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label>Search Questions</label>
+            <input type="text" id="vSearch" placeholder="Search keyword, scheme, test...">
+          </div>
+          <div class="field">
+            <label>Filter by Subject</label>
+            <select id="vTopic"><option value="All">All Subjects</option></select>
+          </div>
+          <div class="field">
+            <label>Filter by Year</label>
+            <select id="vYear"><option value="All">All Years</option></select>
+          </div>
+        </div>
+      </div>
+
+      <div id="vaultList"></div>
+    </section>
+
+    <section id="tabHistory" class="hidden">
+      <div class="panel">
+        <div class="panel-title">
+          <span>📊 Overall Performance Dashboard</span>
+          <button id="clearHistoryBtn" class="btn-secondary" style="color:var(--danger);font-size:0.78rem;">Clear History</button>
+        </div>
+        <div class="kpi-grid" id="analyticsKpis"></div>
+
+        <h4 style="font-size:0.84rem;margin:10px 0 8px;color:var(--text-muted);text-transform:uppercase;">📈 Score % &amp; Accuracy % Trend Graph</h4>
+        <div class="chart-wrap" id="trendChartWrap"></div>
+
+        <h4 style="font-size:0.84rem;margin:14px 0 10px;color:var(--text-muted);text-transform:uppercase;">Subject-Wise Accuracy</h4>
+        <div id="subjectAccuracyBars"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Recent Mock Attempts</div>
+        <div style="overflow-x:auto;">
+          <table class="history-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Mock Test</th>
+                <th>Score</th>
+                <th>Accuracy</th>
+                <th>C / W / S</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody id="historyTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="runnerView" class="hidden">
+    <div id="resultSummaryPanel" class="panel hidden">
+      <div class="panel-title">
+        <span id="resHeading">🏆 Mock Test Result</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="retakeWrongBtn" class="btn-primary" style="padding:8px 14px;font-size:0.84rem;">🔁 Retake Wrong + Skipped</button>
+          <a href="mock.html?tab=vault" class="btn-secondary">🎯 Open Vault</a>
+          <button id="backToLobbyBtn" class="btn-secondary">← Back to Builder</button>
+        </div>
+      </div>
+      <div class="kpi-grid" id="resKpiGrid"></div>
+      <div id="resMistakeNotice" style="font-size:0.86rem;margin-bottom:14px;color:var(--text-muted);"></div>
+      <div id="resSubjectBars" style="margin-bottom:14px;"></div>
+      <div class="pill-row" id="reviewFilterPills">
+        <button class="pill active" data-rf="all">Review All</button>
+        <button class="pill" data-rf="wrong">Wrong Only</button>
+        <button class="pill" data-rf="skipped">Skipped Only</button>
+        <button class="pill" data-rf="correct">Correct Only</button>
+        <button class="pill" data-rf="timetrap">⏱ Time Traps (≥60s &amp; Wrong)</button>
+      </div>
+    </div>
+
+    <div class="runner-grid">
+      <div class="q-card">
+        <div class="q-meta">
+          <div class="q-badges" id="qBadges"></div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <a id="qSourcePdfBtn" href="#" target="_blank" rel="noopener" class="btn-secondary" style="padding:4px 10px;font-size:0.76rem;">📖 Source PDF</a>
+            <button id="qBookmarkBtn" class="btn-secondary" style="padding:4px 10px;font-size:0.76rem;">☆ Bookmark</button>
+            <button id="qReviewBtn" class="btn-secondary" style="padding:4px 10px;font-size:0.76rem;">🏴 Mark Review</button>
+          </div>
+        </div>
+
+        <div class="q-stem" id="qStem"></div>
+        <div class="options-list" id="qOptions"></div>
+
+        <div id="qExpWrap" class="hidden">
+          <div class="exp-box" id="qExpBox"></div>
+          <div class="elim-tip-box hidden" id="qElimTipBox"></div>
+        </div>
+
+        <div class="q-nav-bar">
+          <div style="display:flex;gap:8px;">
+            <button id="prevQBtn" class="btn-secondary">◀ Previous</button>
+            <button id="clearRespBtn" class="btn-secondary">Clear</button>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button id="nextQBtn" class="btn-primary" style="padding:9px 18px;">Next ▶</button>
+            <button id="submitBottomBtn" class="btn-success">✓ Submit Test</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="palette-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong style="font-size:0.9rem;">Question Palette</strong>
+          <span id="palProgress" style="font-size:0.78rem;color:var(--text-muted);">0 / 0</span>
+        </div>
+        <div class="palette-grid" id="paletteGrid"></div>
+        <div class="legend">
+          <span><i class="dot" style="background:var(--primary);"></i> Answered</span>
+          <span><i class="dot" style="background:var(--review);"></i> Review</span>
+          <span><i class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></i> Unvisited</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<script src="quizzes-data.js"></script>
+<script src="questions-bank.js"></script>
+<script>
+(() => {
+  const STATE_KEY = "priyadarshi_edutech_v3";
+  const MONTH_ORDER = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const SCHEMES = {
+    bpsc: { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)" },
+    upsc: { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)" },
+    none: { pos: 1, neg: 0,   label: "No Negative (+1 / 0)" }
+  };
+
+  let BANK = [];
+  let activeVaultSub = "wrong";
+  let session = null;
+  let timerInterval = null;
+
+  let state = {
+    completed: [], revisions: {}, lastRevisedAt: {}, bookmarked: [],
+    flashcards: [], mistakes: {}, skipped: {}, qBookmarks: [],
+    attempted: [], mockHistory: [], pdfBookmarks: {}, studyLog: {},
+    testBestScores: {}, dailyStats: {}, theme: "light"
+  };
+
+  function todayKey() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+  function logStudyMinutes(mins) {
+    if (!state.studyLog || typeof state.studyLog !== "object") state.studyLog = {};
+    const k = todayKey();
+    state.studyLog[k] = (state.studyLog[k] || 0) + Math.max(1, Math.round(mins));
+  }
+  function loadState() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STATE_KEY));
+      if (s) {
+        state = {
+          ...state, ...s,
+          mistakes: s.mistakes && typeof s.mistakes === "object" ? s.mistakes : {},
+          skipped: s.skipped && typeof s.skipped === "object" ? s.skipped : {},
+          qBookmarks: Array.isArray(s.qBookmarks) ? s.qBookmarks : [],
+          attempted: Array.isArray(s.attempted) ? s.attempted : [],
+          mockHistory: Array.isArray(s.mockHistory) ? s.mockHistory : [],
+          studyLog: s.studyLog && typeof s.studyLog === "object" ? s.studyLog : {},
+          testBestScores: s.testBestScores && typeof s.testBestScores === "object" ? s.testBestScores : {},
+          dailyStats: s.dailyStats && typeof s.dailyStats === "object" ? s.dailyStats : {}
+        };
+      }
+    } catch (e) {}
+  }
+  function saveState() {
+    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+    updateBadges();
+  }
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀ Light" : "🌙 Dark";
+  }
+  function parseMonthKey(m) {
+    const p = String(m).split(" ");
+    return (parseInt(p[1], 10) || 0) * 100 + Math.max(0, MONTH_ORDER.indexOf(p[0]));
+  }
+  function updateBadges() {
+    document.getElementById("totalBankBadge").textContent = `${BANK.length.toLocaleString()} Qs`;
+    const wCount = Object.keys(state.mistakes).length;
+    const sCount = Object.keys(state.skipped).length;
+    const bCount = state.qBookmarks.length;
+    const uniqueVault = new Set([...Object.keys(state.mistakes), ...Object.keys(state.skipped), ...state.qBookmarks]).size;
+    document.getElementById("vaultTotalBadge").textContent = uniqueVault;
+    document.getElementById("subWrongCount").textContent = wCount;
+    document.getElementById("subSkippedCount").textContent = sCount;
+    document.getElementById("subBookmarkCount").textContent = bCount;
+    document.getElementById("historyCountBadge").textContent = state.mockHistory.length;
+    const wsCount = new Set([...Object.keys(state.mistakes), ...Object.keys(state.skipped)]).size;
+    document.getElementById("presetWrongSkipSub").textContent = wsCount
+      ? `${wCount} wrong + ${sCount} skipped ready to re-test`
+      : "No wrong/skipped Qs yet — take a mock!";
+    const wk = detectWeakestSubject();
+    const wkEl = document.getElementById("presetWeakestSub");
+    if (wkEl) {
+      wkEl.textContent = wk.reason;
+    }
+  }
+
+  function detectWeakestSubject() {
+    // 1. Check subject-wise accuracy from mockHistory (subjects with >= 3 attempted Qs)
+    const agg = {};
+    (state.mockHistory || []).forEach(mh => {
+      Object.entries(mh.topicStats || {}).forEach(([t, st]) => {
+        if (!agg[t]) agg[t] = { c: 0, w: 0 };
+        agg[t].c += st.c || 0;
+        agg[t].w += st.w || 0;
+      });
+    });
+    const ranked = Object.entries(agg)
+      .map(([t, st]) => ({ topic: t, att: st.c + st.w, pct: (st.c + st.w) > 0 ? Math.round((st.c / (st.c + st.w)) * 100) : 100 }))
+      .filter(x => x.att >= 3)
+      .sort((a, b) => a.pct - b.pct || b.att - a.att);
+    if (ranked.length) {
+      return { topic: ranked[0].topic, reason: `Weakest: ${ranked[0].topic} (${ranked[0].pct}% acc) • 25-Q drill` };
+    }
+    // 2. Fallback: subject with most wrong+skipped questions
+    const wsByTopic = {};
+    BANK.forEach(q => {
+      if (state.mistakes[q.uid] || state.skipped[q.uid]) {
+        const t = (q.topics && q.topics[0]) || "Bihar Special";
+        wsByTopic[t] = (wsByTopic[t] || 0) + 1;
+      }
+    });
+    const wsRanked = Object.entries(wsByTopic).sort((a, b) => b[1] - a[1]);
+    if (wsRanked.length) {
+      return { topic: wsRanked[0][0], reason: `Most errors: ${wsRanked[0][0]} (${wsRanked[0][1]} Qs) • 25-Q drill` };
+    }
+    return { topic: "Bihar Special", reason: "Start 25-Q Bihar Special diagnostic drill" };
+  }
+
+  function launchWeakestDrill() {
+    const wk = detectWeakestSubject();
+    const subjPool = BANK.filter(q => (q.topics || []).includes(wk.topic));
+    if (!subjPool.length) { alert("No questions found for drill."); return; }
+    // Prioritize wrong/skipped first, then unattempted, then remaining
+    const attSet = new Set(state.attempted);
+    const p1 = shuffleArray(subjPool.filter(q => state.mistakes[q.uid] || state.skipped[q.uid]));
+    const p2 = shuffleArray(subjPool.filter(q => !state.mistakes[q.uid] && !state.skipped[q.uid] && !attSet.has(q.uid)));
+    const p3 = shuffleArray(subjPool.filter(q => !state.mistakes[q.uid] && !state.skipped[q.uid] && attSet.has(q.uid)));
+    const picked = [...p1, ...p2, ...p3].slice(0, Math.min(25, subjPool.length));
+    startSession({
+      title: `Weakest Subject Drill: ${wk.topic} (${picked.length} Qs)`,
+      questions: picked, mode: "practice", scheme: "bpsc", minutes: 25, autoClean: true, strict: false
+    });
+  }
+
+  function populateDropdowns() {
+    const years = [...new Set(BANK.map(q => q.year))].sort((a, b) => b - a);
+    const topics = [...new Set(BANK.flatMap(q => q.topics || []))].sort();
+    const diffs = [...new Set(BANK.map(q => q.difficulty).filter(Boolean))].sort();
+    const types = [...new Set(BANK.map(q => q.type).filter(Boolean))].sort();
+    fillSelect("fYear", ["All", ...years.map(String)], "All Years");
+    fillSelect("vYear", ["All", ...years.map(String)], "All Years");
+    fillSelect("fTopic", ["All", ...topics], "All Subjects");
+    fillSelect("vTopic", ["All", ...topics], "All Subjects");
+    fillSelect("fDiff", ["All", ...diffs], "All Difficulties");
+    fillSelect("fType", ["All", ...types], "All Question Types");
+    refreshMonthDropdown();
+  }
+  function fillSelect(id, opts, allLabel) {
+    const sel = document.getElementById(id);
+    const prev = sel.value;
+    sel.innerHTML = opts.map(v => `<option value="${v}">${v === "All" ? allLabel : v}</option>`).join("");
+    if (opts.includes(prev)) sel.value = prev;
+  }
+  function refreshMonthDropdown() {
+    const yr = document.getElementById("fYear").value;
+    const pool = yr === "All" ? BANK : BANK.filter(q => String(q.year) === yr);
+    const months = [...new Set(pool.map(q => q.month))].sort((a, b) => parseMonthKey(a) - parseMonthKey(b));
+    fillSelect("fMonth", ["All", ...months], "All Months");
+  }
+  function getFilteredPool() {
+    const yr = document.getElementById("fYear").value;
+    const mo = document.getElementById("fMonth").value;
+    const tp = document.getElementById("fTopic").value;
+    const df = document.getElementById("fDiff").value;
+    const ty = document.getElementById("fType").value;
+    const pl = document.getElementById("fPool").value;
+    const attSet = new Set(state.attempted);
+    const bmSet = new Set(state.qBookmarks);
+    return BANK.filter(q => {
+      if (yr !== "All" && String(q.year) !== yr) return false;
+      if (mo !== "All" && q.month !== mo) return false;
+      if (tp !== "All" && !(q.topics || []).includes(tp)) return false;
+      if (df !== "All" && q.difficulty !== df) return false;
+      if (ty !== "All" && q.type !== ty) return false;
+      if (pl === "wrong" && !state.mistakes[q.uid]) return false;
+      if (pl === "skipped" && !state.skipped[q.uid]) return false;
+      if (pl === "wrong_skipped" && !state.mistakes[q.uid] && !state.skipped[q.uid]) return false;
+      if (pl === "bookmarked" && !bmSet.has(q.uid)) return false;
+      if (pl === "unattempted" && attSet.has(q.uid)) return false;
+      return true;
+    });
+  }
+  function updatePoolCount() {
+    const pool = getFilteredPool();
+    document.getElementById("matchingPoolCount").textContent = pool.length.toLocaleString();
+    document.getElementById("startCustomBtn").disabled = pool.length === 0;
+  }
+  function shuffleArray(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function startSession({ title, questions, mode, scheme, minutes, autoClean, strict, singleQuizId = null }) {
+    if (!questions.length) { alert("No questions match the selected criteria."); return; }
+    const isStrict = !!strict;
+    const effMode = isStrict ? "exam" : mode;
+    const effMins = isStrict && (!minutes || minutes <= 0) ? Math.max(15, Math.round(questions.length * 0.8)) : (minutes || 0);
+    session = {
+      title, questions, mode: effMode, strict: isStrict, singleQuizId,
+      scheme: SCHEMES[scheme] ? scheme : "bpsc", autoClean: !!autoClean,
+      answers: {}, eliminated: {}, marked: {}, qTimes: {}, cur: 0, submitted: false,
+      elimMode: false, reviewFilter: "all",
+      totalSec: effMins * 60, remainSec: effMins * 60, elapsedSec: 0, paused: false
+    };
+    document.getElementById("lobbyView").classList.add("hidden");
+    document.getElementById("runnerView").classList.remove("hidden");
+    document.getElementById("hubNavActions").classList.add("hidden");
+    document.getElementById("runnerNavActions").classList.remove("hidden");
+    document.getElementById("resultSummaryPanel").classList.add("hidden");
+    document.getElementById("submitTopBtn").classList.remove("hidden");
+    document.getElementById("submitBottomBtn").classList.remove("hidden");
+    document.getElementById("strictBadge").classList.toggle("show", isStrict);
+    document.getElementById("timerBtn").title = isStrict ? "Strict Exam Mode: Timer cannot be paused" : "Click to Pause/Resume";
+    document.getElementById("elimToggleBtn").textContent = "✂ Eliminate: OFF";
+    document.getElementById("elimToggleBtn").classList.remove("active");
+    if (isStrict && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
+    startTimer(); renderQuestion(); renderPalette();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function startTimer() {
+    clearInterval(timerInterval);
+    updateTimerText();
+    timerInterval = setInterval(() => {
+      if (!session || session.submitted || session.paused) return;
+      session.elapsedSec++;
+      session.qTimes[session.cur] = (session.qTimes[session.cur] || 0) + 1;
+      if (session.totalSec > 0) {
+        session.remainSec--;
+        if (session.remainSec <= 0) { session.remainSec = 0; updateTimerText(); submitSession(true); return; }
+      }
+      updateTimerText();
+    }, 1000);
+  }
+  function formatSec(s) {
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+    const pad = n => String(n).padStart(2, "0");
+    return h > 0 ? `${pad(h)}:${pad(m)}:${pad(sec)}` : `${pad(m)}:${pad(sec)}`;
+  }
+  function updateTimerText() {
+    if (!session) return;
+    const val = session.totalSec > 0 ? session.remainSec : session.elapsedSec;
+    document.getElementById("timerDisplay").textContent = formatSec(val) + (session.paused ? " (Paused)" : "");
+    const qt = session.qTimes[session.cur] || 0;
+    const qp = document.getElementById("qTimePill");
+    if (qp) {
+      qp.textContent = `⌛ Q: ${qt}s`;
+      qp.style.borderColor = qt >= 90 ? "#f87171" : (qt >= 60 ? "#fbbf24" : "#475569");
+    }
+  }
+  function getVisibleIndices() {
+    if (!session) return [];
+    if (!session.submitted || session.reviewFilter === "all") return session.questions.map((_, i) => i);
+    return session.questions.map((q, i) => {
+      const ans = session.answers[i];
+      if (session.reviewFilter === "skipped") return ans === undefined ? i : -1;
+      if (session.reviewFilter === "correct") return ans === q.answer ? i : -1;
+      if (session.reviewFilter === "wrong") return (ans !== undefined && ans !== q.answer) ? i : -1;
+      if (session.reviewFilter === "timetrap") return (ans !== undefined && ans !== q.answer && (session.qTimes[i] || 0) >= 60) ? i : -1;
+      return i;
+    }).filter(i => i >= 0);
+  }
+
+  function renderQuestion() {
+    if (!session) return;
+    const idx = session.cur, q = session.questions[idx], chosen = session.answers[idx];
+    const showAns = session.submitted || (session.mode === "practice" && chosen !== undefined);
+    const diffClass = (q.difficulty || "").toLowerCase() === "tough" ? "tough" : "mod";
+    document.getElementById("qBadges").innerHTML = `
+      <span class="q-chip num">Q ${idx + 1} / ${session.questions.length}</span>
+      <span class="q-chip">${q.code} (${q.month})</span>
+      <span class="q-chip ${diffClass}">${q.difficulty || "Moderate"}</span>
+      <span class="q-chip">${q.type || "Objective"}</span>
+      <span class="q-chip">${(q.topics || [])[0] || q.topic || "General"}</span>
+      ${session.submitted ? `<span class="q-chip ${(session.qTimes[idx]||0)>=60 && chosen!==q.answer ? 'tough' : ''}">⏱ ${session.qTimes[idx] || 0}s${(session.qTimes[idx]||0)>=60 && chosen!==q.answer ? ' • Time-Trap!' : ''}</span>` : ''}
+    `;
+    updateTimerText();
+
+    const pdfBtn = document.getElementById("qSourcePdfBtn");
+    if (q.pdf && (!session.strict || session.submitted)) {
+      pdfBtn.classList.remove("hidden"); pdfBtn.href = `reader.html?id=${encodeURIComponent(q.quizId)}`;
+    } else pdfBtn.classList.add("hidden");
+
+    const isBm = state.qBookmarks.includes(q.uid);
+    const bmBtn = document.getElementById("qBookmarkBtn");
+    bmBtn.textContent = isBm ? "★ Bookmarked" : "☆ Bookmark";
+    bmBtn.style.borderColor = isBm ? "var(--amber)" : "";
+
+    const isRev = !!session.marked[idx];
+    const revBtn = document.getElementById("qReviewBtn");
+    revBtn.textContent = isRev ? "🏴 Marked" : "🏴 Mark Review";
+    revBtn.style.borderColor = isRev ? "var(--review)" : "";
+
+    document.getElementById("qStem").innerHTML = q.stem || "";
+    const letters = ["A", "B", "C", "D", "E"];
+    const elims = session.eliminated[idx] || [];
+    const optWrap = document.getElementById("qOptions");
+    optWrap.innerHTML = (q.options || []).map((opt, oi) => {
+      let cls = "opt-btn";
+      if (elims.includes(oi)) cls += " eliminated";
+      if (showAns) { if (oi === q.answer) cls += " correct"; else if (chosen === oi) cls += " wrong"; }
+      else if (chosen === oi) cls += " selected";
+      return `<button class="${cls}" data-oi="${oi}"><span class="opt-letter">${letters[oi] || oi + 1}</span><span style="flex:1;">${opt}</span>${!showAns ? `<span class="elim-x" data-elim="${oi}" title="Strike through option">✂</span>` : ""}</button>`;
+    }).join("");
+
+    optWrap.querySelectorAll(".opt-btn").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        if (showAns) return;
+        const oi = parseInt(btn.dataset.oi, 10);
+        if (e.target.closest("[data-elim]") || session.elimMode) {
+          const arr = session.eliminated[idx] || [];
+          session.eliminated[idx] = arr.includes(oi) ? arr.filter(x => x !== oi) : [...arr, oi];
+          renderQuestion(); return;
+        }
+        session.answers[idx] = oi;
+        if (session.mode === "practice") {
+          if (!state.attempted.includes(q.uid)) state.attempted.push(q.uid);
+          if (oi !== q.answer) {
+            const prev = state.mistakes[q.uid] || { wrongCount: 0 };
+            state.mistakes[q.uid] = { wrongCount: prev.wrongCount + 1, lastWrongAt: Date.now() };
+          } else if (session.autoClean) { delete state.mistakes[q.uid]; delete state.skipped[q.uid]; }
+          saveState();
+        }
+        renderQuestion(); renderPalette();
+      });
+    });
+
+    const expWrap = document.getElementById("qExpWrap");
+    if (showAns) {
+      expWrap.classList.remove("hidden");
+      document.getElementById("qExpBox").innerHTML = `<strong>Explanation (Correct: ${letters[q.answer] || q.answer + 1}):</strong><br>${q.explanation || "No explanation provided."}`;
+      const elimBox = document.getElementById("qElimTipBox");
+      if (q.elimination) { elimBox.classList.remove("hidden"); elimBox.innerHTML = `<strong>✂ Elimination Strategy:</strong> ${q.elimination}`; }
+      else elimBox.classList.add("hidden");
+    } else expWrap.classList.add("hidden");
+
+    document.getElementById("prevQBtn").disabled = idx <= 0;
+    document.getElementById("nextQBtn").disabled = idx >= session.questions.length - 1;
+    document.getElementById("clearRespBtn").disabled = showAns;
+  }
+
+  function renderPalette() {
+    if (!session) return;
+    const vis = getVisibleIndices();
+    document.getElementById("palProgress").textContent = `${Object.keys(session.answers).length} / ${session.questions.length} answered`;
+    const grid = document.getElementById("paletteGrid");
+    grid.innerHTML = vis.map(i => {
+      const q = session.questions[i], ans = session.answers[i];
+      let cls = "pal-btn";
+      if (i === session.cur) cls += " current";
+      if (session.submitted) { if (ans === q.answer) cls += " res-correct"; else if (ans !== undefined) cls += " res-wrong"; }
+      else { if (session.marked[i]) cls += " review"; else if (ans !== undefined) cls += " answered"; }
+      return `<button class="${cls}" data-i="${i}">${i + 1}</button>`;
+    }).join("");
+    grid.querySelectorAll(".pal-btn").forEach(b => { b.onclick = () => { session.cur = parseInt(b.dataset.i, 10); renderQuestion(); renderPalette(); }; });
+  }
+
+  function submitSession(autoTimeout = false) {
+    if (!session || session.submitted) return;
+    if (!autoTimeout && !confirm(`Submit test now? You have answered ${Object.keys(session.answers).length} of ${session.questions.length} questions.`)) return;
+    session.submitted = true;
+    clearInterval(timerInterval);
+    if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+
+    const sc = SCHEMES[session.scheme];
+    let correct = 0, wrong = 0, skipped = 0, cleaned = 0;
+    const topicStats = {};
+    session.questions.forEach((q, i) => {
+      const ans = session.answers[i], primaryTopic = (q.topics && q.topics[0]) || "Current Affairs";
+      if (!topicStats[primaryTopic]) topicStats[primaryTopic] = { c: 0, w: 0, s: 0 };
+      if (ans === undefined) {
+        skipped++; topicStats[primaryTopic].s++;
+        const prevS = state.skipped[q.uid] || { skipCount: 0 };
+        state.skipped[q.uid] = { skipCount: prevS.skipCount + 1, lastSkippedAt: Date.now() };
+      } else {
+        if (!state.attempted.includes(q.uid)) state.attempted.push(q.uid);
+        if (ans === q.answer) {
+          correct++; topicStats[primaryTopic].c++;
+          if (session.autoClean && (state.mistakes[q.uid] || state.skipped[q.uid])) {
+            delete state.mistakes[q.uid]; delete state.skipped[q.uid]; cleaned++;
+          }
+        } else {
+          wrong++; topicStats[primaryTopic].w++;
+          const prevW = state.mistakes[q.uid] || { wrongCount: 0 };
+          state.mistakes[q.uid] = { wrongCount: prevW.wrongCount + 1, lastWrongAt: Date.now() };
+          delete state.skipped[q.uid];
+        }
+      }
+    });
+
+    const score = Number((correct * sc.pos - wrong * sc.neg).toFixed(2));
+    const maxScore = Number((session.questions.length * sc.pos).toFixed(2));
+    const accuracy = (correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
+
+    const avgSecPerQ = session.questions.length > 0 ? Math.round(session.elapsedSec / session.questions.length) : 0;
+    const timeTraps = session.questions.filter((q, i) => session.answers[i] !== undefined && session.answers[i] !== q.answer && (session.qTimes[i] || 0) >= 60).length;
+
+    state.mockHistory.unshift({
+      id: "m_" + Date.now(), date: new Date().toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" }),
+      title: session.title, strict: !!session.strict, total: session.questions.length,
+      correct, wrong, skipped, score, maxScore, accuracy, avgSecPerQ, timeTraps,
+      scheme: sc.label, timeSec: session.elapsedSec, topicStats
+    });
+    if (state.mockHistory.length > 80) state.mockHistory.pop();
+
+    // Update dailyStats.mcqs for homepage Daily Goal widget
+    if (!state.dailyStats || typeof state.dailyStats !== "object") state.dailyStats = {};
+    const tk = todayKey();
+    if (!state.dailyStats[tk]) state.dailyStats[tk] = { pdfs: [], mcqs: 0 };
+    state.dailyStats[tk].mcqs = (state.dailyStats[tk].mcqs || 0) + (correct + wrong);
+
+    // Save per-test Best Score % when running a single-test tracked practice
+    if (session.singleQuizId) {
+      if (!state.testBestScores) state.testBestScores = {};
+      const pct = maxScore > 0 ? Math.max(0, Math.round((score / maxScore) * 100)) : 0;
+      const prevBest = state.testBestScores[session.singleQuizId];
+      if (!prevBest || pct >= prevBest.pct) {
+        state.testBestScores[session.singleQuizId] = { pct, score, maxScore, date: tk };
+      }
+      if (!state.completed.includes(session.singleQuizId)) state.completed.push(session.singleQuizId);
+    }
+
+    logStudyMinutes(Math.max(2, Math.round(session.elapsedSec / 60)));
+    saveState();
+
+    document.getElementById("submitTopBtn").classList.add("hidden");
+    document.getElementById("submitBottomBtn").classList.add("hidden");
+    document.getElementById("resultSummaryPanel").classList.remove("hidden");
+    document.getElementById("resHeading").textContent = `🏆 ${session.title} — Result`;
+    document.getElementById("retakeWrongBtn").classList.toggle("hidden", (wrong + skipped) === 0);
+    document.getElementById("resKpiGrid").innerHTML = `
+      <div class="kpi-box"><div class="val">${score} / ${maxScore}</div><div class="lbl">Net Score</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--success);">${correct}</div><div class="lbl">Correct</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--danger);">${wrong}</div><div class="lbl">Wrong</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--warn);">${skipped}</div><div class="lbl">Skipped</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--accent);">${accuracy}%</div><div class="lbl">Accuracy</div></div>
+      <div class="kpi-box"><div class="val">${formatSec(session.elapsedSec)}</div><div class="lbl">Avg ${avgSecPerQ}s / Q</div></div>
+      <div class="kpi-box"><div class="val" style="color:${timeTraps>0?'var(--danger)':'var(--success)'};">${timeTraps}</div><div class="lbl">⏱ Time Traps</div></div>`;
+
+    let notice = [];
+    if (wrong > 0) notice.push(`📕 ${wrong} wrong saved to Vault`);
+    if (skipped > 0) notice.push(`⏭ ${skipped} skipped saved to Vault`);
+    if (cleaned > 0) notice.push(`✅ ${cleaned} mastered question(s) auto-cleared`);
+    document.getElementById("resMistakeNotice").textContent = notice.join("  •  ");
+    document.getElementById("resSubjectBars").innerHTML = Object.entries(topicStats).map(([t, st]) => {
+      const att = st.c + st.w, pct = att > 0 ? Math.round((st.c / att) * 100) : 0;
+      return `<div class="bar-row"><span class="bar-lbl">${t}</span><div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div><span style="min-width:95px;text-align:right;font-size:0.78rem;">${st.c}/${att} (${pct}%)</span></div>`;
+    }).join("");
+    renderQuestion(); renderPalette();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function exitRunner() {
+    if (session && !session.submitted && !confirm("Leave current mock test? Unsubmitted progress will be lost.")) return;
+    clearInterval(timerInterval);
+    if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+    session = null;
+    document.getElementById("strictBadge").classList.remove("show");
+    document.getElementById("runnerView").classList.add("hidden");
+    document.getElementById("lobbyView").classList.remove("hidden");
+    document.getElementById("runnerNavActions").classList.add("hidden");
+    document.getElementById("hubNavActions").classList.remove("hidden");
+    updatePoolCount(); renderVault(); renderAnalytics();
+  }
+
+  function getVaultQuestions(sub = activeVaultSub) {
+    const q = (document.getElementById("vSearch").value || "").trim().toLowerCase();
+    const tp = document.getElementById("vTopic").value, yr = document.getElementById("vYear").value;
+    const bmSet = new Set(state.qBookmarks);
+    let list = BANK.filter(item => {
+      if (sub === "wrong" && !state.mistakes[item.uid]) return false;
+      if (sub === "skipped" && !state.skipped[item.uid]) return false;
+      if (sub === "bookmarked" && !bmSet.has(item.uid)) return false;
+      if (yr !== "All" && String(item.year) !== yr) return false;
+      if (tp !== "All" && !(item.topics || []).includes(tp)) return false;
+      if (q && !`${item.code} ${item.topic} ${item.stem} ${item.explanation}`.toLowerCase().includes(q)) return false;
+      return true;
+    });
+    if (sub === "wrong") list.sort((a, b) => (state.mistakes[b.uid].lastWrongAt || 0) - (state.mistakes[a.uid].lastWrongAt || 0));
+    else if (sub === "skipped") list.sort((a, b) => (state.skipped[b.uid].lastSkippedAt || 0) - (state.skipped[a.uid].lastSkippedAt || 0));
+    return list;
+  }
+
+  function renderVault() {
+    document.querySelectorAll(".vsub-btn").forEach(b => b.classList.toggle("active", b.dataset.sub === activeVaultSub));
+    const headings = {
+      wrong: "📕 Wrong Questions — Revise & Master",
+      skipped: "⏭ Skipped Questions — Unattempted in Mocks",
+      bookmarked: "★ Bookmarked Questions — High-Yield Saved MCQs"
+    };
+    document.getElementById("vaultPanelHeading").textContent = headings[activeVaultSub];
+    const list = getVaultQuestions(activeVaultSub);
+    document.getElementById("retestCurrentVaultBtn").disabled = list.length === 0;
+    document.getElementById("printVaultBtn").disabled = list.length === 0;
+    document.getElementById("printTitle").textContent = `Priyadarshi Edutech — ${activeVaultSub.toUpperCase()} Questions (${list.length})`;
+    document.getElementById("printSub").textContent = `Generated on ${new Date().toLocaleDateString("en-IN")} • Priyadarshi Edutech Current Affairs Portal`;
+    const wrap = document.getElementById("vaultList"), letters = ["A", "B", "C", "D", "E"];
+    if (!list.length) {
+      const hints = {
+        wrong: "Wrong answers from any Mock Test automatically appear here.",
+        skipped: "Questions left skipped on Mock submission automatically appear here.",
+        bookmarked: "Click '☆ Bookmark' on any question during a test to save it here."
+      };
+      wrap.innerHTML = `<div class="panel" style="text-align:center;color:var(--text-muted);padding:38px;"><h3>No ${activeVaultSub} questions in this view</h3><p style="margin-top:6px;">${hints[activeVaultSub]}</p></div>`;
+      return;
+    }
+    wrap.innerHTML = list.map((item, idx) => {
+      const safeUid = item.uid.replace(/'/g, "\\'"), isBm = state.qBookmarks.includes(item.uid);
+      let statusBadge = activeVaultSub === "wrong"
+        ? `<span class="q-chip tough">Wrong ${(state.mistakes[item.uid] || {}).wrongCount || 1}×</span>`
+        : (activeVaultSub === "skipped" ? `<span class="q-chip mod">Skipped ${(state.skipped[item.uid] || {}).skipCount || 1}×</span>` : `<span class="q-chip saved">★ Bookmarked</span>`);
+      return `
+        <article class="vault-card type-${activeVaultSub}">
+          <div class="q-meta">
+            <div class="q-badges">
+              <span class="q-chip num">#${idx + 1}</span>${statusBadge}
+              <span class="q-chip">${item.code} (${item.month})</span>
+              <span class="q-chip">${item.type}</span>
+              <span class="q-chip">${(item.topics || [])[0] || "General"}</span>
+            </div>
+            <div class="no-print" style="display:flex;gap:6px;flex-wrap:wrap;">
+              ${item.pdf ? `<a href="reader.html?id=${encodeURIComponent(item.quizId)}" target="_blank" class="btn-secondary" style="padding:4px 9px;font-size:0.75rem;">📖 PDF</a>` : ""}
+              ${activeVaultSub !== "bookmarked" ? `<button class="btn-secondary" style="padding:4px 9px;font-size:0.75rem;" onclick="window.__toggleVaultBm('${safeUid}')">${isBm ? "★ Saved" : "☆ Save"}</button>` : ""}
+              <button class="btn-secondary" style="padding:4px 9px;font-size:0.75rem;color:var(--success);" onclick="window.__removeFromVault('${activeVaultSub}','${safeUid}')">✓ Remove</button>
+            </div>
+          </div>
+          <div class="q-stem">${item.stem}</div>
+          <div style="font-size:0.9rem;font-weight:700;color:var(--success);margin-bottom:8px;">✓ Correct Answer: (${letters[item.answer] || item.answer + 1}) ${item.options[item.answer] || ""}</div>
+          <div class="exp-box" style="margin-top:8px;">${item.explanation || ""}</div>
+          ${item.elimination ? `<div class="elim-tip-box"><strong>✂ Elimination:</strong> ${item.elimination}</div>` : ""}
+        </article>`;
+    }).join("");
+  }
+
+  window.__removeFromVault = (sub, uid) => {
+    if (sub === "wrong") delete state.mistakes[uid];
+    else if (sub === "skipped") delete state.skipped[uid];
+    else if (sub === "bookmarked") state.qBookmarks = state.qBookmarks.filter(x => x !== uid);
+    saveState(); renderVault(); updatePoolCount();
+  };
+  window.__toggleVaultBm = (uid) => {
+    state.qBookmarks = state.qBookmarks.includes(uid) ? state.qBookmarks.filter(x => x !== uid) : [...state.qBookmarks, uid];
+    saveState(); renderVault();
+  };
+
+  function renderTrendChart(historyDesc) {
+    const wrap = document.getElementById("trendChartWrap");
+    const pts = historyDesc.slice(0, 15).reverse();
+    if (pts.length < 2) {
+      wrap.innerHTML = `<div style="text-align:center;color:var(--text-muted);font-size:0.84rem;padding:18px;">Complete at least 2 mock tests to view your visual Score % &amp; Accuracy % trend graph.</div>`;
+      return;
+    }
+    const W = Math.max(540, pts.length * 56), H = 210, padL = 42, padR = 24, padT = 22, padB = 34;
+    const cw = W - padL - padR, ch = H - padT - padB;
+    const xAt = i => padL + (i / (pts.length - 1)) * cw;
+    const yAt = pct => padT + ch - (Math.max(0, Math.min(100, pct)) / 100) * ch;
+    const scorePts = pts.map((m, i) => ({ x: xAt(i), y: yAt(m.maxScore > 0 ? Math.max(0, Math.round((m.score / m.maxScore) * 100)) : 0), val: m.maxScore > 0 ? Math.max(0, Math.round((m.score / m.maxScore) * 100)) : 0 }));
+    const accPts = pts.map((m, i) => ({ x: xAt(i), y: yAt(m.accuracy || 0), val: m.accuracy || 0 }));
+    const gridLines = [0, 25, 50, 75, 100].map(v => `<line x1="${padL}" y1="${yAt(v)}" x2="${W - padR}" y2="${yAt(v)}" stroke="var(--border)" stroke-dasharray="3,3" /><text x="${padL - 8}" y="${yAt(v) + 4}" text-anchor="end" font-size="10" fill="var(--text-muted)">${v}%</text>`).join("");
+    const scoreDots = scorePts.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"><title>${pts[i].title}: Score ${p.val}%</title></circle><text x="${p.x}" y="${p.y - 9}" text-anchor="middle" font-size="10" font-weight="700" fill="#2563eb">${p.val}%</text><text x="${p.x}" y="${H - 12}" text-anchor="middle" font-size="10" fill="var(--text-muted)">#${i + 1}</text>`).join("");
+    const accDots = accPts.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="4" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"><title>${pts[i].title}: Accuracy ${p.val}%</title></circle>`).join("");
+    wrap.innerHTML = `
+      <div style="display:flex;gap:16px;font-size:0.76rem;font-weight:700;margin-bottom:6px;">
+        <span style="color:#2563eb;">● Score %</span><span style="color:#0f766e;">● Accuracy %</span>
+        <span style="color:var(--text-muted);font-weight:500;">(Last ${pts.length} mock tests)</span>
+      </div>
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;max-height:220px;display:block;">
+        ${gridLines}
+        <polyline fill="none" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="5,3" points="${accPts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ")}" />
+        <polyline fill="none" stroke="#2563eb" stroke-width="2.8" points="${scorePts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ")}" />
+        ${accDots}${scoreDots}
+      </svg>`;
+  }
+
+  function renderAnalytics() {
+    const h = state.mockHistory;
+    const totalQs = h.reduce((a, x) => a + (x.correct + x.wrong), 0);
+    const totalCorr = h.reduce((a, x) => a + x.correct, 0);
+    const avgAcc = totalQs > 0 ? Math.round((totalCorr / totalQs) * 100) : 0;
+    const bestPct = h.length ? Math.max(...h.map(x => x.maxScore > 0 ? Math.round((x.score / x.maxScore) * 100) : 0)) : 0;
+    document.getElementById("analyticsKpis").innerHTML = `
+      <div class="kpi-box"><div class="val">${h.length}</div><div class="lbl">Mocks Taken</div></div>
+      <div class="kpi-box"><div class="val">${totalQs.toLocaleString()}</div><div class="lbl">Qs Answered</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--accent);">${avgAcc}%</div><div class="lbl">Avg Accuracy</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--success);">${bestPct}%</div><div class="lbl">Best Score %</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--danger);">${Object.keys(state.mistakes).length}</div><div class="lbl">Wrong Vault</div></div>
+      <div class="kpi-box"><div class="val" style="color:var(--warn);">${Object.keys(state.skipped).length}</div><div class="lbl">Skipped Vault</div></div>`;
+    renderTrendChart(h);
+    const agg = {};
+    h.forEach(m => Object.entries(m.topicStats || {}).forEach(([t, st]) => { if (!agg[t]) agg[t] = { c: 0, w: 0 }; agg[t].c += st.c || 0; agg[t].w += st.w || 0; }));
+    const entries = Object.entries(agg).sort((a, b) => (b[1].c + b[1].w) - (a[1].c + a[1].w));
+    document.getElementById("subjectAccuracyBars").innerHTML = !entries.length
+      ? `<p style="color:var(--text-muted);font-size:0.86rem;">Complete at least one mock test to view your subject-wise accuracy breakdown.</p>`
+      : entries.map(([t, st]) => { const att = st.c + st.w, pct = att > 0 ? Math.round((st.c / att) * 100) : 0; return `<div class="bar-row"><span class="bar-lbl">${t}</span><div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div><span style="min-width:105px;text-align:right;font-size:0.78rem;">${st.c}/${att} (${pct}%)</span></div>`; }).join("");
+    document.getElementById("historyTbody").innerHTML = !h.length
+      ? `<tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:24px;">No mock attempts recorded yet.</td></tr>`
+      : h.map(m => `<tr><td>${m.date}</td><td><strong>${m.title}</strong> ${m.strict ? '<span class="q-chip tough" style="padding:1px 6px;font-size:0.68rem;">🔒 Strict</span>' : ''}<br><span style="font-size:0.74rem;color:var(--text-muted);">${m.scheme}</span></td><td><strong>${m.score}</strong> / ${m.maxScore}</td><td><strong>${m.accuracy}%</strong></td><td><span style="color:var(--success);">${m.correct}</span> / <span style="color:var(--danger);">${m.wrong}</span> / <span style="color:var(--warn);">${m.skipped}</span></td><td>${formatSec(m.timeSec || 0)}</td></tr>`).join("");
+  }
+
+  function switchTab(tab) {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+    document.getElementById("tabBuilder").classList.toggle("hidden", tab !== "builder");
+    document.getElementById("tabVault").classList.toggle("hidden", tab !== "vault");
+    document.getElementById("tabHistory").classList.toggle("hidden", tab !== "history");
+    if (tab === "vault") renderVault();
+    if (tab === "history") renderAnalytics();
+  }
+
+  document.querySelectorAll(".tab-btn").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+  document.querySelectorAll(".vsub-btn").forEach(b => b.onclick = () => { activeVaultSub = b.dataset.sub; renderVault(); });
+  document.getElementById("themeBtn").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); saveState(); };
+  document.getElementById("fYear").onchange = () => { refreshMonthDropdown(); updatePoolCount(); };
+  ["fMonth", "fTopic", "fDiff", "fType", "fPool"].forEach(id => { document.getElementById(id).onchange = updatePoolCount; });
+  document.getElementById("optStrictExam").onchange = e => { if (e.target.checked) document.getElementById("fMode").value = "exam"; };
+  document.querySelectorAll("#countPills .pill").forEach(p => {
+    p.onclick = () => {
+      document.querySelectorAll("#countPills .pill").forEach(x => x.classList.remove("active")); p.classList.add("active");
+      const n = parseInt(p.dataset.n, 10), chosen = n >= 9999 ? (getFilteredPool().length || 50) : n;
+      document.getElementById("fCount").value = chosen;
+      document.getElementById("fMinutes").value = chosen >= 150 ? 120 : Math.max(10, Math.round(chosen * 0.8));
+    };
+  });
+  document.getElementById("resetBuilderBtn").onclick = () => {
+    ["fYear", "fMonth", "fTopic", "fDiff", "fType"].forEach(id => document.getElementById(id).value = "All");
+    document.getElementById("fPool").value = "all"; document.getElementById("optStrictExam").checked = false;
+    refreshMonthDropdown(); updatePoolCount();
+  };
+  document.getElementById("startCustomBtn").onclick = () => {
+    let pool = getFilteredPool();
+    if (document.getElementById("optShuffle").checked) pool = shuffleArray(pool);
+    const picked = pool.slice(0, Math.min(Math.max(1, parseInt(document.getElementById("fCount").value, 10) || 25), pool.length));
+    const tp = document.getElementById("fTopic").value, yr = document.getElementById("fYear").value;
+    startSession({
+      title: `Custom Mock (${picked.length} Qs${tp !== "All" ? " • " + tp : ""}${yr !== "All" ? " • " + yr : ""})`,
+      questions: picked, mode: document.getElementById("fMode").value, scheme: document.getElementById("fScheme").value,
+      minutes: parseInt(document.getElementById("fMinutes").value, 10) || 0, autoClean: document.getElementById("optAutoClean").checked,
+      strict: document.getElementById("optStrictExam").checked
+    });
+  };
+  document.getElementById("presetBpsc150").onclick = () => { const picked = shuffleArray(BANK).slice(0, Math.min(150, BANK.length)); startSession({ title: `BPSC ${picked.length}-Q Full Marathon`, questions: picked, mode: "exam", scheme: "bpsc", minutes: 120, autoClean: true, strict: document.getElementById("optStrictExam").checked }); };
+  document.getElementById("presetUpsc100").onclick = () => { const picked = shuffleArray(BANK).slice(0, Math.min(100, BANK.length)); startSession({ title: `UPSC ${picked.length}-Q Prelims Mock`, questions: picked, mode: "exam", scheme: "upsc", minutes: 120, autoClean: true, strict: document.getElementById("optStrictExam").checked }); };
+  document.getElementById("presetBihar100").onclick = () => { const picked = shuffleArray(BANK.filter(q => (q.topics || []).includes("Bihar Special"))).slice(0, 100); startSession({ title: `Bihar Special ${picked.length}-Q Blast`, questions: picked, mode: "exam", scheme: "bpsc", minutes: 80, autoClean: true, strict: false }); };
+  document.getElementById("presetMap50").onclick = () => { const picked = shuffleArray(BANK.filter(q => (q.topics || []).includes("Map Special"))).slice(0, 50); startSession({ title: `Map Special ${picked.length}-Q Marathon`, questions: picked, mode: "practice", scheme: "bpsc", minutes: 45, autoClean: true, strict: false }); };
+  document.getElementById("presetWeakest").onclick = launchWeakestDrill;
+  document.getElementById("printOmrPaperBtn").onclick = () => {
+    let pool = getFilteredPool();
+    if (!pool.length) { alert("No questions match the selected filters."); return; }
+    if (document.getElementById("optShuffle").checked) pool = shuffleArray(pool);
+    const count = Math.max(1, parseInt(document.getElementById("fCount").value, 10) || 25);
+    const picked = pool.slice(0, Math.min(count, pool.length));
+    const tp = document.getElementById("fTopic").value;
+    const yr = document.getElementById("fYear").value;
+    const sc = SCHEMES[document.getElementById("fScheme").value] || SCHEMES.bpsc;
+    const paperTitle = `Priyadarshi Edutech Mock Paper — ${picked.length} Qs${tp !== "All" ? " (" + tp + ")" : ""}${yr !== "All" ? " [" + yr + "]" : ""}`;
+    const letters = ["A", "B", "C", "D"];
+
+    const qBlocks = picked.map((q, idx) => `
+      <div class="pq-item">
+        <div class="pq-head"><strong>Q${idx + 1}.</strong> <span class="pq-meta">[${q.code} • ${q.difficulty || "Mod"}]</span></div>
+        <div class="pq-stem">${q.stem}</div>
+        <div class="pq-opts">${(q.options || []).map((o, oi) => `<div><strong>(${letters[oi] || oi+1})</strong> ${o}</div>`).join("")}</div>
+      </div>`).join("");
+
+    const omrRows = picked.map((_, idx) => `
+      <div class="omr-row">
+        <span class="omr-q">${String(idx + 1).padStart(3, "0")}</span>
+        <span class="bub">A</span><span class="bub">B</span><span class="bub">C</span><span class="bub">D</span>
+      </div>`).join("");
+
+    const keyCells = picked.map((q, idx) => `<div class="key-cell"><strong>${idx + 1}.</strong> ${letters[q.answer] || q.answer + 1}</div>`).join("");
+
+    const w = window.open("", "_blank");
+    if (!w) { alert("Please allow popups to open the Printable Question Paper & OMR Sheet."); return; }
+    w.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>${paperTitle}</title><style>
+      @page { size: A4; margin: 12mm; }
+      body { font-family: "Segoe UI", Arial, sans-serif; color: #0f172a; font-size: 10pt; line-height: 1.45; }
+      .paper-hdr { border-bottom: 2.5px solid #1e3a8a; padding-bottom: 8px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: flex-end; }
+      .paper-hdr h1 { font-size: 14pt; margin: 0; color: #1e3a8a; }
+      .pq-item { border-bottom: 1px solid #e2e8f0; padding: 9px 0; page-break-inside: avoid; break-inside: avoid; }
+      .pq-head { margin-bottom: 4px; }
+      .pq-meta { font-size: 8pt; color: #64748b; }
+      .pq-stem p { margin: 2px 0 5px; }
+      .stmt-list { margin: 4px 0 6px 20px; }
+      .match-table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 9pt; }
+      .match-table th, .match-table td { border: 1px solid #94a3b8; padding: 4px 7px; text-align: left; }
+      .pq-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; margin-top: 6px; padding-left: 10px; }
+      .page-break { page-break-before: always; break-before: page; }
+      .omr-meta { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; border: 1.5px solid #0f172a; padding: 8px 10px; margin-bottom: 12px; font-size: 9pt; }
+      .omr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px 14px; }
+      .omr-row { display: flex; align-items: center; gap: 6px; font-size: 8.5pt; padding: 2px 0; border-bottom: 1px dotted #cbd5e1; }
+      .omr-q { font-weight: 700; width: 26px; }
+      .bub { width: 16px; height: 16px; border: 1.3px solid #0f172a; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 7.5pt; font-weight: 700; }
+      .key-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 10px; }
+      .key-cell { border: 1px solid #cbd5e1; padding: 5px 8px; border-radius: 4px; font-size: 9pt; }
+    </style></head><body>
+      <div class="paper-hdr">
+        <div><h1>PRIYADARSHI EDUTECH — रुक जाना नहीं</h1><div style="font-size:9.5pt;font-weight:700;">${paperTitle}</div></div>
+        <div style="text-align:right;font-size:8.5pt;">Scheme: <strong>${sc.label}</strong><br>Total Qs: <strong>${picked.length}</strong></div>
+      </div>
+      ${qBlocks}
+      <div class="page-break">
+        <div class="paper-hdr"><div><h1>BLANK OMR ANSWER SHEET</h1><div style="font-size:9pt;">${paperTitle}</div></div><div style="font-size:8.5pt;">Darken circles completely with Black/Blue Pen</div></div>
+        <div class="omr-meta"><div>Name: _____________________</div><div>Date: _______________</div><div>Score: _______ / ${picked.length}</div></div>
+        <div class="omr-grid">${omrRows}</div>
+      </div>
+      <div class="page-break">
+        <div class="paper-hdr"><div><h1>ANSWER KEY</h1><div style="font-size:9pt;">${paperTitle}</div></div><div style="font-size:8.5pt;">Self-Evaluation Key</div></div>
+        <div class="key-grid">${keyCells}</div>
+      </div>
+      <script>window.onload=()=>window.print();<\/script>
+    </body></html>`);
+    w.document.close();
+  };
+  document.getElementById("presetWrongSkip").onclick = () => { const pool = BANK.filter(q => state.mistakes[q.uid] || state.skipped[q.uid]); if (!pool.length) { alert("No Wrong or Skipped questions recorded yet!"); return; } startSession({ title: `Wrong + Skipped Re-Test (${pool.length} Qs)`, questions: shuffleArray(pool), mode: "practice", scheme: "bpsc", minutes: 0, autoClean: true, strict: false }); };
+
+  ["vSearch", "vTopic", "vYear"].forEach(id => document.getElementById(id).addEventListener(id === "vSearch" ? "input" : "change", renderVault));
+  document.getElementById("retestCurrentVaultBtn").onclick = () => { const list = getVaultQuestions(activeVaultSub); if (!list.length) return; startSession({ title: `${activeVaultSub.toUpperCase()} Vault Re-Test (${list.length} Qs)`, questions: shuffleArray(list), mode: "practice", scheme: "bpsc", minutes: 0, autoClean: true, strict: false }); };
+  document.getElementById("printVaultBtn").onclick = () => window.print();
+  document.getElementById("clearCurrentVaultBtn").onclick = () => { if (!confirm(`Clear all items in the ${activeVaultSub.toUpperCase()} tab?`)) return; if (activeVaultSub === "wrong") state.mistakes = {}; else if (activeVaultSub === "skipped") state.skipped = {}; else state.qBookmarks = []; saveState(); renderVault(); updatePoolCount(); };
+  document.getElementById("clearHistoryBtn").onclick = () => { if (!state.mockHistory.length || !confirm("Clear all mock score history?")) return; state.mockHistory = []; saveState(); renderAnalytics(); };
+
+  document.getElementById("timerBtn").onclick = () => { if (!session || session.submitted) return; if (session.strict) { alert("Strict Exam Mode is ON — timer cannot be paused."); return; } session.paused = !session.paused; updateTimerText(); };
+  document.getElementById("elimToggleBtn").onclick = () => { if (!session) return; session.elimMode = !session.elimMode; const b = document.getElementById("elimToggleBtn"); b.textContent = session.elimMode ? "✂ Eliminate: ON" : "✂ Eliminate: OFF"; b.classList.toggle("active", session.elimMode); };
+  document.getElementById("submitTopBtn").onclick = () => submitSession(false);
+  document.getElementById("submitBottomBtn").onclick = () => submitSession(false);
+  document.getElementById("exitRunnerBtn").onclick = exitRunner;
+  document.getElementById("backToLobbyBtn").onclick = exitRunner;
+  document.getElementById("retakeWrongBtn").onclick = () => { if (!session) return; const ws = session.questions.filter((q, i) => session.answers[i] === undefined || session.answers[i] !== q.answer); if (ws.length) startSession({ title: `Retake Wrong + Skipped (${ws.length} Qs)`, questions: shuffleArray(ws), mode: "practice", scheme: session.scheme, minutes: 0, autoClean: true, strict: false }); };
+  document.getElementById("prevQBtn").onclick = () => { if (session && session.cur > 0) { session.cur--; renderQuestion(); renderPalette(); } };
+  document.getElementById("nextQBtn").onclick = () => { if (session && session.cur < session.questions.length - 1) { session.cur++; renderQuestion(); renderPalette(); } };
+  document.getElementById("clearRespBtn").onclick = () => { if (!session || session.submitted) return; delete session.answers[session.cur]; renderQuestion(); renderPalette(); };
+  document.getElementById("qReviewBtn").onclick = () => { if (!session) return; if (session.marked[session.cur]) delete session.marked[session.cur]; else session.marked[session.cur] = true; renderQuestion(); renderPalette(); };
+  document.getElementById("qBookmarkBtn").onclick = () => { if (!session) return; const uid = session.questions[session.cur].uid; state.qBookmarks = state.qBookmarks.includes(uid) ? state.qBookmarks.filter(x => x !== uid) : [...state.qBookmarks, uid]; saveState(); renderQuestion(); };
+  document.querySelectorAll("#reviewFilterPills .pill").forEach(p => { p.onclick = () => { if (!session) return; document.querySelectorAll("#reviewFilterPills .pill").forEach(x => x.classList.remove("active")); p.classList.add("active"); session.reviewFilter = p.dataset.rf; const vis = getVisibleIndices(); if (vis.length) session.cur = vis[0]; renderQuestion(); renderPalette(); }; });
+
+  function init() {
+    loadState(); applyTheme();
+    BANK = Array.isArray(window.QUESTIONS_BANK) ? window.QUESTIONS_BANK : [];
+    populateDropdowns(); updateBadges(); updatePoolCount();
+    const params = new URLSearchParams(location.search);
+    const reqTab = params.get("tab"), reqSub = params.get("sub"), reqTest = params.get("test"), reqRetest = params.get("retest");
+    if (reqTest) {
+      const testQs = BANK.filter(q => q.quizId === reqTest);
+      if (testQs.length) { startSession({ title: `${testQs[0].code} (Tracked Practice)`, questions: testQs, mode: "practice", scheme: "bpsc", minutes: 30, autoClean: true, strict: false, singleQuizId: reqTest }); return; }
+    }
+    if (params.get("weakest") === "1") {
+      launchWeakestDrill(); return;
+    }
+    if (reqRetest === "wrong_skipped") {
+      const pool = BANK.filter(q => state.mistakes[q.uid] || state.skipped[q.uid]);
+      if (pool.length) { startSession({ title: `Wrong + Skipped Re-Test (${pool.length} Qs)`, questions: shuffleArray(pool), mode: "practice", scheme: "bpsc", minutes: 0, autoClean: true, strict: false }); return; }
+    }
+    if (reqTab === "vault" || reqTab === "mistakes") {
+      if (reqSub && ["wrong", "skipped", "bookmarked"].includes(reqSub)) activeVaultSub = reqSub;
+      switchTab("vault");
+    } else if (reqTab === "history") switchTab("history");
+  }
+  init();
+})();
+</script>
+</body>
+</html>

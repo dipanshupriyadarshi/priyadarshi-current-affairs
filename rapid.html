@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5-Minute Rapid-Fire &amp; One-Liner Mode | Priyadarshi Edutech</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-hover: #172554;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --amber: #f59e0b;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --warn-bg: #fffbeb;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --amber: #fbbf24;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --warn-bg: #451a03;
+    --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh;
+  }
+  .topbar {
+    background: #0f172a; color: #f8fafc; padding: 13px 20px; position: sticky; top: 0; z-index: 100;
+    border-bottom: 3px solid var(--amber); box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+  }
+  .topbar-inner {
+    max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap;
+    align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .brand-title { display: flex; align-items: center; gap: 10px; font-size: 1.06rem; font-weight: 800; }
+  .brand-badge { background: var(--amber); color: #0f172a; font-size: 0.7rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .top-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .top-btn {
+    background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 6px 12px;
+    border-radius: 999px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .top-btn:hover { background: #334155; border-color: var(--amber); }
+  .top-btn.active { background: #0f766e; border-color: #2dd4bf; }
+
+  .container { max-width: 1120px; margin: 0 auto; padding: 20px 18px 60px; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow); margin-bottom: 16px;
+  }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .filter-row select, .filter-row input {
+    padding: 8px 11px; border-radius: 9px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); font-size: 0.84rem; font-weight: 600;
+  }
+  .btn-primary {
+    background: var(--primary); color: #fff; border: none; padding: 9px 16px;
+    border-radius: 9px; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+  }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-secondary {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    padding: 8px 12px; border-radius: 9px; font-size: 0.82rem; font-weight: 600;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 5px; text-decoration: none;
+  }
+  .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+
+  /* Card Stage */
+  .stage-card {
+    background: var(--surface); border: 1.5px solid var(--border);
+    border-radius: 16px; padding: 24px; box-shadow: var(--shadow);
+    min-height: 360px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+  }
+  .card-meta {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .chip {
+    font-size: 0.74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted);
+  }
+  .chip.num { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  .q-stem { font-size: 1.02rem; }
+  .q-stem p { margin-bottom: 8px; }
+  .q-ask { font-weight: 700; margin-top: 10px; }
+  .stmt-list { margin: 8px 0 10px 22px; }
+  .stmt-list li { margin-bottom: 6px; }
+  .stmt-box { background: var(--surface-2); border-left: 4px solid var(--primary); padding: 10px 14px; border-radius: 8px; margin: 8px 0; }
+  .match-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.9rem; }
+  .match-table th, .match-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+  .match-table th { background: var(--surface-2); }
+
+  .mini-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-top: 12px; }
+  .mini-opt {
+    padding: 9px 12px; border-radius: 9px; border: 1px solid var(--border);
+    background: var(--surface-2); font-size: 0.88rem;
+  }
+  .mini-opt.correct-opt { background: var(--success-bg); border-color: var(--success); font-weight: 700; }
+
+  .answer-reveal {
+    background: var(--success-bg); border: 1.5px solid var(--success);
+    border-radius: 12px; padding: 15px 17px; font-size: 0.92rem; line-height: 1.65;
+  }
+  .elim-box {
+    margin-top: 10px; background: var(--warn-bg); border: 1px solid var(--amber);
+    border-radius: 10px; padding: 11px 14px; font-size: 0.87rem;
+  }
+  .hidden { display: none !important; }
+
+  .nav-footer {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .progress-line { width: 100%; height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+  .progress-line-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary), var(--accent)); transition: width 0.25s; }
+
+  .toast {
+    position: fixed; bottom: 20px; right: 20px; background: #0f172a; color: #fff;
+    padding: 9px 16px; border-radius: 9px; font-size: 0.82rem; font-weight: 600;
+    opacity: 0; transform: translateY(10px); transition: all 0.2s; pointer-events: none; z-index: 900;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-title">
+      <span class="brand-badge">⚡ RAPID-FIRE</span>
+      <span>5-Minute One-Liner &amp; Fact Revision</span>
+    </div>
+    <div class="top-actions">
+      <button id="sprintBtn" class="top-btn" title="Start 5-Minute Rapid Sprint Countdown">⏱ <span id="sprintLabel">5:00 Sprint</span></button>
+      <a href="index.html" class="top-btn">← Portal</a>
+      <a href="mock.html" class="top-btn">⚡ Mock Builder</a>
+      <button id="themeBtn" class="top-btn">🌙 Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="panel">
+    <div class="filter-row">
+      <select id="rYear"><option value="All">All Years</option></select>
+      <select id="rTopic"><option value="All">All Subjects</option></select>
+      <select id="rPool">
+        <option value="all">Pool: All Questions</option>
+        <option value="wrong_skipped">Pool: Wrong + Skipped Only</option>
+        <option value="bookmarked">Pool: Bookmarked Qs Only</option>
+        <option value="tough">Pool: Tough Only</option>
+      </select>
+      <select id="rDisplayMode">
+        <option value="flip">Mode: Flip Card (Space to Reveal)</option>
+        <option value="oneliner">Mode: One-Liner (Always Show Answer)</option>
+      </select>
+      <button id="shuffleBtn" class="btn-secondary">🔀 Shuffle</button>
+      <button id="autoPlayBtn" class="btn-secondary">▶ Auto-Slide (8s)</button>
+      <span id="reviewedStats" style="margin-left:auto;font-size:0.82rem;font-weight:700;color:var(--accent);">Reviewed: 0 cards</span>
+    </div>
+  </section>
+
+  <div class="progress-line"><div class="progress-line-fill" id="progFill"></div></div>
+
+  <article class="stage-card" id="stageCard">
+    <div>
+      <div class="card-meta">
+        <div class="chips" id="cardChips"></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <a id="srcPdfLink" href="#" target="_blank" class="btn-secondary" style="padding:4px 9px;font-size:0.76rem;">📖 PDF</a>
+          <button id="bmQBtn" class="btn-secondary" style="padding:4px 9px;font-size:0.76rem;">☆ Bookmark (B)</button>
+          <button id="addFcBtn" class="btn-secondary" style="padding:4px 9px;font-size:0.76rem;">🗂 + Flashcard (F)</button>
+        </div>
+      </div>
+
+      <div class="q-stem" id="rStem" style="margin-top:14px;"></div>
+      <div class="mini-opts" id="rOpts"></div>
+
+      <div id="revealTriggerWrap" style="text-align:center;margin-top:18px;">
+        <button id="revealBtn" class="btn-primary" style="padding:11px 26px;">👁 Reveal Answer &amp; Key Facts (Space)</button>
+      </div>
+
+      <div id="answerBlock" class="hidden" style="margin-top:16px;">
+        <div class="answer-reveal" id="rExp"></div>
+        <div class="elim-box hidden" id="rElim"></div>
+      </div>
+    </div>
+
+    <div class="nav-footer">
+      <button id="prevBtn" class="btn-secondary">◀ Prev (←)</button>
+      <span style="font-size:0.78rem;color:var(--text-muted);">Shortcuts: <strong>Space</strong> Reveal &bull; <strong>← / →</strong> Navigate &bull; <strong>B</strong> Bookmark &bull; <strong>F</strong> Flashcard</span>
+      <button id="nextBtn" class="btn-primary">Next Card (→) ▶</button>
+    </div>
+  </article>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="questions-bank.js"></script>
+<script>
+(() => {
+  const STATE_KEY = "priyadarshi_edutech_v3";
+  let BANK = [];
+  let deck = [];
+  let cur = 0;
+  let revealed = false;
+  let reviewedCount = 0;
+  let seenSet = new Set();
+  let sprintRunning = false, sprintSec = 300, sprintTimer = null;
+  let autoPlayTimer = null;
+
+  let state = { mistakes: {}, skipped: {}, qBookmarks: [], flashcards: [], studyLog: {}, theme: "light" };
+
+  function todayKey() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+  function loadState() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STATE_KEY));
+      if (s) state = { ...state, ...s, mistakes: s.mistakes || {}, skipped: s.skipped || {}, qBookmarks: s.qBookmarks || [], flashcards: s.flashcards || [], studyLog: s.studyLog || {} };
+    } catch (e) {}
+  }
+  function saveState() { localStorage.setItem(STATE_KEY, JSON.stringify(state)); }
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀ Light" : "🌙 Dark";
+  }
+  function showToast(msg) {
+    const t = document.getElementById("toast");
+    t.textContent = msg; t.classList.add("show");
+    clearTimeout(t._tm); t._tm = setTimeout(() => t.classList.remove("show"), 2000);
+  }
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  function stripHtml(h) {
+    const d = document.createElement("div"); d.innerHTML = h || "";
+    return (d.textContent || d.innerText || "").replace(/\s+/g, " ").trim();
+  }
+
+  function rebuildDeck(doShuffle = true) {
+    const yr = document.getElementById("rYear").value;
+    const tp = document.getElementById("rTopic").value;
+    const pl = document.getElementById("rPool").value;
+    const bmSet = new Set(state.qBookmarks);
+    let list = BANK.filter(q => {
+      if (yr !== "All" && String(q.year) !== yr) return false;
+      if (tp !== "All" && !(q.topics || []).includes(tp)) return false;
+      if (pl === "wrong_skipped" && !state.mistakes[q.uid] && !state.skipped[q.uid]) return false;
+      if (pl === "bookmarked" && !bmSet.has(q.uid)) return false;
+      if (pl === "tough" && (q.difficulty || "").toLowerCase() !== "tough") return false;
+      return true;
+    });
+    deck = doShuffle ? shuffle(list) : list;
+    cur = 0; revealed = false;
+    renderCard();
+  }
+
+  function renderCard() {
+    const mode = document.getElementById("rDisplayMode").value;
+    const showAns = mode === "oneliner" || revealed;
+    if (!deck.length) {
+      document.getElementById("cardChips").innerHTML = `<span class="chip num">0 Cards</span>`;
+      document.getElementById("rStem").innerHTML = `<p style="text-align:center;color:var(--text-muted);padding:30px;">No questions match this filter. Switch Pool to "All Questions".</p>`;
+      document.getElementById("rOpts").innerHTML = "";
+      document.getElementById("revealTriggerWrap").classList.add("hidden");
+      document.getElementById("answerBlock").classList.add("hidden");
+      document.getElementById("progFill").style.width = "0%";
+      return;
+    }
+
+    const q = deck[cur];
+    if (!seenSet.has(q.uid)) {
+      seenSet.add(q.uid);
+      reviewedCount++;
+      document.getElementById("reviewedStats").textContent = `Reviewed: ${reviewedCount} cards`;
+    }
+
+    document.getElementById("progFill").style.width = `${Math.round(((cur + 1) / deck.length) * 100)}%`;
+    document.getElementById("cardChips").innerHTML = `
+      <span class="chip num">Card ${cur + 1} / ${deck.length}</span>
+      <span class="chip">${q.code} (${q.month})</span>
+      <span class="chip">${q.difficulty || "Moderate"}</span>
+      <span class="chip">${(q.topics || [])[0] || "General"}</span>`;
+
+    const pdfLink = document.getElementById("srcPdfLink");
+    if (q.pdf) { pdfLink.classList.remove("hidden"); pdfLink.href = `reader.html?id=${encodeURIComponent(q.quizId)}`; }
+    else pdfLink.classList.add("hidden");
+
+    const isBm = state.qBookmarks.includes(q.uid);
+    document.getElementById("bmQBtn").textContent = isBm ? "★ Bookmarked (B)" : "☆ Bookmark (B)";
+
+    document.getElementById("rStem").innerHTML = q.stem || "";
+    const letters = ["A", "B", "C", "D", "E"];
+    document.getElementById("rOpts").innerHTML = (q.options || []).map((o, i) => `
+      <div class="mini-opt ${showAns && i === q.answer ? 'correct-opt' : ''}">
+        <strong>(${letters[i] || i + 1})</strong> ${o} ${showAns && i === q.answer ? ' ✓' : ''}
+      </div>`).join("");
+
+    document.getElementById("revealTriggerWrap").classList.toggle("hidden", showAns);
+    document.getElementById("answerBlock").classList.toggle("hidden", !showAns);
+    if (showAns) {
+      document.getElementById("rExp").innerHTML = `<strong>✓ Correct Answer: (${letters[q.answer] || q.answer + 1}) ${q.options[q.answer] || ""}</strong><br><br>${q.explanation || ""}`;
+      const elimEl = document.getElementById("rElim");
+      if (q.elimination) { elimEl.classList.remove("hidden"); elimEl.innerHTML = `<strong>✂ Rapid Tip:</strong> ${q.elimination}`; }
+      else elimEl.classList.add("hidden");
+    }
+
+    document.getElementById("prevBtn").disabled = cur <= 0;
+    document.getElementById("nextBtn").disabled = cur >= deck.length - 1;
+  }
+
+  function nextCard() {
+    if (!deck.length) return;
+    if (cur < deck.length - 1) { cur++; revealed = false; renderCard(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+    else showToast("Reached end of deck — click Shuffle for another round!");
+  }
+  function prevCard() {
+    if (cur > 0) { cur--; revealed = false; renderCard(); }
+  }
+
+  // Events
+  document.getElementById("themeBtn").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); saveState(); };
+  ["rYear", "rTopic", "rPool"].forEach(id => document.getElementById(id).onchange = () => rebuildDeck(true));
+  document.getElementById("rDisplayMode").onchange = renderCard;
+  document.getElementById("shuffleBtn").onclick = () => { deck = shuffle(deck); cur = 0; revealed = false; renderCard(); showToast("Deck shuffled!"); };
+  document.getElementById("revealBtn").onclick = () => { revealed = true; renderCard(); };
+  document.getElementById("nextBtn").onclick = nextCard;
+  document.getElementById("prevBtn").onclick = prevCard;
+
+  document.getElementById("bmQBtn").onclick = () => {
+    if (!deck.length) return;
+    const uid = deck[cur].uid;
+    state.qBookmarks = state.qBookmarks.includes(uid) ? state.qBookmarks.filter(x => x !== uid) : [...state.qBookmarks, uid];
+    saveState(); renderCard(); showToast(state.qBookmarks.includes(uid) ? "Saved to Bookmarked Vault!" : "Removed bookmark");
+  };
+  document.getElementById("addFcBtn").onclick = () => {
+    if (!deck.length) return;
+    const q = deck[cur], letters = ["A", "B", "C", "D", "E"];
+    const front = `${q.code}: ${stripHtml(q.stem).slice(0, 220)}`;
+    const back = `Ans: (${letters[q.answer]}) ${q.options[q.answer] || ""} — ${stripHtml(q.explanation).slice(0, 320)}`;
+    state.flashcards.push({ id: "fc_" + Date.now(), quizId: q.quizId, front, back, mastered: false, createdAt: Date.now() });
+    saveState(); showToast("Added to Flashcards!");
+  };
+
+  // 5-Minute Sprint Timer
+  function updateSprintUI() {
+    const m = Math.floor(sprintSec / 60), s = sprintSec % 60;
+    document.getElementById("sprintLabel").textContent = sprintRunning ? `${m}:${String(s).padStart(2, "0")}` : "5:00 Sprint";
+    document.getElementById("sprintBtn").classList.toggle("active", sprintRunning);
+  }
+  document.getElementById("sprintBtn").onclick = () => {
+    if (sprintRunning) { sprintRunning = false; clearInterval(sprintTimer); updateSprintUI(); return; }
+    sprintRunning = true; sprintSec = 300; updateSprintUI();
+    sprintTimer = setInterval(() => {
+      sprintSec--;
+      updateSprintUI();
+      if (sprintSec <= 0) {
+        sprintRunning = false; clearInterval(sprintTimer); updateSprintUI();
+        const k = todayKey(); state.studyLog[k] = (state.studyLog[k] || 0) + 5; saveState();
+        alert(`🎉 5-Minute Rapid-Fire Sprint complete! You revised ${reviewedCount} cards (+5m added to streak).`);
+      }
+    }, 1000);
+  };
+
+  // Auto-Slide Mode
+  document.getElementById("autoPlayBtn").onclick = () => {
+    const btn = document.getElementById("autoPlayBtn");
+    if (autoPlayTimer) {
+      clearInterval(autoPlayTimer); autoPlayTimer = null;
+      btn.textContent = "▶ Auto-Slide (8s)"; btn.style.borderColor = "";
+    } else {
+      document.getElementById("rDisplayMode").value = "oneliner"; renderCard();
+      autoPlayTimer = setInterval(() => { if (cur < deck.length - 1) nextCard(); else { clearInterval(autoPlayTimer); autoPlayTimer = null; btn.textContent = "▶ Auto-Slide (8s)"; } }, 8000);
+      btn.textContent = "⏹ Stop Auto-Slide"; btn.style.borderColor = "var(--accent)";
+    }
+  };
+
+  // Keyboard Shortcuts
+  document.addEventListener("keydown", (e) => {
+    const tag = (e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "select" || tag === "textarea") return;
+    if (e.code === "Space") { e.preventDefault(); if (!revealed && document.getElementById("rDisplayMode").value === "flip") { revealed = true; renderCard(); } else nextCard(); }
+    else if (e.key === "ArrowRight") nextCard();
+    else if (e.key === "ArrowLeft") prevCard();
+    else if (e.key.toLowerCase() === "b") document.getElementById("bmQBtn").click();
+    else if (e.key.toLowerCase() === "f") document.getElementById("addFcBtn").click();
+  });
+
+  function init() {
+    loadState(); applyTheme();
+    BANK = Array.isArray(window.QUESTIONS_BANK) ? window.QUESTIONS_BANK : [];
+    const years = [...new Set(BANK.map(q => q.year))].sort((a, b) => b - a);
+    const topics = [...new Set(BANK.flatMap(q => q.topics || []))].sort();
+    document.getElementById("rYear").innerHTML = `<option value="All">All Years</option>` + years.map(y => `<option value="${y}">${y}</option>`).join("");
+    document.getElementById("rTopic").innerHTML = `<option value="All">All Subjects</option>` + topics.map(t => `<option value="${t}">${t}</option>`).join("");
+    rebuildDeck(true);
+  }
+  init();
+})();
+</script>
+</body>
+</html>

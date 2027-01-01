@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 18 — Asian Medals, Global Indices, Official Data Prints &amp; Flagship Totals (Feb 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 18 / 50</span>
+        <span>Asian Medals, Global Indices, Official Data Prints &amp; Flagship Totals — February 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 18</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 18 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Asian Medals, Global Indices, Official Data Prints &amp; Flagship Totals — February 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 18</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Asian Shooting & Indoor Athletics Championships (Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's performance at two Asian championships in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>At the Asian Rifle/Pistol Championship 2026 in New Delhi, India topped the medal table with 94 medals, including 51 golds.</li>\n            <li>At the 12th Asian Indoor Athletics Championships 2026 in Tianjin (China), India finished 6th with 5 medals, with Tejaswin Shankar (men's heptathlon) winning India's only gold medal.</li>\n            <li>At the Asian Rifle/Pistol Championship 2026, Esha Singh won women's 10 m air pistol gold while Elavenil Valarivan won women's 10 m air rifle gold and also paired with Arjun Babuta for 10 m air rifle mixed team gold.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Asian sports highlights of February 2026 are exact:<br>1. Asian Rifle/Pistol Championship (New Delhi): India #1 — <strong>94 medals (51 gold)</strong>.<br>2. 12th Asian Indoor Athletics (Tianjin, China): China #1; India 6th (5 medals; <strong>Tejaswin Shankar</strong> only gold in men's heptathlon).<br>3. Shooting golds: Esha Singh (10m air pistol), Elavenil Valarivan (10m air rifle + mixed team with Arjun Babuta), Rudrankksh Patil (men's 10m air rifle), Aishwary Pratap Singh Tomar (50m 3P), Amanpreet Singh (25m centre fire), Gurpreet Singh (25m standard pistol).", "elimination": "Every event–shooter discipline matches cleanly (Esha = pistol, Elavenil &amp; Arjun Babuta = rifle, Tejaswin Shankar = heptathlon) → <strong>All three</strong>."}, {"id": 2, "type": "Match the Following", "topic": "Sports Winners (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Major Sports Tournament — Jan/Feb 2026)</strong> with <strong>List-II (Champion &amp; Runner-up)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Tournament)</th><th>List-II (Champion &amp; Runner-up)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Ranji Trophy 2025-26 (Hubballi, Karnataka)</td><td>1. Services — 8th title (beat Keralam at Dhakuakhana, Assam)</td></tr>\n                <tr><td>B. Women's Premier League (WPL) 2026 (Vadodara)</td><td>2. Jammu &amp; Kashmir — 1st title (beat Karnataka; captain Paras Dogra)</td></tr>\n                <tr><td>C. 79th Santosh Trophy (National Football)</td><td>3. Elena Rybakina (Kazakhstan) — 2nd Grand Slam (beat Aryna Sabalenka)</td></tr>\n                <tr><td>D. Australian Open 2026 — Women's Singles</td><td>4. Royal Challengers Bengaluru — 2nd title (beat Delhi Capitals; captain Smriti Mandhana)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-4, C-1, D-3", "A-2, B-1, C-4, D-3", "A-4, B-2, C-1, D-3", "A-2, B-4, C-3, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Historic Ranji Trophy 2025-26 triumph: <strong>Jammu &amp; Kashmir</strong> (captain Paras Dogra) beat Karnataka at Hubballi in J&amp;K's very first Ranji final!</li><li><strong>B–4:</strong> RCB (captain Smriti Mandhana) beat Delhi Capitals at Vadodara for their 2nd WPL title.</li><li><strong>C–1:</strong> Services beat Keralam at Dhakuakhana (Assam) for their 8th Santosh Trophy title.</li><li><strong>D–3:</strong> Elena Rybakina beat Aryna Sabalenka at Melbourne (while Carlos Alcaraz beat Novak Djokovic for his 1st Australian Open / 7th Grand Slam title).</li></ul>", "elimination": "Sport matching locks all four in 3 seconds: Santosh Trophy = Football/Services (<strong>C–1</strong>, eliminates B & D), WPL = Smriti Mandhana/RCB (<strong>B–4</strong>, eliminates C) → locks (A)!"}, {"id": 3, "type": "Statement-Based", "topic": "Statues, Memorials & Heritage (Feb 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding statues unveiled in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 23 February 2026, President Droupadi Murmu unveiled a bust of C. Rajagopalachari at Rashtrapati Bhavan, New Delhi, replacing the bust of British architect Edwin Lutyens.</li>\n            <li>On 17 February 2026, Union Home Minister Amit Shah unveiled a 21-foot-high equestrian statue of Chhatrapati Shivaji Maharaj at Gandhinagar, Gujarat.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Replacing Edwin Lutyens's bust with that of India's first and only Indian Governor-General <strong>C. Rajagopalachari</strong> at Rashtrapati Bhavan (23 Feb 2026) and Amit Shah's unveiling of Chhatrapati Shivaji Maharaj's 21-ft equestrian statue in Gandhinagar (17 Feb 2026) are both exact.", "elimination": "C. Rajagopalachari was the first Indian occupant of Rashtrapati Bhavan (as Governor-General), making his bust replacing colonial architect Edwin Lutyens a landmark decolonisation gesture → (C)."}, {"id": 4, "type": "Statement-Based", "topic": "Global Indices: CPI 2025 & Network Readiness Index 2025", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two international indices published recently:</p>\n        <ol class=\"stmt-list\">\n            <li>In the <em>Corruption Perceptions Index (CPI) 2025</em> published by Transparency International (Berlin), India improved to 91st out of 182 countries with a score of 39 (up from 96th, score 38 in 2024).</li>\n            <li>In CPI 2025, Denmark topped the index for the 8th consecutive year (score 89), followed by Finland (88) and Singapore (84).</li>\n            <li>In the <em>Network Readiness Index (NRI) 2025</em> published by the Portulans Institute (Washington DC), India improved to 45th out of 127 countries (up from 49th in 2024), with the USA on top followed by Finland and Singapore.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three index highlights are 100% accurate:<br>1. <strong>CPI 2025 (Transparency International, Berlin):</strong> India <strong>91st / 182</strong> (score 39; 2024: 96th, score 38).<br>2. CPI 2025 Top 3: <strong>Denmark (89, 8th straight year) &gt; Finland (88) &gt; Singapore (84)</strong>.<br>3. <strong>NRI 2025 (Portulans Institute, Washington DC):</strong> India <strong>45th / 127</strong> (2024: 49th); Top 3: <strong>USA &gt; Finland &gt; Singapore</strong>.", "elimination": "Check publisher–index pairs: Transparency International (Berlin) = CPI; Portulans Institute (Washington DC) = NRI (taken over from WEF). Both India rank improvements (96→91 and 49→45) check out → <strong>All three</strong>."}, {"id": 5, "type": "Assertion-Reason", "topic": "Clean Energy & Paris Agreement NDC", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's power sector milestones reported in February 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Between April 2025 and 31 January 2026, India added 52,537 MW of new power generation capacity—the highest ever in a single year (surpassing the previous record of 34,054 MW in 2024-25).</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Non-fossil fuel sources reached 50% of India's installed power generation capacity in June 2025, achieving India's Paris Agreement NDC target more than 5 years ahead of the 2030 deadline.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (52,537 MW record addition in Apr 2025–Jan 2026; 50% non-fossil installed capacity achieved in June 2025, &gt;5 years ahead of India's 2030 NDC). However, reaching 50% non-fossil share in June 2025 is an <em>outcome</em> of rapid renewable additions, not the cause explaining why total additions reached 52,537 MW through January 2026.", "elimination": "Both power-sector landmarks are verified (eliminating C and D). Test causation carefully: achieving 50% non-fossil share in June 2025 does not cause the 52,537 MW full-period capacity addition—rather the reverse! Hence (B)."}, {"id": 6, "type": "Statement-Based", "topic": "FDI, Pharma Exports, APIs & Judicial Ratio", "difficulty": "Tough", "stem": "<p>Consider the following official data prints reported in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Foreign Direct Investment (FDI) inflows during April–December 2025-26 rose to $47.87 billion (from $40.67 billion a year earlier), while International Tourist Arrivals in 2024 rose to 20.57 million (from 18.89 million in 2023).</li>\n            <li>India's pharmaceutical exports in 2024-25 stood at $30.47 billion (3rd globally by volume), while China (73.7%) &gt; European Union &gt; Singapore were India's largest import sources for APIs, bulk drugs, and drug intermediates.</li>\n            <li>India has about 22 judges in district courts per 10 lakh people, against the benchmark of 50 judges per 10 lakh people recommended by the Law Commission's 120th Report (1987).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three official economic &amp; governance data prints are exact:<br>1. FDI (Apr–Dec FY26): <strong>$47.87 bn</strong> (vs $40.67 bn); ITAs 2024: <strong>20.57 mn</strong> (vs 18.89 mn).<br>2. Pharma exports 2024-25: <strong>$30.47 bn</strong>; API import sources: <strong>China (73.7%) &gt; EU &gt; Singapore</strong>.<br>3. District judges ratio: <strong>~22 per 10 lakh</strong> vs Law Commission 120th Report (1987) norm of <strong>50 per 10 lakh</strong>.", "elimination": "Evergreen Polity Mains/Prelims anchor in Statement 3: Law Commission's 120th Report (1987) recommended <strong>50 judges per million (10 lakh)</strong>, while India sits near ~22! Paired with China's ~73.7% API dominance, <strong>All three</strong> are exact."}, {"id": 7, "type": "Pair-Based", "topic": "Conservation Sites & National Assets (February 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of official Indian conservation and national-asset counts (as of 2025 / February 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Category</th><th>Official Count</th></tr></thead>\n            <tbody>\n                <tr><td>1. Tiger Reserves (2025)</td><td>58 (up from 50 in 2020)</td></tr>\n                <tr><td>2. Elephant Reserves (2025)</td><td>33 (up from 30 in 2020)</td></tr>\n                <tr><td>3. Protected Areas (2025)</td><td>1,134 (up from 981 in 2020)</td></tr>\n                <tr><td>4. Centrally Protected Monuments / Sites</td><td>1,250</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 58 Tiger Reserves (2025).</li><li><strong>Pair 2 (Correct):</strong> 33 Elephant Reserves (2025).</li><li><strong>Pair 3 (Correct):</strong> 1,134 Protected Areas (2025).</li><li><strong>Pair 4 (Incorrect):</strong> ASI's Centrally Protected Monuments/Sites count is <strong>3,686</strong>—not 1,250!</li></ul>", "elimination": "Every Art &amp; Culture aspirant knows India has roughly <strong>3,686</strong> ASI Centrally Protected Monuments (far above 1,250)! Flagging Pair 4 eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "Nuclear Power, AIIMS, Interlinking & Industrial Corridors", "difficulty": "Moderate", "stem": "<p>Consider the following official national infrastructure counts as of February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>India has 24 nuclear power plants in commercial operation with a combined capacity of 8,780 MW.</li>\n            <li>India has 23 AIIMS institutions, of which 22 were approved under the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY).</li>\n            <li>Under the National Perspective Plan, 30 river interlinking projects have been identified, while 11 corridors are under the National Industrial Corridor Development Programme (NICDP).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three infrastructure counts are exact:<br>1. <strong>24 commercial nuclear plants</strong> (total capacity: <strong>8,780 MW</strong>).<br>2. <strong>23 AIIMS</strong> (AIIMS Delhi + 22 approved under PMSSY).<br>3. <strong>30 river interlinking projects</strong> (14 Himalayan + 16 Peninsular under NPP) &amp; <strong>11 NICDP corridors</strong>.", "elimination": "Check the classic static anchors: AIIMS Delhi (1956) + 22 PMSSY AIIMS = 23 total, and 14 Himalayan + 16 Peninsular = 30 river interlinking links! All three hold cleanly → <strong>All three</strong>."}, {"id": 9, "type": "Match the Following", "topic": "Railways & Flagship Scheme Totals (February 2026)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Indian Railways / Flagship Scheme Indicator — Feb 2026)</strong> with <strong>List-II (Official Total)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Indicator)</th><th>List-II (Official Total)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Vande Bharat (Chair Car) train services</td><td>1. 1,337 stations identified</td></tr>\n                <tr><td>B. Amrit Bharat Express train services</td><td>2. 1,297 route km (Delhi–Mumbai &amp; Delhi–Howrah routes)</td></tr>\n                <tr><td>C. Amrit Bharat Station Scheme</td><td>3. 164 train services</td></tr>\n                <tr><td>D. Kavach 4.0 commissioned route</td><td>4. 54 train services</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-4, B-3, C-1, D-2", "A-3, B-4, C-2, D-1", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> 164 Vande Bharat (Chair Car) services.</li><li><strong>B–4:</strong> 54 Amrit Bharat Express services.</li><li><strong>C–1:</strong> 1,337 stations identified under Amrit Bharat Station Scheme.</li><li><strong>D–2:</strong> 1,297 route km commissioned under Kavach 4.0 (Delhi–Mumbai &amp; Delhi–Howrah).</li></ul>", "elimination": "Unit &amp; relative-size logic makes this instant: Kavach is measured in route km (<strong>D–2</strong>, eliminates C), Stations = 1,337 (<strong>C–1</strong>, eliminates D), and Vande Bharat (launched 2019) has far more services (164) than newer Amrit Bharat Express (54) → locks (A)!"}, {"id": 10, "type": "Pair-Based", "topic": "Flagship Schemes Official Totals (Dec 2025 – Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of flagship Central Government schemes and their official cumulative totals:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Scheme / Database</th><th>Official Cumulative Figure</th></tr></thead>\n            <tbody>\n                <tr><td>1. Cooperative Societies (National Cooperative Database, Jan 2026)</td><td>8.48 lakh</td></tr>\n                <tr><td>2. Mission Amrit Sarovar (Feb 2026)</td><td>68,827 Sarovars developed</td></tr>\n                <tr><td>3. Farmer Producer Organisations (FPOs) formed (Dec 2025)</td><td>10,000 (100% of scheme's full target)</td></tr>\n                <tr><td>4. Startup India — DPIIT-recognised startups (Dec 2025)</td><td>50,000 startups</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 8.48 lakh cooperative societies on National Cooperative Database.</li><li><strong>Pair 2 (Correct):</strong> 68,827 Amrit Sarovars developed.</li><li><strong>Pair 3 (Correct):</strong> 10,000 FPOs formed (achieving the full 10,000-FPO scheme target).</li><li><strong>Pair 4 (Incorrect):</strong> Massively understated! As of December 2025, DPIIT-recognised startups under Startup India crossed <strong>2,07,135</strong> (over 2 lakh!), not 50,000!</li></ul>", "elimination": "India is the world's 3rd largest startup ecosystem—DPIIT-recognised startups crossed 1 lakh back in 2023 and hit <strong>2,07,135</strong> by Dec 2025, making '50,000' obviously outdated! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 11, "type": "Statement-Based", "topic": "Health, Rural & Solar Scheme Milestones (Dec 2025 – Jan 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following official totals reported across Central welfare &amp; digital schemes:</p>\n        <ol class=\"stmt-list\">\n            <li>Under Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP), 17,990 Jan Aushadhi Kendras were functional, while 1,82,944 Ayushman Arogya Mandirs were operational (Dec 2025).</li>\n            <li>Under DAY-NRLM, 90.91 lakh Self Help Groups (SHGs) were formed, while 2,14,904 Gram Panchayats were service-ready under BharatNet (Dec 2025).</li>\n            <li>Under PM Surya Ghar: Muft Bijli Yojana, 20,85,514 rooftop solar systems had been installed (Dec 2025), and 1,522 mandis were integrated with e-NAM (Jan 2026).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All six flagship totals across the three statements are exact official figures:<br>• Jan Aushadhi Kendras: <strong>17,990</strong>; Ayushman Arogya Mandirs: <strong>1,82,944</strong>.<br>• DAY-NRLM SHGs: <strong>90.91 lakh</strong>; BharatNet service-ready GPs: <strong>2,14,904</strong>.<br>• PM Surya Ghar rooftop solar: <strong>20,85,514</strong>; e-NAM mandis: <strong>1,522</strong>.", "elimination": "Cross-check e-NAM (1,522 mandis — matches Economic Survey 2025-26!), Ayushman Arogya Mandirs (~1.83 lakh), and BharatNet (~2.15 lakh of ~2.5 lakh GPs). All three align cleanly → <strong>All three</strong>."}, {"id": 12, "type": "Statement-Based", "topic": "Cricket & Tennis Milestones (Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding historic sporting titles won in early 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Jammu and Kashmir, captained by Paras Dogra, won its maiden Ranji Trophy title (2025-26) by defeating Karnataka at Hubballi in its very first Ranji Trophy final appearance.</li>\n            <li>Royal Challengers Bengaluru, captained by Smriti Mandhana, won their second Women's Premier League (WPL 2026) title by defeating Delhi Capitals in Vadodara.</li>\n            <li>At the Australian Open 2026 in Melbourne, Carlos Alcaraz beat Novak Djokovic to win his 1st Australian Open (7th Grand Slam overall), while Elena Rybakina beat Aryna Sabalenka for her 2nd Grand Slam title.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three landmark cricket and tennis titles are 100% accurate:<br>1. <strong>J&amp;K (Paras Dogra):</strong> 1st Ranji final &amp; 1st title (beat Karnataka at Hubballi).<br>2. <strong>RCB (Smriti Mandhana):</strong> 2nd WPL title (beat Delhi Capitals at Vadodara).<br>3. <strong>Australian Open 2026:</strong> Carlos Alcaraz (1st AO, 7th Major, beat Djokovic) &amp; Elena Rybakina (2nd Major, beat Sabalenka).", "elimination": "Notice how Statement 3 matches Test 17's Career Grand Slam milestone for Alcaraz (winning his 1st AO completed all 4 Majors!). All three statements are exact → <strong>All three</strong>."}, {"id": 13, "type": "Analytical", "topic": "Shooting Stars: Asian Rifle/Pistol Championship 2026", "difficulty": "Tough", "stem": "<p>At the <strong>Asian Rifle/Pistol Championship 2026</strong> in New Delhi (where India topped the medal table with 51 golds), match <strong>List-I (Indian Gold Medallist)</strong> with <strong>List-II (Event)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Shooter)</th><th>List-II (Gold Medal Event)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Esha Singh</td><td>1. Men's 10 m air rifle</td></tr>\n                <tr><td>B. Rudrankksh Patil</td><td>2. Men's 50 m rifle 3 positions</td></tr>\n                <tr><td>C. Aishwary Pratap Singh Tomar</td><td>3. Women's 10 m air pistol</td></tr>\n                <tr><td>D. Amanpreet Singh</td><td>4. 25 m centre fire pistol</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Esha Singh — Women's 10 m air pistol.</li><li><strong>B–1:</strong> Rudrankksh Patil — Men's 10 m air rifle.</li><li><strong>C–2:</strong> Aishwary Pratap Singh Tomar — Men's 50 m rifle 3 positions.</li><li><strong>D–4:</strong> Amanpreet Singh — 25 m centre fire pistol (Gurpreet Singh won 25 m standard pistol).</li></ul>", "elimination": "Gender clue eliminates (C) immediately (Esha Singh → Women's event, <strong>A–3</strong>). Knowing World Champion Rudrankksh Patil is a 10 m air rifle specialist (<strong>B–1</strong>, eliminates B) and Aishwary Pratap Singh Tomar is India's ace 50 m 3P shooter (<strong>C–2</strong>, eliminates D) locks (A)."}, {"id": 14, "type": "Statement-Based", "topic": "Pharma Supply Chain: India's API Import Dependence", "difficulty": "Tough", "stem": "<p>With reference to India's pharmaceutical sector data for 2024-25 reported in February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India's pharmaceutical exports reached $30.47 billion in 2024-25, maintaining India's rank as 3rd in the world in medicines by volume.</li>\n            <li>China accounted for 73.7% of India's imports of Active Pharmaceutical Ingredients (APIs), bulk drugs, and drug intermediates in 2024-25, followed by the European Union and Singapore.</li>\n            <li>India has zero dependence on China for APIs and drug intermediates.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Pharma exports = $30.47 bn (3rd by volume); API/bulk drug imports led by China (73.7%) &gt; EU &gt; Singapore.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2 (73.7% share from China!).", "elimination": "Extreme word 'zero dependence' in Statement 3 contradicts both Statement 2 and real-world Indian pharma economics. Knocking out Statement 3 leaves (B)."}, {"id": 15, "type": "Statement-Based", "topic": "Global Corruption Perceptions Index (CPI) 2025", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Corruption Perceptions Index (CPI) 2025</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is published by Berlin-based Transparency International on a scale from 0 (highly corrupt) to 100 (very clean).</li>\n            <li>India ranked 91st out of 182 countries with a score of 39, improving by 5 ranks from 96th (score 38) in 2024.</li>\n            <li>New Zealand topped the 2025 index for the first time, pushing Denmark into 4th place.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Transparency International (Berlin), 0–100 scale, India 91st/182 (score 39 vs 96th/38 in 2024).<br><strong>Statement 3 is incorrect:</strong> <strong>Denmark</strong> topped CPI 2025 for the <strong>8th year in a row</strong> (score 89), followed by Finland (88) and Singapore (84)!", "elimination": "Denmark's unbroken multi-year streak at #1 on Transparency International's CPI (8th consecutive year!) immediately flags Statement 3 as false, eliminating (C) and (D)."}, {"id": 16, "type": "Assertion-Reason", "topic": "Judiciary: District Court Judge-to-Population Ratio", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding judicial capacity in India reported in February 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> India currently has about 22 judges in district courts per 10 lakh population, which is less than half the benchmark recommended by the Law Commission of India.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> In its 120th Report (1987), the Law Commission of India recommended raising the judge-to-population ratio to 50 judges per 10 lakh people.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Because the 120th Law Commission Report (1987) set the benchmark at 50 judges per 10 lakh people, India's current ~22 judges per 10 lakh is indeed less than half (22 &lt; 25) of that recommended target.", "elimination": "Math check: half of 50 is 25, and 22 &lt; 25! Statement-II supplies the exact Law Commission benchmark explaining Statement-I's comparison → (A)."}, {"id": 17, "type": "Statement-Based", "topic": "Semicon India & Kavach 4.0 Railways Safety", "difficulty": "Moderate", "stem": "<p>Consider the following official totals as of February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Under the <em>Semicon India Programme</em>, 10 semiconductor projects have been approved.</li>\n            <li><em>Kavach 4.0</em> (indigenous Automatic Train Protection system) has been commissioned across 1,297 route km on the Delhi–Mumbai and Delhi–Howrah trunk routes.</li>\n            <li><em>Kavach 4.0</em> is an offshore naval missile defence radar installed on aircraft carriers.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> 10 Semicon India projects approved; Kavach 4.0 commissioned over 1,297 route km on Delhi–Mumbai &amp; Delhi–Howrah routes.<br><strong>Statement 3 is incorrect:</strong> <em>Kavach</em> is Indian Railways' anti-collision Automatic Train Protection system, NOT a naval radar!", "elimination": "Statements 2 and 3 directly clash on what Kavach 4.0 is! Knowing Kavach = Indian Railways safety system knocks out Statement 3 and locks (B)."}, {"id": 18, "type": "Pair-Based", "topic": "2020 vs 2025 Wildlife Conservation Expansion", "difficulty": "Tough", "stem": "<p>Consider the following pairs comparing India's wildlife conservation network between 2020 and 2025 (official print, Feb 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Protected Network</th><th>2020 → 2025 Expansion</th></tr></thead>\n            <tbody>\n                <tr><td>1. Tiger Reserves</td><td>50 (2020) → 58 (2025)</td></tr>\n                <tr><td>2. Elephant Reserves</td><td>30 (2020) → 33 (2025)</td></tr>\n                <tr><td>3. Protected Areas</td><td>981 (2020) → 1,134 (2025)</td></tr>\n                <tr><td>4. Nuclear Power Plants in commercial operation</td><td>24 plants (total capacity: 8,780 MW)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 3, "explanation": "All four official conservation and nuclear-energy benchmarks are exact:<br>1. Tiger Reserves: 50 → <strong>58</strong>.<br>2. Elephant Reserves: 30 → <strong>33</strong>.<br>3. Protected Areas: 981 → <strong>1,134</strong>.<br>4. Nuclear power plants: <strong>24</strong> in commercial operation (<strong>8,780 MW</strong>).", "elimination": "Notice every growth trajectory (50→58 Tiger Reserves, 30→33 Elephant Reserves, 981→1,134 Protected Areas) plus 24 commercial reactors = 8,780 MW is exact → <strong>All four pairs</strong>."}, {"id": 19, "type": "Analytical", "topic": "79th Santosh Trophy & Domestic Sports Venues", "difficulty": "Moderate", "stem": "<p>In the <strong>79th Santosh Trophy (National Football Championship)</strong> concluded in February 2026, which team won its 8th title, whom did it defeat in the final, and where was the final hosted?</p>", "options": ["Services beat Keralam at Dhakuakhana, Assam", "Keralam beat Services at Kochi, Keralam", "West Bengal beat Services at Kolkata, West Bengal", "Karnataka beat Jammu & Kashmir at Hubballi, Karnataka"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Services</strong> won its <strong>8th Santosh Trophy</strong> title by defeating <strong>Keralam</strong> in the final at <strong>Dhakuakhana, Assam</strong>.", "elimination": "Eliminate (D) immediately (Karnataka vs J&amp;K at Hubballi was the <em>Ranji Trophy</em> cricket final, not Santosh Trophy football!). Remembering Services' 8th Santosh Trophy win in Assam locks (A)."}, {"id": 20, "type": "Statement-Based", "topic": "Network Readiness Index (NRI) 2025", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Network Readiness Index (NRI) 2025</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is published by the Portulans Institute, Washington DC.</li>\n            <li>India climbed 4 spots to rank 45th out of 127 countries (from 49th in 2024).</li>\n            <li>China topped the overall 2025 Network Readiness Index, ahead of the USA and Finland.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Portulans Institute (Washington DC); India 45th/127 (up from 49th in 2024).<br><strong>Statement 3 is incorrect:</strong> The top three in NRI 2025 are <strong>USA &gt; Finland &gt; Singapore</strong>—not China!", "elimination": "Notice Singapore (#3) and Finland (#2) appear in the top 3 of both CPI 2025 and NRI 2025, with the <strong>USA</strong> topping NRI 2025 (not China). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 21, "type": "Statement-Based", "topic": "Decolonising Symbols & Rashtrapati Bhavan", "difficulty": "Moderate", "stem": "<p>On 23 February 2026 at Rashtrapati Bhavan, New Delhi, President Droupadi Murmu unveiled a bust of <strong>C. Rajagopalachari</strong> replacing the bust of which British figure?</p>", "options": ["Lord Mountbatten", "Edwin Lutyens", "Lord Curzon", "Herbert Baker"], "answer": 1, "explanation": "<strong>Option (B) is correct:</strong> President Droupadi Murmu unveiled the bust of C. Rajagopalachari replacing that of British architect <strong>Edwin Lutyens</strong> (the chief architect of Rashtrapati Bhavan / New Delhi).", "elimination": "Edwin Lutyens designed Viceroy's House (now Rashtrapati Bhavan)—so his bust had stood there until replaced by C. Rajagopalachari's bust on 23 Feb 2026 → (B)."}, {"id": 22, "type": "Pair-Based", "topic": "Sports Champions & Captains (Early 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of 2026 sports champions and key associated facts:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Champion</th><th>Associated Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. Jammu &amp; Kashmir (Ranji Trophy 2025-26)</td><td>Captained by Paras Dogra</td></tr>\n                <tr><td>2. Royal Challengers Bengaluru (WPL 2026)</td><td>Captained by Smriti Mandhana</td></tr>\n                <tr><td>3. Carlos Alcaraz (Australian Open 2026)</td><td>7th Grand Slam title overall (1st Australian Open)</td></tr>\n                <tr><td>4. Tejaswin Shankar (12th Asian Indoor Athletics, Tianjin)</td><td>Won India's gold in Men's Marathon</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Paras Dogra captained J&amp;K to its maiden Ranji Trophy crown.</li><li><strong>Pair 2 (Correct):</strong> Smriti Mandhana captained RCB to its 2nd WPL title.</li><li><strong>Pair 3 (Correct):</strong> Alcaraz won his 1st AO and 7th Grand Slam overall.</li><li><strong>Pair 4 (Incorrect):</strong> An <em>indoor</em> athletics championship does not even have a 42.195 km road Marathon! Tejaswin Shankar won gold in <strong>Men's Heptathlon</strong> (5,993 pts)!</li></ul>", "elimination": "Common sense! You cannot run a 42 km Marathon inside an <em>indoor</em> athletics arena—Tejaswin Shankar is India's star <strong>heptathlon</strong> / high-jump athlete! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 23, "type": "Statement-Based", "topic": "India's Paris Agreement Renewable Achievement", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's energy transition milestones:</p>\n        <ol class=\"stmt-list\">\n            <li>India achieved 50% of its installed power generation capacity from non-fossil fuel sources in June 2025, over 5 years ahead of its Paris Agreement Nationally Determined Contribution (NDC) target year of 2030.</li>\n            <li>Power generation capacity added during April 2025 – 31 January 2026 stood at 52,537 MW, beating the previous single-year record of 34,054 MW set in 2024-25.</li>\n            <li>Under PM Surya Ghar: Muft Bijli Yojana, over 20.85 lakh rooftop solar systems had been installed by December 2025.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three clean-energy milestones are exact:<br>1. <strong>50% non-fossil installed capacity:</strong> Reached in June 2025 (&gt;5 years ahead of 2030 NDC).<br>2. <strong>Record capacity addition:</strong> 52,537 MW (Apr 2025 – 31 Jan 2026) vs 34,054 MW (2024-25).<br>3. <strong>PM Surya Ghar:</strong> 20,85,514 rooftop solar systems installed (Dec 2025).", "elimination": "Check India's updated Paris NDC (50% non-fossil installed capacity by 2030)—achieving it in June 2025 is indeed 5.5 years early! All three figures reinforce one another → <strong>All three</strong>."}, {"id": 24, "type": "Statement-Based", "topic": "Cooperative, Rural & Agricultural Infrastructure", "difficulty": "Moderate", "stem": "<p>Consider the following official totals reported in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The National Cooperative Database records 8.48 lakh cooperative societies across India (January 2026).</li>\n            <li>The Central Sector Scheme for formation and promotion of 10,000 Farmer Producer Organisations (FPOs) achieved its full target of 10,000 FPOs by December 2025.</li>\n            <li>Under Mission Amrit Sarovar, 68,827 water bodies (Sarovars) had been developed as of February 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three rural &amp; cooperative totals are completely accurate: <strong>8.48 lakh</strong> cooperative societies, <strong>10,000 FPOs</strong> (full target met), and <strong>68,827 Amrit Sarovars</strong>.", "elimination": "Verify the landmark FPO scheme target (famously '10,000 FPOs'—achieved in full!) alongside 8.48L cooperatives and 68,827 Amrit Sarovars → (D)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Official Totals Revision (Test 18)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Official Metric — Dec 2025 / Feb 2026)</strong> with <strong>List-II (Exact Figure)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Official Metric)</th><th>List-II (Exact Figure)</th></tr></thead>\n            <tbody>\n                <tr><td>A. DPIIT-recognised startups (Startup India, Dec 2025)</td><td>1. 1,82,944 operational</td></tr>\n                <tr><td>B. Ayushman Arogya Mandirs (Dec 2025)</td><td>2. 2,14,904 Gram Panchayats</td></tr>\n                <tr><td>C. BharatNet service-ready Gram Panchayats (Dec 2025)</td><td>3. 2,07,135 startups</td></tr>\n                <tr><td>D. Jan Aushadhi Kendras functional (PMBJP, Dec 2025)</td><td>4. 17,990 kendras</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> 2,07,135 DPIIT-recognised startups.</li><li><strong>B–1:</strong> 1,82,944 operational Ayushman Arogya Mandirs.</li><li><strong>C–2:</strong> 2,14,904 BharatNet service-ready Gram Panchayats.</li><li><strong>D–4:</strong> 17,990 functional Jan Aushadhi Kendras.</li></ul>", "elimination": "Unit tags make this super fast: Startups = 2,07,135 (A–3, eliminates C), Gram Panchayats = 2,14,904 (C–2, eliminates B & D), and Kendras = 17,990 (D–4) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_18";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 18? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 18 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

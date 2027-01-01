@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 82 — India on the Map &amp; World on the Map Keys (September 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 82 / 98</span>
+        <span>India on the Map (16 Pins) &amp; World on the Map (12 Pins) — Puga Valley, Kishau, Jogindernagar, Hisar, Coimbatore, Dewas, Raigarh, Kandla, EDFC/WDFC, Greenland, Paris/Hague, Bishkek/Dushanbe, Nagoya &amp; Sulawesi — Sep 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 82</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 82 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">India on the Map (16 Pins) &amp; World on the Map (12 Pins) — Puga Valley, Kishau, Jogindernagar, Hisar, Coimbatore, Dewas, Raigarh, Kandla, EDFC/WDFC, Greenland, Paris/Hague, Bishkek/Dushanbe, Nagoya &amp; Sulawesi — Sep 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 82</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Match the Following", "topic": "India on the Map (September 2026): Four Indian Athletes & Their Hometowns Revealed on the Map!", "difficulty": "Tough", "stem": "<p>The September 2026 India Map spotlights the exact hometowns of four trailblazing Asian Games 2026 medallists. Match <strong>List-I (Hometown Pin)</strong> with <strong>List-II (Athlete &amp; Historic Feat)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Hometown Pin)</th><th>List-II (Athlete &amp; Feat)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Jogindernagar (Himachal Pradesh)</td><td>1. <strong>Deepika Sehrawat</strong> — 9 goals in one Asian Games hockey match vs Thailand (most by an Indian)</td></tr>\n                <tr><td>B. Hisar (Haryana)</td><td>2. <strong>Sawan Barwal</strong> — men's marathon silver (2:11:37 NR; India's 1st AG marathon medal since 1982)</td></tr>\n                <tr><td>C. Coimbatore (Tamil Nadu)</td><td>3. <strong>Jay Meena</strong> — soft tennis men's singles bronze (India's 1st AG medal in soft tennis)</td></tr>\n                <tr><td>D. Dewas (Madhya Pradesh)</td><td>4. <strong>Vithya Ramraj</strong> — women's 400 m hurdles bronze (54.75 s NR, breaking P.T. Usha's 1984 record!)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> <strong>Jogindernagar (Himachal Pradesh)</strong> = marathon runner Sawan Barwal!</li><li><strong>B–1:</strong> <strong>Hisar (Haryana)</strong> = hockey goal-machine Deepika Sehrawat!</li><li><strong>C–4:</strong> <strong>Coimbatore (Tamil Nadu)</strong> = 400 m hurdler Vithya Ramraj!</li><li><strong>D–3:</strong> <strong>Dewas (Madhya Pradesh)</strong> = soft-tennis pioneer Jay Meena!</li></ul>", "elimination": "Vithya Ramraj (Tamil Nadu name) → Coimbatore (C–4, eliminates C & D), Hisar Haryana → hockey Deepika Sehrawat (B–1, eliminates B) → locks (A)!"}, {"id": 2, "type": "Match the Following", "topic": "India on the Map (September 2026): Energy, Aerospace, Marine & Green Highway Pins", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Indian Location — September 2026 Map)</strong> with <strong>List-II (Exact National First)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (National First)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Puga Valley (Ladakh)</td><td>1. <em>Green Forge Complex</em> at NABI — India's 1st climate-simulation facility for GM crops</td></tr>\n                <tr><td>B. Mohali (Punjab)</td><td>2. India's first two geothermal wells (ONGC Energy Centre, paving way for 1 MW geothermal plant)</td></tr>\n                <tr><td>C. Raigarh (Chhattisgarh)</td><td>3. <em>HTT-40 'Ankur'</em> — 3 HAL indigenous basic trainer aircraft handed over to IAF (18 Sep 2026)</td></tr>\n                <tr><td>D. Bengaluru (Karnataka)</td><td>4. World's longest road of processed steel slag (1.85 km, Guinness Record — CSIR-CRRI + Jindal Steel)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Puga Valley (Ladakh) = India's 1st geothermal wells.</li><li><strong>B–1:</strong> Mohali (Punjab) = NABI Green Forge Complex.</li><li><strong>C–4:</strong> Raigarh (Chhattisgarh) = 1.85-km steel-slag road (Guinness Record).</li><li><strong>D–3:</strong> Bengaluru = HAL HTT-40 <em>Ankur</em> trainers.</li></ul>", "elimination": "HAL Bengaluru → HTT-40 (D–3, eliminates C), Puga Valley Ladakh → geothermal (A–2, eliminates B), Jindal Steel Raigarh → steel-slag road (C–4, eliminates D) → locks (A)!"}, {"id": 3, "type": "Match the Following", "topic": "World on the Map (September 2026): Twin-City Eurasian & Indo-Pacific Pins", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (World Map Pin — September 2026)</strong> with <strong>List-II (Exact September 2026 Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Pin)</th><th>List-II (Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Paris &amp; The Hague (Pin #3)</td><td>1. SCO Charter amended to add English (Bishkek) &amp; 25th SCO Trade Ministers (Dushanbe)</td></tr>\n                <tr><td>B. Bishkek &amp; Dushanbe (Pin #4)</td><td>2. 1st International Space Summit (Paris) &amp; Court of Arbitration Indus Waters award rejected by India (The Hague)</td></tr>\n                <tr><td>C. Seoul &amp; Changwon (Pin #5)</td><td>3. ADMM-Plus Joint Cooperation Activity maritime exercise</td></tr>\n                <tr><td>D. Subic Bay, Philippines (Pin #7)</td><td>4. 1st South Korea–Central Asia Summit (Seoul) &amp; World Shooting Para Sport gold for India (Changwon)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Paris (1st Space Summit) &amp; The Hague (Indus Waters arbitration award).</li><li><strong>B–1:</strong> Bishkek (SCO English) &amp; Dushanbe (25th SCO Trade).</li><li><strong>C–4:</strong> Seoul (ROK–Central Asia) &amp; Changwon (Para Shooting).</li><li><strong>D–3:</strong> Subic Bay, Philippines = ADMM-Plus JCA.</li></ul>", "elimination": "The Hague = international arbitration (A–2, eliminates B), Seoul/Changwon = South Korea (C–4, eliminates C & D) → locks (A)!"}, {"id": 4, "type": "Analytical", "topic": "India Spatial Geography: North-to-South Ordering of September 2026 India Map Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>September 2026 India Map locations</strong> strictly from <strong>NORTH to SOUTH</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Puga Valley (Ladakh)</li>\n            <li>Jogindernagar (Himachal Pradesh)</li>\n            <li>Dewas (Madhya Pradesh)</li>\n            <li>Coimbatore (Tamil Nadu)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct North-to-South sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "1 – 3 – 2 – 4", "2 – 1 – 3 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact latitudes moving North → South:<br>1. <strong>Puga Valley, Ladakh</strong> (~33.2°N) →<br>2. <strong>Jogindernagar, HP</strong> (~31.9°N) →<br>3. <strong>Dewas, MP</strong> (~22.9°N) →<br>4. <strong>Coimbatore, TN</strong> (~11.0°N).", "elimination": "Ladakh (1) → Himachal Pradesh (2) → Madhya Pradesh (3) → Tamil Nadu (4) is textbook North-to-South → locks (A)!"}, {"id": 5, "type": "Analytical", "topic": "World Spatial Geography: West-to-East Ordering of September 2026 World Map Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>September 2026 World Map locations</strong> strictly from <strong>WEST to EAST</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Houston, Texas (USA — G20 Energy Abundance)</li>\n            <li>New York (USA — 81st UNGA)</li>\n            <li>Colombo (Sri Lanka — Rajnath Singh visit)</li>\n            <li>Nagoya (Japan — 20th Asian Games)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct West-to-East sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "2 – 1 – 3 – 4", "1 – 3 – 2 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Longitudes moving West → East:<br>1. <strong>Houston, TX</strong> (~95.4°W) →<br>2. <strong>New York</strong> (~74.0°W — East Coast USA!) →<br>3. <strong>Colombo, Sri Lanka</strong> (~79.9°E) →<br>4. <strong>Nagoya, Japan</strong> (~136.9°E).", "elimination": "Texas (central USA, 95°W) sits clearly west of East-Coast New York (74°W), followed by Sri Lanka (80°E) and Japan (137°E) → locks <strong>1–2–3–4</strong> (A)!"}, {"id": 6, "type": "Statement-Based", "topic": "Three Gujarat Pins on the September 2026 India Map (Pins #12, #14 & #15)", "difficulty": "Moderate", "stem": "<p>Consider the following three <strong>Gujarat</strong> pins highlighted on the September 2026 India Map:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Ahmedabad (Pin #12):</em> Hosted the 3rd leg of the <strong>World Archery Para Series 2026</strong>—the very first international para-archery tournament held in India.</li>\n            <li><em>Kandla / Deendayal Port (Pin #14):</em> Foundation stone laid for India's <strong>first port-based e-methanol plant</strong> (₹2,300 cr, 150 TPD).</li>\n            <li><em>Ahmedabad–Mehsana (Pin #15):</em> First run of <strong>India's first dual-fuel LNG train</strong> (from Sabarmati station, Ahmedabad to Mehsana).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Gujarat pins on the September 2026 India Map (Ahmedabad para archery, Kandla e-methanol, Sabarmati–Mehsana LNG train) are 100% accurate!", "elimination": "Every Gujarat pin matches its exact project verbatim → <strong>All three</strong>."}, {"id": 7, "type": "Pair-Based", "topic": "September 2026 India Map — 'Also This Month' Five Highlights Audit", "difficulty": "Tough", "stem": "<p>Consider the following four pairs from the <strong>'Also This Month'</strong> box of the September 2026 India Map:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Indian Location</th><th>Exact September 2026 Event</th></tr></thead>\n            <tbody>\n                <tr><td>1. Kumbhi (Lakhimpur Kheri, UP)</td><td>₹75 cr BIRAC grant for 100-tpa PLA bioplastic pilot (+ 80,000-tpa plant at Balrampur Chini Mills)</td></tr>\n                <tr><td>2. Jodhpur (Rajasthan)</td><td><em>Exercise Tarang Shakti 2026</em> (7 partner air forces) &amp; <em>Exercise Veer Guardian-2026</em> (India–Japan)</td></tr>\n                <tr><td>3. Pithoragarh (Uttarakhand)</td><td>18th India–Mongolia joint military exercise <em>Nomadic Elephant 2026</em></td></tr>\n                <tr><td>4. Visakhapatnam (Andhra Pradesh)</td><td>India's first soil carbon credit payments to farmers under Grow Indigo's 'Aadi'</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Kumbhi (Lakhimpur Kheri, UP) = PLA bioplastic.</li><li><strong>Pair 2 (Correct):</strong> Jodhpur = Tarang Shakti + Veer Guardian-2026.</li><li><strong>Pair 3 (Correct):</strong> Pithoragarh = Nomadic Elephant 2026.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Visakhapatnam</strong> hosted the <em>Colombo Security Conclave Table Top Exercise</em> and <em>SLINEX-26</em>—while India's first <strong>soil carbon payments ('Aadi')</strong> went to farmers of <strong>Punjab and Haryana</strong>!</li></ul>", "elimination": "Visakhapatnam = Eastern Naval Command (SLINEX-26 &amp; CSC), while soil carbon payments = Punjab &amp; Haryana! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "Both Dedicated Freight Corridors Pinned on the September 2026 India Map (Pins #8 & #16)", "difficulty": "Moderate", "stem": "<p>Pinned at #8 and #16 on the September 2026 India Map upon full completion of India's 2,843-km DFC network, which exact endpoints and lengths correspond to the <strong>Eastern DFC</strong> and <strong>Western DFC</strong>?</p>", "options": ["Eastern DFC: Ludhiana (Punjab) to Sonnagar (Aurangabad, Bihar), 1,337 km | Western DFC: JNPT (Navi Mumbai) to Dadri (UP), 1,506 km", "Eastern DFC: Mumbai to Chennai, 1,506 km | Western DFC: Kolkata to Guwahati, 1,337 km", "Eastern DFC: Delhi to Patna, 500 km | Western DFC: Surat to Jaipur, 400 km", "Eastern DFC: Srinagar to Kanyakumari | Western DFC: Silchar to Porbandar"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Both corridors intersect/link via the Khurja–Dadri feeder in UP—EDFC (1,337 km, Ludhiana–Sonnagar) + WDFC (1,506 km, JNPT–Dadri) = <strong>2,843 km complete!</strong>", "elimination": "Notice (D) gives the North–South &amp; East–West NH highway corridors, not DFCs! Locks (A) instantly."}, {"id": 9, "type": "Statement-Based", "topic": "Three Overseas Indian Military Exercises in the September 2026 World Map ('Also This Month')", "difficulty": "Moderate", "stem": "<p>Which exact city-to-exercise pairing from the September 2026 World Map ('Also This Month') is 100% accurate?</p>", "options": ["Toulon (France): 24th Exercise Varuna | Lumut (Malaysia): 4th Exercise Samudra Laksamana | Oskemen (Kazakhstan): 9th Exercise KAZIND-2026", "Toulon: KAZIND-2026 | Lumut: Varuna | Oskemen: Samudra Laksamana", "Toulon: SLINEX-26 | Lumut: Yudh Abhyas | Oskemen: Tarang Shakti", "Toulon: MAITREE-XV | Lumut: Dharma Guardian | Oskemen: Veer Guardian"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Toulon</strong> (France's Mediterranean naval base) = <em>Varuna</em>; <strong>Lumut</strong> (Royal Malaysian Navy HQ) = <em>Samudra Laksamana</em>; <strong>Oskemen</strong> (eastern Kazakhstan) = <em>KAZIND-2026</em>!", "elimination": "<em>KAZ</em>IND → Kazakhstan (Oskemen) and <em>Varuna</em> → France (Toulon) lock (A) immediately!"}, {"id": 10, "type": "Statement-Based", "topic": "Three USA Pins on the September 2026 World Map (Pins #1, #11 & #12)", "difficulty": "Moderate", "stem": "<p>Which exact trio of <strong>US cities</strong> is pinned on the September 2026 World Map for (i) 81st UNGA &amp; India–Liberia shipping launch, (ii) G20 Finance Ministers &amp; Central Bank Governors, and (iii) G20 Energy Abundance Ministerial?</p>", "options": ["(i) New York, (ii) Asheville (North Carolina), and (iii) Houston (Texas)", "(i) Washington DC, (ii) Los Angeles, and (iii) Chicago", "(i) San Francisco, (ii) Miami, and (iii) Seattle", "(i) Boston, (ii) Dallas, and (iii) Denver"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Pin #1 = <strong>New York</strong> (81st UNGA + India–Liberia Group of Friends); Pin #11 = <strong>Asheville, NC</strong> (G20 FMCBG); Pin #12 = <strong>Houston, TX</strong> (America's energy capital — G20 Energy Abundance!).", "elimination": "UNGA is always in <strong>New York</strong> and US energy capital = <strong>Houston</strong> → locks (A)!"}, {"id": 11, "type": "Statement-Based", "topic": "Three Gulf / Asian Conference & Cricket Hubs in the World Map ('Also This Month')", "difficulty": "Moderate", "stem": "<p>Match the three cities listed in the September 2026 World Map ('Also This Month')—<strong>Manila, Dubai, and Doha</strong>—with their exact events:</p>", "options": ["Manila: 14th EAS-EMM & 23rd ASEAN–India Economic Ministers | Dubai: Women's T20 Asia Cup (India 8th title; Mandhana 124; Harmanpreet 150 T20Is) | Doha: 11th AIIB Annual Meeting", "Manila: 11th AIIB | Dubai: 14th EAS-EMM | Doha: Women's T20 Asia Cup", "Manila: 20th Asian Games | Dubai: 18th BRICS | Doha: 81st UNGA", "Manila: Exercise Varuna | Dubai: Exercise KAZIND | Doha: Exercise SLINEX"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Manila (Philippines, ASEAN) = EAS-EMM; Dubai (UAE) = Women's T20 Asia Cup; Doha (Qatar) = 11th AIIB Annual Meeting!", "elimination": "Philippines is an ASEAN state → Manila hosts EAS-EMM/ASEAN–India (eliminating B, C, D immediately!) → locks (A)!"}, {"id": 12, "type": "Statement-Based", "topic": "Kolkata Pin (#7, September 2026 India Map): Exact Shipyard & Vessel", "difficulty": "Moderate", "stem": "<p>Pinned at #7 (<strong>Kolkata, West Bengal</strong>) on the September 2026 India Map, at which specific shipyard did <strong>Garden Reach Shipbuilders &amp; Engineers (GRSE)</strong> launch India's first advanced ocean research vessel <strong>ORV Sagar Manthan</strong>?</p>", "options": ["Rishi Bankim Shipyard, Kolkata", "Kattupalli Shipyard, Chennai", "Mazagon Dock, Mumbai", "Cochin Shipyard, Kochi"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> GRSE launched <em>ORV Sagar Manthan</em> at its <strong>Rishi Bankim Shipyard in Kolkata</strong> (named after Bankim Chandra Chattopadhyay, composer of <em>Vande Mataram</em>!).", "elimination": "Only Option (A) is in Kolkata (West Bengal) → locks (A) in 1 second!"}, {"id": 13, "type": "Statement-Based", "topic": "Kishau Dam Pin (#2, September 2026 India Map): Exact River & Height", "difficulty": "Moderate", "stem": "<p>Pinned at #2 on the September 2026 India Map along the <strong>Uttarakhand–Himachal Pradesh border</strong>, what is the exact height and river of the <strong>Kishau Multipurpose Project</strong> (6-state agreement, National Project)?</p>", "options": ["232.6 m high dam on the Tons River (Yamuna basin)", "50 m barrage on the Ganga at Farakka", "150 m dam on the Sabarmati at Khambhat", "400 m dam on the Brahmaputra at Lohit"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Kishau Dam = <strong>232.6 m concrete gravity dam on the Tons River</strong> (Yamuna basin, UK–HP border).", "elimination": "Tons River (Yamuna basin) is the only river on the Uttarakhand–Himachal Pradesh border → locks (A)!"}, {"id": 14, "type": "Pair-Based", "topic": "September 2026 World Map — Exact Country & Milestone Audit", "difficulty": "Tough", "stem": "<p>Consider the following four pairs from the <strong>September 2026 World Map Key</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>World Pin</th><th>Exact September 2026 Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. Greenland (Pin #2, capital Nuuk)</td><td>US–Denmark–Greenland security pact (18 Sep 2026) granting USA permanent basing rights</td></tr>\n                <tr><td>2. New Zealand (Pin #8)</td><td>India–NZ FTA coming into force 20 October 2026 (100% duty-free for Indian exports)</td></tr>\n                <tr><td>3. Sulawesi, Indonesia (Pin #9)</td><td>Oldest known evidence of habitual drug use (areca-nut wear on teeth, 25,000–16,000 yrs ago)</td></tr>\n                <tr><td>4. Colombo, Sri Lanka (Pin #10)</td><td>Hosted the 20th Asian Games 2026</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Greenland = US–Denmark–Greenland permanent basing accord.</li><li><strong>Pair 2 (Correct):</strong> New Zealand = India–NZ FTA (20 Oct 2026).</li><li><strong>Pair 3 (Correct):</strong> Sulawesi = oldest habitual drug use (areca nuts).</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Nagoya (Aichi-Nagoya, Japan — Pin #6)</strong> hosted the 20th Asian Games 2026—while <strong>Colombo (Pin #10)</strong> hosted Defence Minister Rajnath Singh's historic visit (1st in ~40 years, 3 MoUs incl. L70 air defence guns)!</li></ul>", "elimination": "20th Asian Games = Aichi-Nagoya, Japan (NOT Colombo)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 15, "type": "Analytical", "topic": "India Spatial Geography: West-to-East Ordering of Four September 2026 India Map Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>September 2026 India Map locations</strong> strictly from <strong>WEST to EAST</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Kandla (Gujarat — 1st port-based e-methanol plant)</li>\n            <li>Dewas (Madhya Pradesh — Jay Meena)</li>\n            <li>Raigarh (Chhattisgarh — 1.85-km steel-slag road)</li>\n            <li>Kolkata (West Bengal — ORV Sagar Manthan)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct West-to-East sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "1 – 3 – 2 – 4", "2 – 1 – 3 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Longitudes West → East:<br>1. <strong>Kandla, Gujarat</strong> (~70.2°E) →<br>2. <strong>Dewas, MP</strong> (~76.0°E) →<br>3. <strong>Raigarh, Chhattisgarh</strong> (~83.4°E) →<br>4. <strong>Kolkata, WB</strong> (~88.4°E).", "elimination": "Kachchh Gujarat (West) → Malwa MP → Eastern Chhattisgarh → Coastal West Bengal (East) is cleanly <strong>1–2–3–4</strong> → (A)!"}, {"id": 16, "type": "Statement-Based", "topic": "Pin #3 (New Delhi, September 2026 India Map): 18th BRICS Summit Venue", "difficulty": "Moderate", "stem": "<p>Pinned at #3 (New Delhi) on the September 2026 India Map, at which flagship convention centre did the <strong>18th BRICS Summit (12–13 September 2026)</strong> unanimously adopt the New Delhi Declaration?</p>", "options": ["Bharat Mandapam, New Delhi", "Mahatma Mandir, Gandhinagar", "Sushma Swaraj Bhawan, New Delhi", "Gyan Bhawan, Patna"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Bharat Mandapam</strong> (Pragati Maidan, New Delhi — also the 2023 G20 Summit venue!) hosted the 18th BRICS Summit.", "elimination": "Mahatma Mandir = WCEF2026 (B), Sushma Swaraj Bhawan = Water Security Summit (C), Gyan Bhawan = Patna (D) → locks <strong>Bharat Mandapam</strong> (A)!"}, {"id": 17, "type": "Statement-Based", "topic": "World Map 'Also This Month': Two New Women Heads of State / Government", "difficulty": "Moderate", "stem": "<p>Highlighted together in the September 2026 World Map ('Also This Month'), which two countries elected <strong>Ülle Madise</strong> and <strong>Fatima Ezzahra El Mansouri</strong> respectively?</p>", "options": ["Estonia (President-elect Ülle Madise) and Morocco (1st woman PM Fatima Ezzahra El Mansouri)", "Italy and France", "New Zealand and Philippines", "Japan and South Korea"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Ülle Madise</strong> (President-elect of Estonia, taking office 12 Oct 2026) and <strong>Fatima Ezzahra El Mansouri</strong> (Morocco's 1st woman PM)!", "elimination": "Estonia = Ülle Madise, Morocco = Fatima Ezzahra El Mansouri → (A)."}, {"id": 18, "type": "Statement-Based", "topic": "Pin #6 (Nagoya, Japan) — India's 2nd Consecutive Asian Games Gold Highlighted on World Map", "difficulty": "Moderate", "stem": "<p>At Pin #6 (<strong>Nagoya, Japan</strong> — 20th Asian Games, 19 Sep – 4 Oct 2026), which team sport is highlighted on the World Map key where India defended its title for a <strong>2nd successive Asian Games gold</strong>?</p>", "options": ["Women's Cricket (T20)", "Men's Football", "Women's Basketball", "Men's Ice Hockey"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> India's <strong>Women's T20 Cricket team</strong> beat Sri Lanka in the Aichi-Nagoya final to retain the gold won at Hangzhou 2023!", "elimination": "India didn't win football/basketball/ice hockey at the Asian Games—<strong>Women's T20 Cricket</strong> retained its 2023 title → (A)!"}, {"id": 19, "type": "Assertion-Reason", "topic": "Why Both India's First Geothermal Wells (Puga Valley) and First GM Simulation Complex (Mohali) Appear in Northern India", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Pins #1 and #5 on the September 2026 India Map:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> India's first two geothermal wells were commissioned by ONGC at Puga Valley (Ladakh), while India's first climate-controlled GM crop testing facility (Green Forge Complex) opened at NABI, Mohali (Punjab).</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Puga Valley sits along the tectonically active Indus–Tsangpo Suture Zone with shallow high-temperature magmatic heat reservoirs, whereas Mohali sits in India's premier Green Revolution agri-biotech research corridor housing DBT's NABI.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Tectonic geology explains Puga Valley's top geothermal gradient, while DBT's NABI research hub explains Mohali's Green Forge Complex.", "elimination": "Clean geology and institutional-geography reasoning links Statement-II to Statement-I → (A)."}, {"id": 20, "type": "Statement-Based", "topic": "Two Adjacent Haryana–Punjab–Himachal Pins on the September 2026 India Map (Pins #4, #5 & #6)", "difficulty": "Moderate", "stem": "<p>Which exact trio of North-West Indian towns appears consecutively as Pins #4, #5, and #6 on the September 2026 India Map?</p>", "options": ["Jogindernagar (HP — Sawan Barwal), Mohali (Punjab — Green Forge Complex), and Hisar (Haryana — Deepika Sehrawat)", "Shimla, Amritsar, and Gurugram", "Manali, Patiala, and Rohtak", "Dharamshala, Jalandhar, and Panipat"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Pin #4 = Jogindernagar (HP), Pin #5 = Mohali (Punjab), Pin #6 = Hisar (Haryana)!", "elimination": "Mohali = Green Forge Complex (NABI) and Hisar = Deepika Sehrawat → locks (A)!"}, {"id": 21, "type": "Statement-Based", "topic": "Comparing Pin #11 (Coimbatore) & Pin #13 (Dewas) on the September 2026 India Map", "difficulty": "Moderate", "stem": "<p>Both <strong>Coimbatore (Tamil Nadu, Pin #11)</strong> and <strong>Dewas (Madhya Pradesh, Pin #13)</strong> celebrate bronze medallists at the 2026 Asian Games. What unique distinction separates <strong>Vithya Ramraj</strong> and <strong>Jay Meena</strong>?</p>", "options": ["Vithya Ramraj broke P.T. Usha's 42-year-old 400 m hurdles national record (54.75 s), while Jay Meena won India's very first Asian Games medal in soft tennis", "Both won medals in women's boxing", "Vithya Ramraj won marathon gold and Jay Meena won hockey gold", "Both competed in men's rowing double sculls"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Coimbatore's Vithya Ramraj shattered P.T. Usha's 1984 400 m hurdles NR (54.75 s), while Dewas's Jay Meena delivered India's maiden Asian Games soft-tennis medal!", "elimination": "Both athletes' signature events cleanly lock Option (A)."}, {"id": 22, "type": "Statement-Based", "topic": "Pin #2 (Greenland) on the September 2026 World Map: Capital & Geographical Superlative", "difficulty": "Moderate", "stem": "<p>Pinned at #2 on the September 2026 World Map following the 18 September 2026 security agreement with Denmark and the USA, what is the capital of <strong>Greenland</strong>—and what geographical superlative does it hold?</p>", "options": ["Capital: Nuuk | Superlative: World's largest island (non-continental)", "Capital: Reykjavik | Superlative: World's smallest desert", "Capital: Oslo | Superlative: World's deepest trench", "Capital: Copenhagen | Superlative: World's longest river"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Greenland (a self-governing territory of Denmark; capital <strong>Nuuk</strong>) is the <strong>world's largest island</strong>! (Reykjavik = Iceland; Oslo = Norway; Copenhagen = Denmark!)", "elimination": "Standard World Geography eliminates Iceland, Norway, and Denmark capitals → locks <strong>Nuuk / world's largest island</strong> (A)!"}, {"id": 23, "type": "Statement-Based", "topic": "Pin #1 (New York, USA) — Two Major Multilateral Highlights on the September 2026 World Map", "difficulty": "Moderate", "stem": "<p>Which two diplomatic highlights are linked to Pin #1 (<strong>New York, USA</strong>) on the September 2026 World Map?</p>", "options": ["81st UNGA session presided over by Bangladesh's Khalilur Rahman AND India–Liberia launch of the Group of Friends on Safety and Security of Shipping and Seafarers", "18th BRICS Summit AND 26th SCO Summit", "46th FIDE Chess Olympiad AND 48th WorldSkills", "10th WCEF2026 AND 11th AIIB Annual Meeting"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> New York hosted the 81st UNGA (President Khalilur Rahman of Bangladesh) where India &amp; Liberia co-launched the maritime safety Group of Friends!", "elimination": "UNGA is always at UN Headquarters, New York → locks (A) in 1 second!"}, {"id": 24, "type": "Pair-Based", "topic": "September 2026 India & World Map — Numbers & Dates Precision Check", "difficulty": "Moderate", "stem": "<p>Consider the following four pairs from Test 82 (September 2026 Maps):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Map Entry</th><th>Exact Numerical / Date Anchor</th></tr></thead>\n            <tbody>\n                <tr><td>1. Raigarh processed steel-slag road (Chhattisgarh)</td><td>1.85 km (Guinness World Record)</td></tr>\n                <tr><td>2. Kandla port-based e-methanol plant (Gujarat)</td><td>₹2,300 crore; 150 tonnes/day</td></tr>\n                <tr><td>3. Western DFC (JNPT to Dadri)</td><td>1,506 km</td></tr>\n                <tr><td>4. Sawan Barwal's marathon national record (Jogindernagar, HP)</td><td>1:10:00 (1 hour 10 minutes)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Raigarh steel-slag road = 1.85 km.</li><li><strong>Pair 2 (Correct):</strong> Kandla e-methanol = ₹2,300 cr, 150 TPD.</li><li><strong>Pair 3 (Correct):</strong> WDFC = 1,506 km.</li><li><strong>Pair 4 (Incorrect):</strong> Nobody on Earth can run a 42.195-km marathon in 1 hour 10 minutes (world record is ~2:00:35)! Sawan Barwal's national record is <strong>2:11:37</strong>!</li></ul>", "elimination": "Basic athletics sanity check kills 1:10:00 marathon instantly (real time = <strong>2:11:37</strong>)! Leaves <strong>Only three pairs</strong>."}, {"id": 25, "type": "Match the Following", "topic": "September 2026 India & World Maps Master Recap (Test 82)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Location — September 2026 Maps)</strong> with <strong>List-II (Exact Headline)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (Headline)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Colombo, Sri Lanka</td><td>1. India's first dual-fuel diesel–LNG train run</td></tr>\n                <tr><td>B. Sabarmati (Ahmedabad) – Mehsana</td><td>2. Defence Minister Rajnath Singh's visit (1st in ~40 yrs; 6 L70 guns MoU)</td></tr>\n                <tr><td>C. Kumbhi (Lakhimpur Kheri, UP)</td><td>3. First new living wild cat? No — India's 1st advanced ORV <em>Sagar Manthan</em> (GRSE)</td></tr>\n                <tr><td>D. Kolkata, West Bengal</td><td>4. ₹75 cr BIRAC pilot + 80,000-tpa PLA bioplastic plant (Balrampur Chini Mills)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Colombo = Rajnath Singh visit (L70 guns MoU).</li><li><strong>B–1:</strong> Sabarmati–Mehsana = India's 1st LNG dual-fuel train.</li><li><strong>C–4:</strong> Kumbhi (UP) = Balrampur Chini Mills PLA bioplastic.</li><li><strong>D–3:</strong> Kolkata = GRSE's <em>ORV Sagar Manthan</em>.</li></ul>", "elimination": "Colombo → Rajnath Singh (A–2, eliminates B), Balrampur Chini → Kumbhi UP (C–4, eliminates C & D) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_82";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 82? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 82 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

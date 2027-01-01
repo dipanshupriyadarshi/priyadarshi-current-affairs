@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Notes, Starred Pages &amp; Flashcards Hub | Priyadarshi Edutech</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root {
+    --bg: #f1f5f9; --surface: #ffffff; --surface-2: #f8fafc; --text: #0f172a;
+    --text-muted: #475569; --border: #e2e8f0; --primary: #1e3a8a; --primary-light: #eff6ff;
+    --accent: #0f766e; --amber: #f59e0b; --success: #15803d; --danger: #b91c1c;
+    --warn-bg: #fffbeb; --shadow: 0 4px 20px rgba(15, 23, 42, 0.06); --radius: 14px;
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120; --surface: #111827; --surface-2: #1e293b; --text: #f1f5f9;
+    --text-muted: #94a3b8; --border: #334155; --primary: #3b82f6; --primary-light: #1e293b;
+    --accent: #2dd4bf; --amber: #fbbf24; --success: #4ade80; --danger: #f87171;
+    --warn-bg: #451a03; --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.55; min-height: 100vh;
+  }
+  .topbar {
+    background: #0f172a; color: #f8fafc; padding: 13px 20px; position: sticky; top: 0; z-index: 100;
+    border-bottom: 3px solid var(--amber); box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+  }
+  .topbar-inner {
+    max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap;
+    align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .brand-title { display: flex; align-items: center; gap: 10px; font-size: 1.06rem; font-weight: 800; }
+  .brand-badge { background: var(--amber); color: #0f172a; font-size: 0.7rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .top-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .top-btn {
+    background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 6px 12px;
+    border-radius: 999px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .top-btn:hover { background: #334155; border-color: var(--amber); }
+
+  .container { max-width: 1240px; margin: 0 auto; padding: 22px 18px 60px; }
+  .tabs-bar { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+  .tab-btn {
+    padding: 10px 16px; border-radius: 10px; border: 1.5px solid var(--border);
+    background: var(--surface); color: var(--text-muted); font-size: 0.88rem; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: var(--shadow);
+  }
+  .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .badge-pill { background: rgba(255,255,255,0.22); padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; }
+  .tab-btn:not(.active) .badge-pill { background: var(--surface-2); color: var(--text); }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow); margin-bottom: 16px;
+  }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .filter-row input, .filter-row select {
+    padding: 9px 12px; border-radius: 9px; border: 1.5px solid var(--border);
+    background: var(--surface-2); color: var(--text); font-size: 0.86rem; font-weight: 600;
+  }
+  .filter-row input { flex: 1; min-width: 220px; }
+  .btn-primary {
+    background: var(--primary); color: #fff; border: none; padding: 9px 15px; border-radius: 9px;
+    font-size: 0.83rem; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .btn-secondary {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    padding: 8px 12px; border-radius: 9px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+  }
+  .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+
+  .cards-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+  .item-card {
+    background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--amber);
+    border-radius: 12px; padding: 15px 16px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .item-card.star-card { border-left-color: var(--accent); }
+  .item-card.fc-card { border-left-color: var(--primary); }
+  .item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .chip {
+    font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted);
+  }
+  .chip.main { background: var(--primary-light); color: var(--primary); border-color: transparent; }
+  .note-body { font-size: 0.88rem; white-space: pre-wrap; color: var(--text); }
+  .print-header { display: none; }
+  .hidden { display: none !important; }
+
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body { background: #fff !important; color: #0f172a !important; }
+    .topbar, .tabs-bar, .no-print { display: none !important; }
+    .container { max-width: 100% !important; padding: 0 !important; }
+    .print-header { display: block !important; border-bottom: 2px solid #1e3a8a; padding-bottom: 8px; margin-bottom: 14px; }
+    .cards-list { display: block !important; }
+    .item-card {
+      box-shadow: none !important; border: 1px solid #cbd5e1 !important;
+      page-break-inside: avoid !important; break-inside: avoid !important; margin-bottom: 10px !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-title">
+      <span class="brand-badge">PRIYADARSHI EDUTECH</span>
+      <span>Master Notes, Starred Pages &amp; Flashcards Hub</span>
+    </div>
+    <div class="top-actions">
+      <button id="printBtn" class="top-btn" style="background:#1d4ed8;border-color:#60a5fa;">🖨 Print / Save A4 PDF</button>
+      <a href="index.html" class="top-btn">← Back to Portal</a>
+      <button id="themeBtn" class="top-btn">🌙 Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="print-header">
+    <h2 id="printHeading" style="font-size:16pt;margin:0;">Priyadarshi Edutech — Master Notes &amp; Revision Sheet</h2>
+    <div id="printSub" style="font-size:9pt;color:#475569;margin-top:3px;"></div>
+  </div>
+
+  <div class="tabs-bar">
+    <button class="tab-btn active" data-tab="notes">🗒 All PDF Notes &amp; Text <span class="badge-pill" id="cntNotes">0</span></button>
+    <button class="tab-btn" data-tab="stars">★ Starred PDF Pages <span class="badge-pill" id="cntStars">0</span></button>
+    <button class="tab-btn" data-tab="flashcards">🗂 All Flashcards <span class="badge-pill" id="cntFcs">0</span></button>
+  </div>
+
+  <section class="panel no-print">
+    <div class="filter-row">
+      <input type="text" id="nSearch" placeholder="Search across all your notes, flashcards, or test titles...">
+      <select id="nTestFilter"><option value="All">All Tests</option></select>
+      <button id="clearSearchBtn" class="btn-secondary">Reset</button>
+    </div>
+  </section>
+
+  <section class="cards-list" id="contentList"></section>
+</main>
+
+<script src="quizzes-data.js"></script>
+<script>
+(() => {
+  const STATE_KEY = "priyadarshi_edutech_v3";
+  const IDB_NAME = "PriyadarshiEdutechAnnotationsV3";
+  const IDB_STORE = "pdfs";
+
+  let CATALOG = [];
+  let catalogMap = {};
+  let activeTab = "notes";
+  let allNotes = [];
+  let allStars = [];
+  let state = { flashcards: [], pdfBookmarks: {}, theme: "light" };
+
+  function loadState() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STATE_KEY));
+      if (s) state = { ...state, ...s, flashcards: s.flashcards || [], pdfBookmarks: s.pdfBookmarks || {} };
+    } catch (e) {}
+  }
+  function saveState() { localStorage.setItem(STATE_KEY, JSON.stringify(state)); }
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀ Light" : "🌙 Dark";
+  }
+  function escapeHtml(s) {
+    return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+  }
+
+  function idbGetAll() {
+    return new Promise((resolve) => {
+      try {
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE, { keyPath: "quizId" });
+        };
+        req.onsuccess = () => {
+          const db = req.result;
+          const r = db.transaction(IDB_STORE, "readonly").objectStore(IDB_STORE).getAll();
+          r.onsuccess = () => resolve(r.result || []);
+          r.onerror = () => resolve([]);
+        };
+        req.onerror = () => resolve([]);
+      } catch (e) { resolve([]); }
+    });
+  }
+
+  async function loadAllData() {
+    const records = await idbGetAll();
+    allNotes = [];
+    records.forEach(rec => {
+      const meta = catalogMap[rec.quizId] || { id: rec.quizId, code: rec.quizId, title: rec.quizId, month: "" };
+      Object.entries(rec.pages || {}).forEach(([pNum, arr]) => {
+        (arr || []).forEach(ann => {
+          if (ann.type === "note" || ann.type === "text" || ann.type === "edittext") {
+            allNotes.push({
+              quizId: rec.quizId,
+              code: meta.code,
+              month: meta.month,
+              docTitle: meta.title,
+              page: parseInt(pNum, 10) || 1,
+              kind: ann.type,
+              heading: ann.type === "note" ? (ann.title || "Sticky Note") : (ann.type === "edittext" ? "Edited Text" : "Added Text"),
+              body: ann.type === "note" ? (ann.body || "") : (ann.text || "")
+            });
+          }
+        });
+      });
+    });
+    allNotes.sort((a, b) => a.quizId.localeCompare(b.quizId) || a.page - b.page);
+
+    allStars = [];
+    Object.entries(state.pdfBookmarks || {}).forEach(([qid, pages]) => {
+      const meta = catalogMap[qid] || { id: qid, code: qid, title: qid, month: "" };
+      (pages || []).forEach(p => {
+        allStars.push({ quizId: qid, code: meta.code, month: meta.month, docTitle: meta.title, page: p });
+      });
+    });
+    allStars.sort((a, b) => a.quizId.localeCompare(b.quizId) || a.page - b.page);
+
+    document.getElementById("cntNotes").textContent = allNotes.length;
+    document.getElementById("cntStars").textContent = allStars.length;
+    document.getElementById("cntFcs").textContent = (state.flashcards || []).length;
+
+    const testIds = [...new Set([
+      ...allNotes.map(x => x.quizId),
+      ...allStars.map(x => x.quizId),
+      ...(state.flashcards || []).map(x => x.quizId)
+    ].filter(Boolean))].sort();
+    const sel = document.getElementById("nTestFilter");
+    sel.innerHTML = `<option value="All">All Tests (${testIds.length})</option>` + testIds.map(id => {
+      const m = catalogMap[id];
+      return `<option value="${id}">${m ? m.code : id}</option>`;
+    }).join("");
+
+    renderList();
+  }
+
+  function renderList() {
+    const q = (document.getElementById("nSearch").value || "").trim().toLowerCase();
+    const tf = document.getElementById("nTestFilter").value;
+    const wrap = document.getElementById("contentList");
+
+    document.getElementById("printHeading").textContent = `Priyadarshi Edutech — ${activeTab === "notes" ? "All PDF Notes" : (activeTab === "stars" ? "Starred PDF Pages" : "All Flashcards")}`;
+    document.getElementById("printSub").textContent = `Printed on ${new Date().toLocaleDateString("en-IN")} • Priyadarshi Edutech Current Affairs Portal`;
+
+    if (activeTab === "notes") {
+      const list = allNotes.filter(n => {
+        if (tf !== "All" && n.quizId !== tf) return false;
+        if (q && !`${n.code} ${n.docTitle} ${n.heading} ${n.body}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (!list.length) {
+        wrap.innerHTML = `<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:38px;"><h3>No PDF Sticky Notes or Added Texts found</h3><p style="margin-top:6px;">Open any PDF in the Reader and use <strong>Note (N)</strong> or <strong>Add text (T)</strong> — they automatically appear here across all 98 PDFs.</p></div>`;
+        return;
+      }
+      wrap.innerHTML = list.map(n => `
+        <article class="item-card">
+          <div>
+            <div class="item-top">
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <span class="chip main">${escapeHtml(n.code)}</span>
+                <span class="chip">Page ${n.page}</span>
+                <span class="chip">${n.kind === "note" ? "🗒 Note" : "T Text"}</span>
+              </div>
+              <a class="btn-secondary no-print" style="padding:3px 9px;font-size:0.74rem;" href="reader.html?id=${encodeURIComponent(n.quizId)}&page=${n.page}">📖 Jump →</a>
+            </div>
+            <strong style="display:block;margin-top:8px;font-size:0.9rem;">${escapeHtml(n.heading)}</strong>
+            <div class="note-body" style="margin-top:5px;">${escapeHtml(n.body)}</div>
+          </div>
+          <div style="font-size:0.73rem;color:var(--text-muted);border-top:1px solid var(--border);padding-top:6px;">${escapeHtml(n.docTitle)}</div>
+        </article>`).join("");
+    } else if (activeTab === "stars") {
+      const list = allStars.filter(s => {
+        if (tf !== "All" && s.quizId !== tf) return false;
+        if (q && !`${s.code} ${s.docTitle} page ${s.page}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (!list.length) {
+        wrap.innerHTML = `<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:38px;"><h3>No Starred PDF Pages yet</h3><p style="margin-top:6px;">Click <strong>☆ Star Page</strong> inside the PDF Reader to bookmark important Map / Budget / Table pages here.</p></div>`;
+        return;
+      }
+      wrap.innerHTML = list.map(s => `
+        <article class="item-card star-card">
+          <div>
+            <div class="item-top">
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <span class="chip main">${escapeHtml(s.code)}</span>
+                <span class="chip" style="color:#d97706;">★ Page ${s.page}</span>
+                <span class="chip">${escapeHtml(s.month)}</span>
+              </div>
+              <a class="btn-primary no-print" style="padding:4px 10px;font-size:0.75rem;" href="reader.html?id=${encodeURIComponent(s.quizId)}&page=${s.page}">📖 Open Page ${s.page} →</a>
+            </div>
+            <div style="font-size:0.9rem;font-weight:700;margin-top:10px;">${escapeHtml(s.docTitle)}</div>
+          </div>
+        </article>`).join("");
+    } else {
+      const list = (state.flashcards || []).filter(fc => {
+        if (tf !== "All" && fc.quizId !== tf) return false;
+        if (q && !`${fc.quizId} ${fc.front} ${fc.back}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (!list.length) {
+        wrap.innerHTML = `<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:38px;"><h3>No Flashcards saved yet</h3><p style="margin-top:6px;">Select text in any PDF and click <strong>⚡ + Flashcard</strong>, or press <strong>F</strong> in Rapid-Fire mode.</p></div>`;
+        return;
+      }
+      wrap.innerHTML = list.map((fc, idx) => {
+        const meta = catalogMap[fc.quizId] || { code: fc.quizId || "General" };
+        const safeId = String(fc.id).replace(/'/g, "\\'");
+        return `
+          <article class="item-card fc-card">
+            <div>
+              <div class="item-top">
+                <div style="display:flex;gap:6px;">
+                  <span class="chip main">#${idx + 1} • ${escapeHtml(meta.code)}</span>
+                  ${fc.mastered ? `<span class="chip" style="color:var(--success);">✓ Mastered</span>` : ""}
+                </div>
+                <div class="no-print" style="display:flex;gap:5px;">
+                  ${fc.quizId ? `<a class="btn-secondary" style="padding:3px 8px;font-size:0.73rem;" href="reader.html?id=${encodeURIComponent(fc.quizId)}">📖 PDF</a>` : ""}
+                  <button class="btn-secondary" style="padding:3px 8px;font-size:0.73rem;color:var(--danger);" onclick="window.__delFc('${safeId}')">🗑</button>
+                </div>
+              </div>
+              <div style="font-size:0.9rem;font-weight:700;margin-top:9px;">Q: ${escapeHtml(fc.front)}</div>
+              <div class="note-body" style="margin-top:6px;padding-top:6px;border-top:1px dashed var(--border);">A: ${escapeHtml(fc.back)}</div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+  }
+
+  window.__delFc = (id) => {
+    state.flashcards = (state.flashcards || []).filter(f => String(f.id) !== String(id));
+    saveState();
+    document.getElementById("cntFcs").textContent = state.flashcards.length;
+    renderList();
+  };
+
+  document.querySelectorAll(".tab-btn").forEach(b => {
+    b.onclick = () => {
+      activeTab = b.dataset.tab;
+      document.querySelectorAll(".tab-btn").forEach(x => x.classList.toggle("active", x.dataset.tab === activeTab));
+      renderList();
+    };
+  });
+  document.getElementById("nSearch").addEventListener("input", renderList);
+  document.getElementById("nTestFilter").addEventListener("change", renderList);
+  document.getElementById("clearSearchBtn").onclick = () => { document.getElementById("nSearch").value = ""; document.getElementById("nTestFilter").value = "All"; renderList(); };
+  document.getElementById("printBtn").onclick = () => window.print();
+  document.getElementById("themeBtn").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; applyTheme(); saveState(); };
+
+  async function init() {
+    loadState(); applyTheme();
+    try {
+      const r = await fetch("quizzes.json", { cache: "no-store" });
+      CATALOG = r.ok ? await r.json() : (window.QUIZZES_DATA || []);
+    } catch (e) { CATALOG = window.QUIZZES_DATA || []; }
+    CATALOG.forEach(c => { catalogMap[c.id] = c; });
+    await loadAllData();
+  }
+  init();
+})();
+</script>
+</body>
+</html>

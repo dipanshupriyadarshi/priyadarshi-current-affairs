@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 21 — Farm &amp; Industry Schemes, BHAVYA, NCP 2025, Portals &amp; Polity (Mar 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 21 / 50</span>
+        <span>Farm &amp; Industry Schemes, BHAVYA, NCP 2025, Portals &amp; Polity — March 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 21</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 21 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Farm &amp; Industry Schemes, BHAVYA, NCP 2025, Portals &amp; Polity — March 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 21</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Agriculture Schemes: PMDDKY & Mission for Aatmanirbharta in Pulses", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two flagship six-year agricultural schemes:</p>\n        <ol class=\"stmt-list\">\n            <li><em>PM Dhan-Dhaanya Krishi Yojana (PMDDKY)</em> (launched 11 October 2025) targets 100 districts selected on three metrics—low crop productivity, low cropping intensity, and low farm credit—converging 36 Central schemes across 11 departments.</li>\n            <li>The <em>Mission for Aatmanirbharta in Pulses</em> (2025-26 to 2030-31; outlay ₹11,440 crore; approved 1 October 2025) is implemented as a Centrally Sponsored Scheme with cost-sharing between the Centre and States.</li>\n            <li>Both PMDDKY and the Mission for Aatmanirbharta in Pulses are funded 100% by the World Bank with zero Union Budget allocation.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> PMDDKY covers 100 districts (3 criteria; 36 Central schemes of 11 departments); Mission for Aatmanirbharta in Pulses (6 yrs, ₹11,440 cr) is a Centrally Sponsored Scheme.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2 (Centre–State cost-shared Centrally Sponsored Scheme, not 100% World Bank funded!).", "elimination": "Statement 2 ('Centrally Sponsored Scheme, Centre and states share cost') directly clashes with Statement 3 ('100% World Bank, zero Union Budget')! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 2, "type": "Statement-Based", "topic": "Natural Farming & High-Value Agriculture", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding agricultural sustainability and high-value crops:</p>\n        <ol class=\"stmt-list\">\n            <li>The <em>National Mission on Natural Farming (NMNF)</em> (approved 25 November 2024 as a Centrally Sponsored Scheme with an outlay of ₹2,481 crore) provides farmers an incentive of ₹4,000 per acre per year for 2 years.</li>\n            <li>The <em>Coconut Promotion Scheme</em> announced in Union Budget 2026-27 to replace old, non-productive coconut trees is part of a ₹350 crore allocation for high-value agriculture covering coconut, cashew, and cocoa.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> NMNF (₹2,481 cr CSS) offers ₹4,000/acre/year for 2 years to transition away from purchased chemical inputs; the Coconut Promotion Scheme forms part of the ₹350 cr Budget 2026-27 outlay for the 3-C high-value crops (<strong>coconut, cashew, and cocoa</strong>).", "elimination": "Notice the clean '3-C' coastal plantation crop trio (coconut, cashew, cocoa) and NMNF's exact ₹4,000/acre/year transition support → (C)."}, {"id": 3, "type": "Statement-Based", "topic": "Industry: Bharat Audyogik Vikas Yojana (BHAVYA)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Bharat Audyogik Vikas Yojana (BHAVYA)</strong> approved by the Union Cabinet on 18 March 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It carries an allocation of ₹33,660 crore to develop 100 plug-and-play (ready-to-use) industrial parks across India.</li>\n            <li>Central financial support under the scheme is provided at up to ₹1 crore per acre.</li>\n            <li>It restricts plug-and-play industrial parks strictly to coastal ports in Gujarat and Maharashtra.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> BHAVYA (approved 18 March 2026) allocates ₹33,660 crore for 100 plug-and-play industrial parks with Central support up to ₹1 crore per acre.<br><strong>Statement 3 is incorrect:</strong> It is a pan-India industrial park scheme, not restricted strictly to Gujarat and Maharashtra ports.", "elimination": "Watch the extreme geographical restriction <em>'strictly to coastal ports in Gujarat and Maharashtra'</em> in Statement 3! A national scheme for 100 parks spans States nationwide → eliminates (C) and (D)."}, {"id": 4, "type": "Statement-Based", "topic": "Biopharma SHAKTI: Institutional & 7-Component Architecture", "difficulty": "Tough", "stem": "<p>With reference to <strong>Biopharma SHAKTI</strong> (outlay ₹10,000 crore over 5 years), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It envisages establishing 3 new National Institutes of Pharmaceutical Education and Research (NIPERs) and upgrading 7 existing NIPERs.</li>\n            <li>Among its 7 components, it establishes an <em>India Clinical Trial Sites Network</em> of 1,000 accredited sites under the Indian Council of Medical Research (ICMR).</li>\n            <li>Its components also include a Biopharma Discovery Grant Fund, fermentation-based bulk drugs incentives, delivery devices/packaging ecosystem, biosimilars manufacturing, and global-best drug regulatory strengthening.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three pillars of <strong>Biopharma SHAKTI</strong> are 100% accurate:<br>1. <strong>3 new NIPERs + 7 existing NIPERs upgraded</strong>.<br>2. <strong>1,000 accredited clinical trial sites</strong> under <strong>ICMR</strong>.<br>3. Complete 7-component architecture spanning discovery grants, NIPER/R&amp;D network, ICMR clinical trials, fermentation bulk drugs, packaging/delivery, biosimilars/biologics manufacturing, and regulatory strengthening.", "elimination": "Check the institutional pairing: Clinical trial accreditation = <strong>ICMR</strong> (exact!), and India currently has 7 NIPERs (hence '7 existing upgraded' + '3 new' = 10 total!). All three hold → <strong>All three</strong>."}, {"id": 5, "type": "Match the Following", "topic": "Credit Guarantee & Export Support Schemes (March 2026)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Scheme / Intervention — March 2026)</strong> with <strong>List-II (Implementing Agency &amp; Core Provision)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Scheme / Intervention)</th><th>List-II (Agency &amp; Provision)</th></tr></thead>\n            <tbody>\n                <tr><td>A. MCGS-MSME (modified March 2026)</td><td>1. NCGTC — guarantees bank loans to MFIs till 30 June 2026 or ₹20,000 cr</td></tr>\n                <tr><td>B. CGSMFI-2.0</td><td>2. ECGC Ltd — ₹497 cr relief for exporters hit by West Asia shipping disruption (under EPM)</td></tr>\n                <tr><td>C. RELIEF (announced 19 March 2026)</td><td>3. NCGTC — 60% guarantee on machinery/equipment loans up to ₹100 cr; service MSMEs now included</td></tr>\n                <tr><td>D. BHAVYA (approved 18 March 2026)</td><td>4. ₹33,660 cr for 100 plug-and-play industrial parks (up to ₹1 cr/acre)</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2", "A-3, B-2, C-1, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME, launched Jan 2025, modified March 2026 to include <strong>service-sector MSMEs</strong>) — 60% cover on loans up to ₹100 cr via NCGTC.</li><li><strong>B–1:</strong> CGSMFI-2.0 guarantees bank loans to MFIs via NCGTC (till 30 June 2026 or ₹20,000 cr, whichever is earlier).</li><li><strong>C–2:</strong> RELIEF (<em>Resilience &amp; Logistics Intervention for Export Facilitation</em>, ₹497 cr under ₹25,060 cr EPM) implemented by <strong>ECGC Ltd</strong>.</li><li><strong>D–4:</strong> BHAVYA = ₹33,660 cr for 100 industrial parks.</li></ul>", "elimination": "Acronym cues solve all four cleanly: <em>MFI</em> in CGSMFI → MFIs (B–1, eliminates B & D), <em>Export</em>/war-risk freight → ECGC Ltd (C–2, eliminates C) → locks (A)!"}, {"id": 6, "type": "Statement-Based", "topic": "Health & Youth Campaigns (Feb–March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding national campaigns highlighted in March 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Under <em>Yuva Sangam (Phase VI)</em> (educational and cultural exchange for youth aged 18–30 under Ek Bharat Shreshtha Bharat), Bihar has been paired with Punjab.</li>\n            <li>The intensified 100-day <em>TB Mukt Bharat Abhiyaan</em> drive was launched on World TB Day (24 March 2026), while the Nationwide HPV Vaccination Campaign was launched from Ajmer (Rajasthan) on 28 February 2026.</li>\n            <li>Under the 3-year <em>Nasha Mukt Vidyalaya</em> action plan (issued March 2026 under Nasha Mukt Bharat Abhiyaan), the area within 500 metres of a school is to be declared a drug-free zone.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three campaigns (including Bihar's exact pairing for BPSC!) are accurate:<br>1. <strong>Yuva Sangam Phase VI:</strong> Age 18–30; <strong>Bihar paired with Punjab</strong>.<br>2. <strong>TB Mukt Bharat 100-day drive</strong> (World TB Day, 24 Mar 2026) &amp; <strong>Nationwide HPV Vaccination Campaign</strong> (Ajmer, 28 Feb 2026).<br>3. <strong>Nasha Mukt Vidyalaya:</strong> 3-year plan; <strong>500-metre drug-free zone</strong> around schools.", "elimination": "Check the exact public-health date (World TB Day = 24 March) and school buffer zone (500 m under Nasha Mukt Vidyalaya, wider than the older 100-yard COTPA tobacco rule). All three are exact → <strong>All three</strong>."}, {"id": 7, "type": "Match the Following", "topic": "National Campaigns & Drives (March 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Campaign / Initiative — March 2026)</strong> with <strong>List-II (Implementing Body / Funding / Purpose)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Campaign / Initiative)</th><th>List-II (Body / Purpose)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Nirbhay Raho</td><td>1. RBI's safe digital payments campaign during 6th Digital Payments Awareness Week (9–13 Mar 2026)</td></tr>\n                <tr><td>B. Thoda Dhyan Se</td><td>2. Income Tax Department's awareness drive on Income-tax Act, 2025 (launched 20 Mar 2026)</td></tr>\n                <tr><td>C. PRARAMBH 2026</td><td>3. Women's safety &amp; empowerment in Panchayats, funded from Nirbhaya Fund</td></tr>\n                <tr><td>D. National Manuscript Survey (16 Mar 2026)</td><td>4. Launched under India's Gyan Bharatam Mission</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <em>Nirbhay Raho</em> (funded from Nirbhaya Fund) promotes women's safety &amp; empowerment in Panchayats.</li><li><strong>B–1:</strong> RBI launched <em>Thoda Dhyan Se</em> ('be careful') during Digital Payments Awareness Week 2026 (9–13 Mar).</li><li><strong>C–2:</strong> <em>PRARAMBH 2026</em> (Policy Reform and Responsible Action for Mission Viksit Bharat) is the Income Tax Department's drive on the Income-tax Act, 2025.</li><li><strong>D–4:</strong> National Manuscript Survey (16 Mar 2026) under Gyan Bharatam Mission.</li></ul>", "elimination": "Word cues solve all four instantly: <em>Nirbhay</em> → Nirbhaya Fund (A–3, eliminates C), <em>Manuscript</em> → Gyan Bharatam (D–4, eliminates D), <em>Thoda Dhyan Se</em> → safe digital payments (B–1, eliminates B) → locks (A)!"}, {"id": 8, "type": "Statement-Based", "topic": "National Cooperation Policy (NCP), 2025", "difficulty": "Tough", "stem": "<p>With reference to the <strong>National Cooperation Policy (NCP), 2025</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Launched on 24 July 2025 to fulfil the mandate of <em>'Sahkar se Samriddhi'</em>, it was drafted by a committee chaired by former Union Minister Suresh Prabhakar Prabhu.</li>\n            <li>The policy is structured around 6 strategic pillars, including Strengthening the Foundation, Promoting Vibrancy, Making Cooperatives Future Ready, Promoting Inclusivity, Entering New and Emerging Sectors, and Shaping Young Generation for Cooperative Growth.</li>\n            <li>The policy mandates converting all existing Multi-State Cooperative Societies into private limited companies by 2028.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NCP 2025 (launched 24 July 2025, <em>Sahkar se Samriddhi</em>) was drafted by the Suresh Prabhu Committee and stands on those exact 6 pillars.<br><strong>Statement 3 is incorrect:</strong> A National Cooperation Policy strengthens cooperatives—it obviously does <em>not</em> abolish/convert them into private limited companies!", "elimination": "Statement 3 directly contradicts the entire purpose of a 'Cooperation Policy' (<em>Sahkar se Samriddhi</em>)! Knocking out Statement 3 leaves (B)."}, {"id": 9, "type": "Pair-Based", "topic": "Child Digital Safety: Social Media Age Bans (March 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs regarding announcements on <strong>6 March 2026</strong> restricting children from holding social media accounts:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>State / Country</th><th>Proposed / Enacted Age Cutoff</th></tr></thead>\n            <tbody>\n                <tr><td>1. Karnataka</td><td>Under 16 years</td></tr>\n                <tr><td>2. Andhra Pradesh</td><td>Under 13 years</td></tr>\n                <tr><td>3. Indonesia</td><td>Under 16 years (government regulation signed)</td></tr>\n                <tr><td>4. Bihar</td><td>Under 18 years (complete ban enacted on 6 March 2026)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Karnataka announced a proposed ban for children <strong>under 16</strong> (6 Mar 2026).</li><li><strong>Pair 2 (Correct):</strong> Andhra Pradesh announced a proposed ban for children <strong>under 13</strong> (6 Mar 2026).</li><li><strong>Pair 3 (Correct):</strong> Indonesia signed a government regulation barring children <strong>under 16</strong> from holding social media accounts (6 Mar 2026).</li><li><strong>Pair 4 (Incorrect):</strong> Bihar did not enact a social media ban on 6 March 2026.</li></ul>", "elimination": "Remember the exact 6 March 2026 trio: <strong>Karnataka (&lt;16), Andhra Pradesh (&lt;13), and Indonesia (&lt;16)</strong>! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 10, "type": "Match the Following", "topic": "Digital Portals Launched / Revamped (Feb–March 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Digital Portal)</strong> with <strong>List-II (Core Function / Integrated Services)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Portal)</th><th>List-II (Function / Integrated Services)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Bharat-VISTAAR (₹150 cr Budget 2026-27)</td><td>1. Integrates Khoya-Paya, TrackChild, and CARA's CARINGS adoption portal</td></tr>\n                <tr><td>B. Mission Vatsalya Portal</td><td>2. Online Railway approvals &amp; inspections for constructing Road Over Bridges (ROBs)</td></tr>\n                <tr><td>C. PRISM-SG (launched March 2026)</td><td>3. AI-powered, voice-first agri advice (Phase 1: Hindi &amp; English) on crops, weather, prices, pests</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2", "A-3, B-2, C-1", "A-1, B-3, C-2", "A-2, B-1, C-3"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Bharat-VISTAAR (₹150 cr Budget 2026-27 allocation; Phase 1 launched 17 Feb 2026 in Hindi &amp; English).</li><li><strong>B–1:</strong> Revamped Mission Vatsalya Portal merges Khoya-Paya, TrackChild, and CARA's CARINGS child adoption portal.</li><li><strong>C–2:</strong> PRISM-SG (<em>Portal for Rail-Road Inspection and Stages Management – Steel Girders</em>) digitises Railway ROB approvals and inspections.</li></ul>", "elimination": "<em>Vatsalya</em> = child welfare/protection → TrackChild &amp; CARINGS (B–1, eliminates B & D), and <em>SG</em> = Steel Girders → Road Over Bridges (C–2, eliminates C) → locks (A)!"}, {"id": 11, "type": "Statement-Based", "topic": "Polity: Resolution to Remove Lok Sabha Speaker (Articles 94 & 96)", "difficulty": "Tough", "stem": "<p>In the context of the Lok Sabha rejecting the Opposition's resolution to remove Speaker Om Birla by voice vote on <strong>11 March 2026</strong>, consider the following constitutional statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Under Article 96 of the Constitution, the Speaker cannot preside over the sitting of the House while a resolution for his removal is under consideration.</li>\n            <li>Under Article 94(c) of the Constitution, a resolution to remove the Speaker requires a majority of all the then members of the House (effective majority).</li>\n            <li>While a resolution for his removal is under consideration, the Speaker is constitutionally barred from speaking in the House or voting in the first instance.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Article 96 bars the Speaker from presiding; Article 94 requires an effective majority (majority of all the then members of the House).<br><strong>Statement 3 is incorrect:</strong> Classic UPSC Polity trap! Under <strong>Article 96(2)</strong>, the Speaker <strong>HAS the right to speak</strong>, take part in proceedings, AND <strong>vote in the first instance</strong> (though NOT a casting vote in case of a tie) while his removal resolution is under consideration!", "elimination": "Laxmikanth Article 96(2) bedrock: the Speaker <em>can</em> speak and <em>can</em> vote in the first instance during his own removal debate (only his presiding chair and casting vote are suspended)! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 12, "type": "Statement-Based", "topic": "Polity: Historic Removal Notice Against CEC Gyanesh Kumar", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the notice given by Opposition MPs in both Houses of Parliament on <strong>13 March 2026</strong> for the removal of Chief Election Commissioner Gyanesh Kumar:</p>\n        <ol class=\"stmt-list\">\n            <li>It marked the first notice ever given in Parliament for the removal of a Chief Election Commissioner of India.</li>\n            <li>Under Article 324(5) of the Constitution, the Chief Election Commissioner can be removed from office only in like manner and on the like grounds as a Judge of the Supreme Court.</li>\n            <li>Other Election Commissioners enjoy identical constitutional protection under Article 324(5) and cannot be removed except by parliamentary impeachment.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> First-ever parliamentary removal notice against a CEC (13 Mar 2026); Article 324(5) equates the CEC's removal process to that of a Supreme Court Judge.<br><strong>Statement 3 is incorrect:</strong> Famous UPSC Polity nuance! Under the second proviso to <strong>Article 324(5)</strong>, other Election Commissioners can be removed by the President <strong>on the recommendation of the Chief Election Commissioner</strong>—NOT by parliamentary impeachment!", "elimination": "One of UPSC's all-time favourite Article 324(5) traps: ONLY the <strong>CEC</strong> has SC-judge removal protection; other ECs are removed by the President on the CEC's recommendation! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 13, "type": "Statement-Based", "topic": "Polity & BPSC Connect: March 2026 Gubernatorial Appointments", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding gubernatorial changes announced by the President on <strong>5 March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>C.V. Ananda Bose resigned as Governor of West Bengal on 5 March 2026, the same day the President appointed new Governors and Lt Governors.</li>\n            <li>Former Bihar Legislative Assembly Speaker Nand Kishore Yadav and former Indian Ambassador to the USA Taranjit Singh Sandhu were among the appointees.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> On 5 March 2026, West Bengal Governor C.V. Ananda Bose resigned and the President issued a wave of gubernatorial appointments including former Bihar Assembly Speaker <strong>Nand Kishore Yadav</strong> and former Ambassador to the USA <strong>Taranjit Singh Sandhu</strong>.", "elimination": "Both biographical backgrounds (Nand Kishore Yadav = former Bihar Assembly Speaker; Taranjit Singh Sandhu = former Ambassador to USA) are 100% accurate → (C)."}, {"id": 14, "type": "Assertion-Reason", "topic": "Export Resilience: RELIEF Intervention under EPM", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>RELIEF (Resilience &amp; Logistics Intervention for Export Facilitation)</strong> intervention announced on 19 March 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Announced with an outlay of ₹497 crore under the Export Promotion Mission (EPM) and implemented by ECGC Ltd, RELIEF provides time-bound assistance to Indian exporters.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Indian exporters faced sharply elevated freight, insurance, and war-risk shipping costs triggered by maritime disruptions in West Asia.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> The ₹497 crore RELIEF package (implemented by ECGC Ltd under EPM) was introduced specifically to cushion exporters against surging freight, insurance, and war-risk costs caused by the West Asia shipping disruption.", "elimination": "Ask 'Why did the government launch the time-bound RELIEF logistics/war-risk intervention on 19 March 2026?' → To offset surging freight &amp; war-risk costs from the West Asia shipping crisis (Statement-II) → (A)."}, {"id": 15, "type": "Analytical", "topic": "PM Dhan-Dhaanya Krishi Yojana (PMDDKY): District Selection Criteria", "difficulty": "Moderate", "stem": "<p>Under the <strong>PM Dhan-Dhaanya Krishi Yojana (PMDDKY)</strong>, 100 focus districts are selected on three specific agricultural parameters. Which of the following is <strong>NOT</strong> one of those three selection parameters?</p>", "options": ["Low crop productivity", "Low cropping intensity (fewer crops grown per year on the same land)", "Low farm credit disbursement", "High density of coastal deep-sea fishing harbours"], "answer": 3, "explanation": "<strong>Option (D) is NOT a selection measure:</strong> PMDDKY selects 100 lagging agricultural districts based on exactly three indicators: (1) <strong>low crop productivity</strong>, (2) <strong>low cropping intensity</strong>, and (3) <strong>low farm credit</strong>.", "elimination": "Options (A), (B), and (C) are all direct crop-farming deficit metrics (matching the 3 official PMDDKY criteria), whereas 'coastal fishing harbours' (D) is unrelated to crop productivity/intensity → (D)."}, {"id": 16, "type": "Pair-Based", "topic": "Outlays & Quantitative Anchors (Test 21)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of Central schemes and their official financial outlays:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Scheme / Mission</th><th>Official Outlay</th></tr></thead>\n            <tbody>\n                <tr><td>1. Bharat Audyogik Vikas Yojana (BHAVYA)</td><td>₹33,660 crore (for 100 plug-and-play industrial parks)</td></tr>\n                <tr><td>2. Mission for Aatmanirbharta in Pulses (2025-26 to 2030-31)</td><td>₹11,440 crore</td></tr>\n                <tr><td>3. National Mission on Natural Farming (NMNF)</td><td>₹2,481 crore</td></tr>\n                <tr><td>4. Bharat-VISTAAR (Union Budget 2026-27 allocation)</td><td>₹15,000 crore</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> BHAVYA = ₹33,660 cr.</li><li><strong>Pair 2 (Correct):</strong> Mission for Aatmanirbharta in Pulses = ₹11,440 cr.</li><li><strong>Pair 3 (Correct):</strong> NMNF = ₹2,481 cr.</li><li><strong>Pair 4 (Incorrect):</strong> Extra-zeros trap! Bharat-VISTAAR's Union Budget 2026-27 allocation is <strong>₹150 crore</strong> (a software/AI digital platform!)—not ₹15,000 crore!</li></ul>", "elimination": "Cost-scale intuition kills Pair 4 immediately: building a voice-AI advisory platform costs <strong>₹150 crore</strong>, NOT ₹15,000 crore (which would exceed the entire Pulses Mission)! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 17, "type": "Statement-Based", "topic": "MSME Credit Guarantees: MCGS-MSME & CGSMFI-2.0", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two NCGTC-administered credit guarantee schemes:</p>\n        <ol class=\"stmt-list\">\n            <li>Both <em>MCGS-MSME</em> and <em>CGSMFI-2.0</em> provide guarantee cover through the National Credit Guarantee Trustee Company Limited (NCGTC).</li>\n            <li>Modified in March 2026, <em>MCGS-MSME</em> now includes service-sector MSMEs alongside manufacturing MSMEs, offering 60% guarantee cover on loans up to ₹100 crore for machinery and equipment.</li>\n            <li><em>CGSMFI-2.0</em> remains valid till 30 June 2026 or until loans of ₹20,000 crore are guaranteed, whichever is earlier.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three credit-guarantee provisions are exact:<br>1. Both operated via <strong>NCGTC</strong>.<br>2. <strong>MCGS-MSME:</strong> 60% cover on loans up to ₹100 cr; expanded in March 2026 to cover <strong>service-sector MSMEs</strong>.<br>3. <strong>CGSMFI-2.0:</strong> Valid till <strong>30 June 2026 or ₹20,000 cr</strong>, whichever is earlier.", "elimination": "NCGTC is the Finance Ministry's common credit-guarantee trustee for both MSME machinery loans and MFI bank-borrowing guarantees. All limits (60% / ₹100 cr; ₹20,000 cr / 30 June 2026) match cleanly → <strong>All three</strong>."}, {"id": 18, "type": "Analytical", "topic": "National Cooperation Policy (NCP) 2025: 6 Pillars", "difficulty": "Moderate", "stem": "<p>Drafted by the Suresh Prabhakar Prabhu Committee, the <strong>National Cooperation Policy (NCP), 2025</strong> is anchored on six pillars. Which of the following is <strong>NOT</strong> one of those six pillars?</p>", "options": ["Strengthening the Foundation and Promoting Vibrancy", "Making Cooperatives Future Ready and Promoting Inclusivity and Deepening Reach", "Entering New and Emerging Sectors and Shaping Young Generation for Cooperative Growth", "Mandatory Privatisation of Rural Dairy and Sugar Cooperatives"], "answer": 3, "explanation": "<strong>Option (D) is NOT a pillar:</strong> Options (A), (B), and (C) together list all 6 exact pillars (2 + 2 + 2 = 6) of the National Cooperation Policy, 2025.", "elimination": "Options (A), (B), and (C) already sum to all 6 pillars, and 'Mandatory Privatisation' directly opposes cooperative empowerment → (D)."}, {"id": 19, "type": "Statement-Based", "topic": "Child Protection Digital Stack: Mission Vatsalya Portal", "difficulty": "Moderate", "stem": "<p>With reference to the revamped <strong>Mission Vatsalya Portal</strong>, which of the following earlier child-protection / adoption portals have been integrated into it?</p>\n        <ol class=\"stmt-list\">\n            <li>Khoya-Paya</li>\n            <li>TrackChild</li>\n            <li>CARINGS (Central Adoption Resource Authority — CARA)</li>\n            <li>PRISM-SG</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 2, 3 and 4"], "answer": 1, "explanation": "The revamped <strong>Mission Vatsalya Portal</strong> integrates <strong>Khoya-Paya</strong> (missing/found children), <strong>TrackChild</strong>, and CARA's <strong>CARINGS</strong> adoption portal. <strong>PRISM-SG</strong> is an Indian Railways portal for Road Over Bridge (ROB) steel girder approvals!", "elimination": "Knowing <strong>PRISM-SG</strong> = Steel Girders (Railways ROBs, not child welfare!) eliminates item 4, immediately knocking out (C) and (D). Including CARINGS (CARA) confirms (B)."}, {"id": 20, "type": "Statement-Based", "topic": "Biopharma & Biological Drugs: Concepts", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding <strong>Biopharma SHAKTI</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Biologics are medicines manufactured from living cells, while biosimilars are close copies of approved biologic medicines.</li>\n            <li>Under Biopharma SHAKTI, 3 new NIPERs will be established and 7 existing NIPERs upgraded, alongside a 1,000-site clinical trial network under ICMR.</li>\n            <li>Biopharma SHAKTI has a 5-year outlay of ₹10,000 crore proposed in Union Budget 2026-27.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements accurately capture both the scientific definition of biologics/biosimilars and the exact institutional &amp; budgetary architecture of Biopharma SHAKTI (₹10,000 cr, 5 yrs, 3 new + 7 upgraded NIPERs, 1,000 ICMR clinical trial sites).", "elimination": "Science definition (living cells = biologics; close copies = biosimilars) + exact Budget numbers (₹10,000 cr / 5 yrs / 3+7 NIPERs / 1,000 ICMR sites) → <strong>All three</strong>."}, {"id": 21, "type": "Assertion-Reason", "topic": "Tax Awareness & Digital Payments (March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding two public awareness campaigns launched in March 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> On 20 March 2026, the Income Tax Department launched <em>PRARAMBH 2026</em> (Policy Reform and Responsible Action for Mission Viksit Bharat) to build nationwide awareness on the Income-tax Act, 2025.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> During the 6th Digital Payments Awareness Week (9–13 March 2026), the Reserve Bank of India launched the <em>'Thoda Dhyan Se'</em> campaign urging citizens to transact online carefully.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (Income Tax Dept's PRARAMBH 2026 on Income-tax Act 2025; RBI's <em>Thoda Dhyan Se</em> during 6th Digital Payments Awareness Week). Because they are two separate campaigns by two different institutions (CBDT/IT Dept vs RBI), Statement-II does <strong>not</strong> explain Statement-I.", "elimination": "Two separate March 2026 campaigns by two distinct agencies have zero causal relation (eliminating A). Both facts are verified accurately → (B)."}, {"id": 22, "type": "Pair-Based", "topic": "Acronyms & Exact Expansions (Test 21)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of acronyms from March 2026 schemes/portals and their expansions:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Acronym</th><th>Expansion</th></tr></thead>\n            <tbody>\n                <tr><td>1. RELIEF (under Export Promotion Mission)</td><td>Resilience &amp; Logistics Intervention for Export Facilitation</td></tr>\n                <tr><td>2. PRARAMBH 2026 (Income Tax Dept)</td><td>Policy Reform and Responsible Action for Mission Viksit Bharat</td></tr>\n                <tr><td>3. PRISM-SG (Indian Railways)</td><td>Portal for Rail-Road Inspection and Stages Management – Steel Girders</td></tr>\n                <tr><td>4. BHAVYA (approved 18 March 2026)</td><td>Bharat Agriculture Value Yield Augmentation</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> RELIEF = Resilience &amp; Logistics Intervention for Export Facilitation.</li><li><strong>Pair 2 (Correct):</strong> PRARAMBH = Policy Reform and Responsible Action for Mission Viksit Bharat.</li><li><strong>Pair 3 (Correct):</strong> PRISM-SG = Portal for Rail-Road Inspection and Stages Management – Steel Girders.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>BHAVYA</strong> stands for <strong>Bharat Audyogik Vikas Yojana</strong> (for 100 plug-and-play industrial parks)—not 'Agriculture Value Yield Augmentation'!</li></ul>", "elimination": "Remember <em>Audyogik</em> = Industrial! BHAVYA is the ₹33,660 cr <strong>industrial parks</strong> scheme (Bharat Audyogik Vikas Yojana), not an agriculture yield scheme → eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 23, "type": "Statement-Based", "topic": "HPV Vaccination & TB Mukt Bharat (Feb–March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding public health drives in February–March 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>India's Nationwide Human Papillomavirus (HPV) Vaccination Campaign was launched from Ajmer (Rajasthan) on 28 February 2026.</li>\n            <li>A 100-day intensified drive under the <em>TB Mukt Bharat Abhiyaan</em> to detect and treat tuberculosis cases early was launched on World TB Day, 24 March 2026.</li>\n            <li>The <em>Nirbhay Raho</em> initiative for women's safety and empowerment in Panchayats is funded from the Nirbhaya Fund.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three health and safety initiatives are exact: HPV Vaccination launched at Ajmer (28 Feb 2026); 100-day TB Mukt Bharat drive on World TB Day (24 Mar 2026); Nirbhay Raho launched at the National Conference of Women Elected Representatives of Panchayats using the Nirbhaya Fund.", "elimination": "World TB Day = 24 March, Nirbhay Raho = Nirbhaya Fund, and Ajmer = HPV launch venue → <strong>All three</strong>."}, {"id": 24, "type": "Statement-Based", "topic": "BPSC Special: Bihar Pairings & Governance (Test 21)", "difficulty": "Moderate", "stem": "<p>Consider the following Bihar-relevant facts from March 2026 Current Affairs:</p>\n        <ol class=\"stmt-list\">\n            <li>In Phase VI of <em>Yuva Sangam</em> (under Ek Bharat Shreshtha Bharat), Bihar is paired with Punjab for educational and cultural youth tours (age 18–30).</li>\n            <li>Former Bihar Legislative Assembly Speaker Nand Kishore Yadav was among the gubernatorial appointees announced by the President on 5 March 2026.</li>\n            <li>Under <em>Bharat-VISTAAR</em> (Budget 2026-27 outlay ₹150 crore), Phase 1 operates in Hindi and English to give voice-first agricultural guidance.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three Bihar-relevant facts from March 2026 are 100% accurate (Yuva Sangam Phase VI: Bihar–Punjab; Nand Kishore Yadav appointed on 5 Mar 2026; Bharat-VISTAAR ₹150 cr, Phase 1 Hindi &amp; English).", "elimination": "Every pairing, language, and person matches cleanly → (D)."}, {"id": 25, "type": "Statement-Based", "topic": "Constitutional Checks: Speaker Removal vs CEC Removal", "difficulty": "Tough", "stem": "<p>Compare the constitutional removal procedures for the <strong>Speaker of the Lok Sabha</strong> and the <strong>Chief Election Commissioner (CEC)</strong> (both in news in March 2026):</p>\n        <ol class=\"stmt-list\">\n            <li>The Speaker of the Lok Sabha is removed by a resolution passed by an effective majority (majority of all the then members) of the Lok Sabha alone under Article 94.</li>\n            <li>The Chief Election Commissioner is removed only in the same manner and on the same grounds as a Supreme Court Judge under Article 324(5) (requiring a special majority in both Houses of Parliament).</li>\n            <li>Both the Lok Sabha Speaker and the Chief Election Commissioner are removed by an executive order of the Prime Minister without parliamentary involvement.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Speaker = effective majority of Lok Sabha alone (Art 94); CEC = SC-judge manner &amp; grounds (Art 324(5), special majority in both Houses).<br><strong>Statement 3 is incorrect:</strong> Directly violates constitutional independence of both offices (and contradicts Statements 1 &amp; 2)!", "elimination": "Statement 3 ('executive order of PM without parliamentary involvement') directly contradicts Statements 1 &amp; 2 and basic Indian Polity! Knocking out Statement 3 leaves (B)."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_21";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 21? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 21 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

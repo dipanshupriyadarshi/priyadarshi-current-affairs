@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 61 — Space, Health, 4.2 ka Event, PFBR Stage-2, IST White Rabbit, BharatFS, Project Kusha &amp; Sarnath WHS (July 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 61 / 98</span>
+        <span>BepiColombo, Tianwen-2, Qdenga, 90Y-BhabhaSphere, 4.2 ka Event, PFBR Criticality, IST White Rabbit, BharatFS, Project Kusha, Sarnath 45th WHS &amp; Namo Green Rail — July 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 61</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 61 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">BepiColombo, Tianwen-2, Qdenga, 90Y-BhabhaSphere, 4.2 ka Event, PFBR Criticality, IST White Rabbit, BharatFS, Project Kusha, Sarnath 45th WHS &amp; Namo Green Rail — July 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 61</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "UNESCO World Heritage Milestone: Ancient Buddhist Site of Sarnath (India's 45th WHS)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Ancient Buddhist Site of Sarnath (Varanasi, Uttar Pradesh)</strong> inscribed on the UNESCO World Heritage List in 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Inscribed at the <strong>48th session of the World Heritage Committee in Busan (South Korea)</strong>, Sarnath became <strong>India's 45th UNESCO World Heritage Site</strong> (and Uttar Pradesh's 4th), placing India <strong>6th globally and 2nd in Asia-Pacific</strong> in total World Heritage Sites.</li>\n            <li>It is a cultural serial property of two parts—<em>Chaukhandi Stupa</em> and the archaeological remains of Sarnath (Dhamekh Stupa, Dharmarajika Stupa, Mulagandhakuti Vihara, and the Ashokan Pillar), marking the site of the Buddha's first sermon (<em>Dharmachakra Pravartana</em>).</li>\n            <li>With Sarnath's inscription, all four great Buddhist pilgrimage sites—Lumbini, Bodh Gaya, Sarnath, and Kushinagar—are now on the UNESCO World Heritage List.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Sarnath = India's <strong>45th UNESCO WHS</strong> (UP's 4th after Taj Mahal, Agra Fort, Fatehpur Sikri!), decided at 48th WHC in Busan; cultural serial property (Chaukhandi Stupa + archaeological remains).<br><strong>Statement 3 is incorrect:</strong> Only <strong>3 of the 4</strong> great Buddhist pilgrimage sites are UNESCO World Heritage Sites—Lumbini (Nepal), Mahabodhi Temple at Bodh Gaya (Bihar), and Sarnath (UP). The 4th, <strong>Kushinagar (UP, Mahaparinirvana site), is NOT on the UNESCO list</strong>!", "elimination": "Classic extreme-word ('all four') heritage trap: Kushinagar is NOT yet a UNESCO World Heritage Site! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 2, "type": "Statement-Based", "topic": "India Enters Stage-2 Nuclear Power: PFBR First Criticality at Kalpakkam (April 2026)", "difficulty": "Tough", "stem": "<p>With reference to India's <strong>Prototype Fast Breeder Reactor (PFBR)</strong> at Kalpakkam (Tamil Nadu), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Attaining <strong>first criticality</strong> (a self-sustaining nuclear chain reaction) on <strong>6 April 2026</strong>, the 500 MW sodium-cooled fast breeder reactor is fuelled by uranium–plutonium mixed oxide (MOX), designed by IGCAR, and built/operated by <strong>BHAVINI</strong>.</li>\n            <li>PFBR marks India's historic entry into the <strong>2nd stage of Dr Homi Bhabha's Three-Stage Nuclear Power Programme</strong>: Stage 1 (PHWRs using natural uranium) → Stage 2 (Fast Breeder Reactors using plutonium) → Stage 3 (Thorium-based reactors using Uranium-233).</li>\n            <li>PFBR uses heavy water both as moderator and as primary coolant.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> 500 MW sodium-cooled PFBR (IGCAR design, BHAVINI operator) reached first criticality on 6 April 2026, launching Stage 2 of India's 3-stage nuclear programme.<br><strong>Statement 3 is incorrect:</strong> Classic UPSC Science &amp; Tech physics! A <em>Fast</em> Breeder Reactor uses <strong>fast neutrons (NO moderator!)</strong> and uses <strong>liquid sodium</strong>—NOT heavy water—as its coolant!", "elimination": "Statements 1 and 3 directly clash: Statement 1 calls PFBR <em>sodium-cooled</em>, whereas Statement 3 says <em>heavy water</em> (that's Stage-1 PHWRs!). Eliminating Statement 3 locks (B)."}, {"id": 3, "type": "Statement-Based", "topic": "Deep-Space Breakthroughs: BepiColombo, Tianwen-2 & Hayabusa2 (2026)", "difficulty": "Tough", "stem": "<p>Consider the following three deep-space planetary/asteroid missions updated in <strong>2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>BepiColombo</em> (ESA–JAXA joint Mercury mission launched 2018; named after Italian gravity-assist pioneer Giuseppe 'Bepi' Colombo) entered <strong>Mercury's orbit on 21 November 2026</strong>—carrying two orbiters: ESA's Mercury Planetary Orbiter (surface) and JAXA's <em>Mio</em> (magnetic field).</li>\n            <li>China's <em>Tianwen-2</em> (CNSA, launched 2025) captured the first close-up image (~20 km) of Earth's 'second moon' quasi-satellite asteroid <strong>Kamo'oalewa</strong> and collected its first sample on <strong>5 December 2026</strong>—making China the <strong>3rd country to sample an asteroid</strong> (after Japan &amp; USA), before heading to comet 311P/PANSTARRS.</li>\n            <li>Japan's <em>Hayabusa2</em> (which returned Ryugu samples in 2020) flew past near-Earth asteroid <strong>98943 Torifune</strong> on its way to asteroid 1998 KY26 in 2031.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three deep-space milestones are 100% exact! Track the 3-country asteroid sample-return club: 1. Japan (Hayabusa/Hayabusa2), 2. USA (OSIRIS-REx), 3. <strong>China (Tianwen-2, Dec 2026)</strong>!", "elimination": "Notice every agency–spacecraft match is authentic (ESA+JAXA = BepiColombo/Mio; CNSA = Tianwen-2; JAXA = Hayabusa2/Ryugu) → <strong>All three</strong>."}, {"id": 4, "type": "Match the Following", "topic": "Global Science Breakthroughs of July 2026 (Palaeoclimate, Math, Astrobiology & Exoplanets)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Scientific Discovery — July 2026)</strong> with <strong>List-II (Exact Finding &amp; Research Institution)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Discovery)</th><th>List-II (Finding &amp; Institution)</th></tr></thead>\n            <tbody>\n                <tr><td>A. 4.2 ka Event &amp; Harappan Decline</td><td>1. First true sugar (4-carbon sugar found in raspberries) detected in interstellar space near Milky Way centre (CSIC, Spain)</td></tr>\n                <tr><td>B. Jacobian Conjecture Counterexample</td><td>2. Super-Earth (~49 ly away, red-dwarf habitable zone) with escaping helium — 1st atmosphere evidence on habitable-zone rocky exoplanet (Magellan Clay Telescope, Chile)</td></tr>\n                <tr><td>C. Erythrulose</td><td>3. 1939 algebra conjecture (Ott-Heinrich Keller) disproved for ≥3 variables by Levent Alpöge (Anthropic) using AI model Claude Fable 5</td></tr>\n                <tr><td>D. LHS 1140 b</td><td>4. Abrupt dry spell ~4,200 yrs ago weakening monsoon &amp; pushing Harappans east, traced in <strong>Deoria Tal (Rudraprayag, Uttarakhand)</strong> lake pollen by BSIP Lucknow</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-3, C-1, D-2", "A-3, B-4, C-1, D-2", "A-4, B-3, C-2, D-1", "A-4, B-1, C-3, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> <em>4.2 ka event</em> (ka = thousand years!) = BSIP Lucknow pollen study from Deoria Tal (Garhwal Himalaya) linking monsoon weakening to Harappan eastward migration.</li><li><strong>B–3:</strong> <em>Jacobian conjecture</em> (1939) = disproved by Levent Alpöge (Anthropic) with Claude Fable 5!</li><li><strong>C–1:</strong> <em>Erythrulose</em> (ends in <em>-ose</em> = sugar!) = 1st true sugar found in interstellar space (CSIC Spain).</li><li><strong>D–2:</strong> <em>LHS 1140 b</em> = rocky habitable-zone Super-Earth with helium atmosphere evidence.</li></ul>", "elimination": "Biochemistry/Astronomy suffixes solve it instantly: <em>-ose</em> = sugar (C–1, eliminates C & D), <em>LHS 1140 b</em> = exoplanet name (D–2), <em>4.2 ka</em> = 4,200 years ago (A–4, eliminates B) → locks (A)!"}, {"id": 5, "type": "Statement-Based", "topic": "India's Own S-400 Equivalent: Project Kusha & Naval/Air Exercises (July 2026)", "difficulty": "Tough", "stem": "<p>Consider the following three major Indian defence developments of <strong>July 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Project Kusha (DRDO):</em> India's indigenous long-range surface-to-air missile (comparable to Russia's S-400, featuring 3 interceptor tiers of ~<strong>150 km, 250 km, and 350 km</strong>) completed its maiden flight-test from Dr APJ Abdul Kalam Island (formerly Wheeler Island, off Bhadrak, Odisha).</li>\n            <li><em>Operation Southern Readiness 26-2:</em> Hosted by the Indian Navy at Southern Naval Command, <strong>Kochi</strong> (27 countries; first time held in India), it is the multinational maritime-security training of the Combined Maritime Forces (CMF) under Combined Task Force 154 (CTF 154, led by the Indian Navy Feb–Oct 2026).</li>\n            <li><em>Exercise Pitch Black 2026:</em> Hosted by the Royal Australian Air Force (RAAF) at RAAF Base Darwin (emphasising night flying), where the Indian Air Force fielded <strong>Rafale</strong> fighters.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three key Indian defence milestones (DRDO's 3-tier 150/250/350 km <em>Kusha</em> SAM, CMF's CTF-154 <em>Operation Southern Readiness</em> in Kochi, and RAAF's night-combat <em>Pitch Black</em> in Darwin) are 100% accurate!", "elimination": "Notice 'Pitch Black' literally refers to dark night-flying air combat in Darwin, Australia, and Wheeler Island = APJ Abdul Kalam Island off Odisha → <strong>All three</strong>."}, {"id": 6, "type": "Statement-Based", "topic": "Health & Nuclear Medicine Breakthroughs: Qdenga Dengue Vaccine & 90Y-BhabhaSphere", "difficulty": "Moderate", "stem": "<p>Consider the following two medical breakthroughs approved/developed in India in <strong>July 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Qdenga</em> (manufactured by Japan's Takeda) became <strong>India's first approved dengue vaccine</strong>, cleared by DCGI for individuals aged <strong>4 to 60 years</strong>.</li>\n            <li><em>90Y-BhabhaSphere</em>—developed indigenously by <strong>BARC</strong> with <strong>Tata Memorial Centre</strong>—consists of yttrium-90 radioactive microspheres for radio-embolisation treatment of inoperable liver tumours, replacing expensive imported microspheres.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Both Takeda's <em>Qdenga</em> dengue vaccine (age 4–60, DCGI approved) and BARC–TMC's indigenous yttrium-90 <em>BhabhaSphere</em> for liver cancer radio-embolisation are huge healthcare wins.", "elimination": "<em>BhabhaSphere</em> → Bhabha Atomic Research Centre (BARC) radioactive yttrium-90 beads for liver tumours, and Takeda's <em>Qdenga</em> = dengue vaccine → (C)."}, {"id": 7, "type": "Statement-Based", "topic": "Indian Industrial & Precision Tech Firsts: IST White Rabbit, BharatFS & CG Semi OSAT", "difficulty": "Tough", "stem": "<p>Consider the following three high-tech Indian milestones reported in <strong>July 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>IST Distribution Demonstration Network ('One Nation, One Time'):</em> First set up at RRSL Jakkur, <strong>Bengaluru</strong> (Legal Metrology + NPL + ISRO + BSNL + SEBI), using CERN's <strong>White Rabbit</strong> fibre technology for sub-nanosecond time synchronisation without relying on foreign GPS.</li>\n            <li><em>Bharat Forecast System (BharatFS):</em> Developed by IITM Pune with NCMRWF &amp; IMD on supercomputers <strong>Arka</strong> (Pune) and <strong>Arunika</strong> (Noida), delivering real-time global weather forecasts at <strong>6 km grid resolution</strong> (doubling precision over the old 12 km GFS model—making India the only country running a 6 km real-time global model at launch).</li>\n            <li><em>CG Semi OSAT Plant (Sanand, Gujarat):</em> India's commercial chip assembly/testing plant (JV of CG Power, Japan's Renesas &amp; Thailand's Stars Microelectronics under Semicon India) began commercial production (20 cr chips/yr initial; target 500 cr/yr).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three ultra-high-yield UPSC Science &amp; Tech milestones are 100% accurate—memorise CERN's <strong>White Rabbit</strong> protocol for sub-nanosecond IST, supercomputers <strong>Arka &amp; Arunika</strong> powering 6-km <em>BharatFS</em>, and <strong>CG Semi</strong> at Sanand!", "elimination": "Every pairing (CERN → White Rabbit; IITM Pune → Arka / NCMRWF Noida → Arunika; Sanand → CG Semi OSAT) is rock-solid → <strong>All three</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "Clean Transport & Aviation Firsts: Namo Green Rail & Private PinS Helicopter Procedure", "difficulty": "Moderate", "stem": "<p>Consider the following two indigenous transport breakthroughs featured in <strong>July 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Namo Green Rail</em>—India's first hydrogen-powered fuel-cell train (emitting only water vapour; designed and built in India; 10 coaches, ~2,600 passengers, 3,200 hp)—operates on the <strong>89-km Jind–Sonipat section in Haryana</strong>.</li>\n            <li>Developed by the Airports Authority of India (AAI), India's first <em>Private Point-in-Space (PinS) Instrument Approach Procedure</em> for satellite-guided bad-weather helicopter landings without ground aids was approved for <strong>Undavalli Heliport (Andhra Pradesh)</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> At 10 coaches and 3,200 hp, India's <em>Namo Green Rail</em> (Jind–Sonipat, Haryana) ranks among the world's longest and most powerful hydrogen trains (most foreign hydrogen trains run only 2–3 coaches!).", "elimination": "Hydrogen fuel cells emit only water vapour (H₂O), and Jind–Sonipat (89 km) is India's verified pilot hydrogen rail corridor → (C)."}, {"id": 9, "type": "Statement-Based", "topic": "First Made-in-India EXIM Shipping Container & ₹10,000 Cr CMPS (2026)", "difficulty": "Moderate", "stem": "<p>With reference to India's <strong>first Made-in-India Export-Import (EXIM) shipping container</strong> unveiled at Maersk–CONCOR Inland Container Depot, Dadri (Uttar Pradesh), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Built by <strong>DCM Shriram Group</strong> for Danish shipping giant A.P. Moller–Maersk (Copenhagen), it won a follow-on Maersk order for 1,000 more containers.</li>\n            <li>To scale domestic production 10-fold, the Union Cabinet approved the <strong>₹10,000 crore Container Manufacturing Promotion Scheme (CMPS)</strong> in October 2026 (proposed in Union Budget 2026-27).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Reducing India's heavy dependence on Chinese shipping containers, DCM Shriram built the first Maersk EXIM container at Dadri, backed by the ₹10,000-cr CMPS.", "elimination": "Maersk is universally headquartered in Copenhagen (Denmark), and Dadri (UP) is CONCOR's flagship North Indian ICD → (C)."}, {"id": 10, "type": "Statement-Based", "topic": "Project Sunrise (Qantas) World Record & Amul Bengal Dairy Project", "difficulty": "Moderate", "stem": "<p>Consider the following two global industrial/aviation records reported in <strong>July 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Under Qantas's <em>Project Sunrise</em> (for 2027 nonstop flights from Australia's east coast to London/New York), an <strong>Airbus A350-1000ULR</strong> set a Guinness World Record for the farthest flight by a commercial airliner—flying <strong>23,155 km in 24 hours 24 minutes</strong> from Melbourne to Toulouse (France), beating Boeing 777-200LR's 2005 record (~21,600 km).</li>\n            <li>Under the Ministry of Cooperation's <em>White Revolution 2.0</em>, Amul laid the foundation stone for the <strong>Amul Bengal Dairy Project</strong> at <strong>Sankrail Food Park, Howrah (West Bengal)</strong>—set to become the <strong>world's largest curd production plant</strong> (~10 lakh kg / 1,000 tonnes/day).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Notice Toulouse (France) is Airbus's global headquarters/assembly base, and West Bengal's Sankrail Food Park (Howrah) will house Amul's 1,000-tonne/day curd giant!", "elimination": "Airbus is based in Toulouse (France), Qantas is Australia's flag carrier (Melbourne), and 10 lakh kg = 1,000 tonnes exact → (C)."}, {"id": 11, "type": "Assertion-Reason", "topic": "Why CERN's White Rabbit Network Matters for India's 'One Nation, One Time' Vision", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's <strong>Indian Standard Time (IST) Distribution Demonstration Network</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Legal Metrology, NPL, ISRO, BSNL, and SEBI set up an indigenous IST distribution network using CERN's White Rabbit fibre-optic technology (starting at RRSL Jakkur, Bengaluru) achieving sub-nanosecond synchronisation.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Critical national infrastructure—including stock exchanges (SEBI), power grids, telecom 5G towers, and defence networks—requires ultra-precise time-stamping that should remain resilient even if foreign satellite timing signals like US GPS are spoofed, jammed, or denied during conflict.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> High-frequency financial trades (why SEBI is a partner!), power-grid phasor measurements, and telecom timing cannot safely depend on foreign GPS!", "elimination": "SEBI's inclusion as a partner directly signals financial-market microsecond/nanosecond timestamp sovereignty → (A)."}, {"id": 12, "type": "Pair-Based", "topic": "July 2026 Science & Defence Institutions Verification (Test 61)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of July 2026 breakthroughs and their exact lead institutions:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Breakthrough</th><th>Lead Institution / Body</th></tr></thead>\n            <tbody>\n                <tr><td>1. <em>90Y-BhabhaSphere</em> (liver tumour radio-embolisation)</td><td>BARC with Tata Memorial Centre</td></tr>\n                <tr><td>2. <em>Bharat Forecast System (BharatFS, 6 km)</em></td><td>IITM Pune with NCMRWF Noida &amp; IMD</td></tr>\n                <tr><td>3. <em>4.2 ka event</em> pollen study at Deoria Tal (Uttarakhand)</td><td>Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow</td></tr>\n                <tr><td>4. <em>Prototype Fast Breeder Reactor (PFBR, 500 MW)</em> operator</td><td>Hindustan Aeronautics Limited (HAL)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 90Y-BhabhaSphere = BARC + Tata Memorial Centre.</li><li><strong>Pair 2 (Correct):</strong> BharatFS = IITM Pune + NCMRWF + IMD.</li><li><strong>Pair 3 (Correct):</strong> 4.2 ka Deoria Tal study = BSIP Lucknow.</li><li><strong>Pair 4 (Incorrect):</strong> Aircraft maker HAL does NOT run nuclear reactors! PFBR at Kalpakkam is built and operated by <strong>BHAVINI (Bharatiya Nabhikiya Vidyut Nigam Limited)</strong> (designed by IGCAR)!</li></ul>", "elimination": "HAL makes fighter jets/helicopters, NOT fast breeder nuclear reactors (that's <strong>BHAVINI</strong>)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 13, "type": "Analytical", "topic": "India's Three-Stage Nuclear Programme: Matching Stage, Reactor & Fuel", "difficulty": "Tough", "stem": "<p>Which option accurately maps all <strong>three stages of India's Nuclear Power Programme</strong> (Reactor Type → Primary Fuel)?</p>", "options": ["Stage 1: PHWRs (Natural Uranium) → Stage 2: Fast Breeder Reactors (Plutonium) → Stage 3: Thorium-based Reactors (Uranium-233)", "Stage 1: Thorium Reactors → Stage 2: PHWRs → Stage 3: Coal-fired Reactors", "Stage 1: Fast Breeder Reactors → Stage 2: Thorium Reactors → Stage 3: Natural Uranium", "Stage 1: Fusion Tokamak → Stage 2: Solar Panels → Stage 3: Hydrogen Fuel Cells"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Dr Homi Bhabha's classic 3-stage cycle: Stage 1 (PHWRs, natural U-238/U-235 → breeds Pu-239) → Stage 2 (FBRs like PFBR using Plutonium + Thorium blanket → breeds U-233) → Stage 3 (Thorium-based reactors using fissile <strong>Uranium-233</strong>)!", "elimination": "Static UPSC Science &amp; Tech locks (A) effortlessly—Stage 1 = PHWR/Natural U, Stage 2 = FBR/Plutonium, Stage 3 = Thorium/U-233."}, {"id": 14, "type": "Statement-Based", "topic": "BepiColombo's Two Orbiters at Mercury (21 November 2026)", "difficulty": "Moderate", "stem": "<p>Upon entering Mercury's orbit on <strong>21 November 2026</strong> after an 8-year gravity-assist journey past Earth, Venus, and Mercury, what are the names and respective science mandates of <strong>BepiColombo's two orbiters</strong>?</p>", "options": ["ESA's Mercury Planetary Orbiter (surface) and JAXA's Mio (magnetic field)", "ISRO's Aditya-L1 and NASA's Parker Solar Probe", "China's Chang'e-6 and Russia's Luna-25", "SpaceX's Starship and Blue Origin's New Glenn"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> BepiColombo carries ESA's <strong>Mercury Planetary Orbiter (MPO)</strong> to map Mercury's surface and JAXA's <strong>Mio (Mercury Magnetospheric Orbiter)</strong> to study Mercury's rare intrinsic magnetic field.", "elimination": "BepiColombo is strictly an <strong>ESA + JAXA</strong> mission—eliminating (B), (C), and (D) immediately → locks (A)!"}, {"id": 15, "type": "Statement-Based", "topic": "Tianwen-2 & Earth's 'Second Moon' Asteroid Kamo'oalewa", "difficulty": "Moderate", "stem": "<p>Why is the near-Earth asteroid <strong>Kamo'oalewa</strong>—sampled by China's <strong>Tianwen-2</strong> probe on 5 December 2026 (samples due back on Earth by end-2027)—often nicknamed Earth's <strong>'second moon'</strong>?</p>", "options": ["It is a quasi-satellite that orbits the Sun closely alongside Earth", "It is larger than Earth's actual Moon and causes ocean tides", "It is an artificial Chinese space station built in 2025", "It orbits inside Earth's stratosphere 20 km above Beijing"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Kamo'oalewa (469219) is a small quasi-satellite asteroid that circles the Sun in a 1:1 orbital resonance closely accompanying Earth!", "elimination": "Eliminate physically impossible claims (B), (C), and (D) → locks (A)."}, {"id": 16, "type": "Statement-Based", "topic": "Bharat Forecast System (BharatFS): Supercomputers & Panchayat-Cluster Resolution", "difficulty": "Moderate", "stem": "<p>Which twin high-performance supercomputers of the Ministry of Earth Sciences power India's <strong>6-km resolution Bharat Forecast System (BharatFS)</strong>?</p>", "options": ["Arka (at IITM, Pune) and Arunika (at NCMRWF, Noida)", "PARAM Siddhi and Mihir only", "Frontier and El Capitan (USA)", "Fugaku (Japan) and Sunway (China)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> MoES's twin next-generation weather supercomputers—<strong>Arka</strong> (IITM Pune) and <strong>Arunika</strong> (NCMRWF Noida)—run BharatFS down to a 6-km panchayat-cluster grid!", "elimination": "Frontier/El Capitan (USA) and Fugaku/Sunway (Japan/China) are foreign systems; <strong>Arka &amp; Arunika</strong> are MoES's dedicated weather supercomputers → (A)."}, {"id": 17, "type": "Statement-Based", "topic": "Project Kusha Interceptors: Three Range Tiers", "difficulty": "Moderate", "stem": "<p>Developed indigenously by DRDO (all missiles, radars, and C2 centres built in India) to counter fighter jets, missiles, drones, and large aircraft like AWACS, what are the three approximate interception range tiers of <strong>Project Kusha</strong>?</p>", "options": ["150 km, 250 km, and 350 km", "5 km, 10 km, and 15 km", "5,000 km, 8,000 km, and 12,000 km", "500 m, 1 km, and 2 km"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Comparable to Russia's S-400, DRDO's Project Kusha fields three interceptor variants (M1/M2/M3) covering <strong>~150 km, 250 km, and 350 km</strong>.", "elimination": "5–15 km is short-range VSHORADS/Akash (kills B & D), while 5,000+ km is ICBM Agni-V (kills C) → long-range air defence = <strong>150 / 250 / 350 km</strong> (A)!"}, {"id": 18, "type": "Statement-Based", "topic": "First True Sugar Detected in Interstellar Space: Erythrulose", "difficulty": "Moderate", "stem": "<p>Detected near the centre of the Milky Way by Spain's National Research Council (CSIC) using radio telescopes, what is <strong>Erythrulose</strong>?</p>", "options": ["A 4-carbon sugar (naturally found in raspberries) — the first true sugar discovered in interstellar space", "A heavy radioactive metal heavier than uranium", "A volcanic rock unique to Mars", "A synthetic plastic polymer used in currency notes"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Erythrulose</strong> (a 4-carbon ketotetrose sugar found in raspberries) became the first true sugar confirmed in an interstellar gas/dust cloud—a vital prebiotic chemistry clue!", "elimination": "In organic chemistry, the suffix <em>-ose</em> universally identifies a <strong>sugar</strong> (glucose, fructose, ribose, erythrulose!) → locks (A)!"}, {"id": 19, "type": "Statement-Based", "topic": "AI in Pure Mathematics: Disproving the 1939 Jacobian Conjecture", "difficulty": "Moderate", "stem": "<p>In July 2026, mathematician <strong>Levent Alpöge</strong> (Anthropic, USA), assisted by the AI model <strong>Claude Fable 5</strong>, made mathematical history by finding an explicit 3-variable counterexample disproving which famous 1939 algebra problem (posed by Ott-Heinrich Keller)?</p>", "options": ["The Jacobian Conjecture (for 3 or more variables)", "Pythagoras's Theorem", "Fermat's Last Theorem", "Euclid's Prime Number Theorem"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Posed by Ott-Heinrich Keller in 1939, the <strong>Jacobian Conjecture</strong> was disproved for 3 or more variables via an explicit 3-variable counterexample discovered by Levent Alpöge using Claude Fable 5.", "elimination": "Pythagoras, Fermat's Last Theorem (proved by Andrew Wiles 1994), and Euclid's theorem are all PROVED theorems (cannot be disproved!) → locks <strong>Jacobian Conjecture</strong> (A)!"}, {"id": 20, "type": "Statement-Based", "topic": "Namo Green Rail Specifications (Jind–Sonipat, Haryana)", "difficulty": "Moderate", "stem": "<p>Consider the following specifications of India's first hydrogen-powered train, <strong>Namo Green Rail</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>It runs on the <strong>89-km Jind–Sonipat section in Haryana</strong>, emitting only water vapour from its hydrogen fuel cells.</li>\n            <li>Comprising <strong>10 coaches</strong> (~2,600 passengers) powered by <strong>3,200 horsepower</strong>, it is designed and built in India and ranks among the world's longest and most powerful hydrogen trains.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Both the Jind–Sonipat 89-km corridor and the 10-coach / 3,200-hp / 2,600-passenger indigenous design are exact.", "elimination": "Both technical specs and zero-emission fuel-cell physics check out cleanly → (C)."}, {"id": 21, "type": "Statement-Based", "topic": "Four Great Buddhist Pilgrimage Sites & UNESCO Status (2026)", "difficulty": "Tough", "stem": "<p>Following Sarnath's inscription as India's 45th UNESCO World Heritage Site in 2026, which ONE of the four great Buddhist pilgrimage sites (<em>Ashtamahasthana</em> core four) is still <strong>NOT</strong> on the UNESCO World Heritage List?</p>", "options": ["Kushinagar (Uttar Pradesh — site of Mahaparinirvana)", "Lumbini (Nepal — birthplace of the Buddha)", "Mahabodhi Temple, Bodh Gaya (Bihar — site of Enlightenment)", "Ancient Buddhist Site of Sarnath (Uttar Pradesh — site of First Sermon)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Lumbini (1997), Mahabodhi Temple at Bodh Gaya (2002), and Sarnath (2026) are all UNESCO World Heritage Sites, leaving <strong>Kushinagar (Mahaparinirvana site)</strong> as the sole one among the four not yet inscribed!", "elimination": "Lumbini, Bodh Gaya, and newly inscribed Sarnath are confirmed UNESCO sites → locks <strong>Kushinagar</strong> (A)."}, {"id": 22, "type": "Pair-Based", "topic": "July 2026 Industrial & Maritime Firsts Check (Test 61)", "difficulty": "Moderate", "stem": "<p>Consider the following pairs of July 2026 projects and their exact host cities/states:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Project / Exercise</th><th>Exact Location</th></tr></thead>\n            <tbody>\n                <tr><td>1. CG Semi OSAT chip plant (CG Power + Renesas + Stars)</td><td>Sanand, Gujarat</td></tr>\n                <tr><td>2. Operation Southern Readiness 26-2 (CMF / CTF 154)</td><td>Southern Naval Command, Kochi (Kerala)</td></tr>\n                <tr><td>3. Amul Bengal Dairy Project (world's largest curd plant)</td><td>Sankrail Food Park, Howrah (West Bengal)</td></tr>\n                <tr><td>4. India's 1st Private PinS helicopter approach procedure</td><td>Leh Airport, Ladakh</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> CG Semi OSAT = Sanand, Gujarat.</li><li><strong>Pair 2 (Correct):</strong> Operation Southern Readiness 26-2 = Kochi.</li><li><strong>Pair 3 (Correct):</strong> Amul Bengal Dairy Project = Sankrail, Howrah.</li><li><strong>Pair 4 (Incorrect):</strong> AAI's first Private PinS helicopter landing procedure was approved for <strong>Undavalli Heliport, Andhra Pradesh</strong>—NOT Leh Airport!</li></ul>", "elimination": "Catching Pair 4 (Undavalli Heliport, AP vs Leh!) leaves <strong>Only three pairs</strong>."}, {"id": 23, "type": "Statement-Based", "topic": "LHS 1140 b Exoplanet Discovery (Magellan Clay Telescope, Chile)", "difficulty": "Moderate", "stem": "<p>Located about 49 light-years away in the habitable zone of a red-dwarf star, why did the rocky Super-Earth <strong>LHS 1140 b</strong> make global astronomy headlines in July 2026?</p>", "options": ["Astronomers using Chile's Magellan Clay Telescope detected helium escaping its upper atmosphere—the first evidence of an atmosphere on a rocky planet in a habitable zone", "Astronomers confirmed forests of liquid-methane trees on its surface", "It collided with Jupiter in July 2026", "It is the largest asteroid in our Solar System's main asteroid belt"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Detecting escaping helium from <strong>LHS 1140 b</strong> provided the <strong>first observational evidence of an atmosphere on a rocky exoplanet in a star's habitable zone</strong>.", "elimination": "Eliminate sci-fi/impossible claims (B), (C), and (D) (49 light-years is far outside our Solar System!) → locks (A)."}, {"id": 24, "type": "Analytical", "topic": "India's Global & Asia-Pacific Rank in UNESCO World Heritage Sites (2026)", "difficulty": "Moderate", "stem": "<p>With the inscription of the <strong>Ancient Buddhist Site of Sarnath</strong> as India's <strong>45th UNESCO World Heritage Site</strong> at the 48th WHC session (Busan, 2026), what is India's ranking in total UNESCO World Heritage Sites globally and in the Asia-Pacific region?</p>", "options": ["6th in the world and 2nd in Asia-Pacific (behind China)", "1st in the world", "20th in the world and 10th in Asia-Pacific", "Only 10 sites total"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> With <strong>45 UNESCO World Heritage Sites</strong>, India stands <strong>6th in the world</strong> (after Italy, China, Germany, France, Spain) and <strong>2nd in the Asia-Pacific region</strong> (behind only China)!", "elimination": "Classic UNESCO hierarchy puts Italy/China/Germany/France/Spain ahead of India (45 sites) → <strong>6th globally &amp; 2nd in Asia-Pacific</strong> (A)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Science, Defence & Heritage Recap (Test 61)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (July 2026 Milestone — Test 61)</strong> with <strong>List-II (Exact Location / Host)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Milestone)</th><th>List-II (Location / Host)</th></tr></thead>\n            <tbody>\n                <tr><td>A. 48th UNESCO World Heritage Committee (inscribed Sarnath)</td><td>1. RAAF Base Darwin (northern Australia)</td></tr>\n                <tr><td>B. Exercise Pitch Black 2026 (IAF Rafales)</td><td>2. Busan (South Korea)</td></tr>\n                <tr><td>C. First Made-in-India Maersk EXIM container unveiled</td><td>3. RRSL Jakkur, Bengaluru (CERN White Rabbit tech)</td></tr>\n                <tr><td>D. First IST Distribution Demonstration Network node</td><td>4. Maersk–CONCOR ICD, Dadri (Uttar Pradesh)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> 48th WHC = Busan (South Korea).</li><li><strong>B–1:</strong> Exercise Pitch Black 2026 = RAAF Base Darwin (Australia).</li><li><strong>C–4:</strong> 1st Indian EXIM container = Maersk–CONCOR ICD, Dadri (UP).</li><li><strong>D–3:</strong> IST White Rabbit node = RRSL Jakkur, Bengaluru.</li></ul>", "elimination": "Pitch Black → RAAF Darwin (B–1, eliminates B & D), EXIM container → Maersk-CONCOR ICD Dadri (C–4, eliminates C) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_61";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 61? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 61 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 67 — Census 2027, PLFS 2025, NHA 2022-23, UDISE+, RBI &amp; Mega Union Schemes (August 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 67 / 98</span>
+        <span>Census 2027 (40 Qs, Caste Count), PLFS 2025 (Bihar), NHA 2022-23, UDISE+ Bihar, Non-Fossil &gt;300 GW, Coconut, CBDC DBT, ASF Vaccine, Samudra Manthan, PM-SSY &amp; Khelo India — Aug 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 67</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 67 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Census 2027 (40 Qs, Caste Count), PLFS 2025 (Bihar), NHA 2022-23, UDISE+ Bihar, Non-Fossil &gt;300 GW, Coconut, CBDC DBT, ASF Vaccine, Samudra Manthan, PM-SSY &amp; Khelo India — Aug 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 67</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Historic Census 2027 Population Enumeration Notification (14 August 2026)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Census 2027 Population Enumeration</strong> questionnaire notified on <strong>14 August 2026</strong> by the Registrar General and Census Commissioner of India (MHA), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Expanding from 29 questions (Census 2011) to <strong>40 questions (Census 2027)</strong>, it is India's <strong>first fully digital census</strong>, offering web-portal <strong>self-enumeration</strong> for the first time at a total cost of <strong>₹11,718.24 crore</strong>.</li>\n            <li>The <strong>caste of every person</strong> will be recorded alongside SC and ST—marking the <strong>first comprehensive caste count since 1931 and the first in independent India</strong>.</li>\n            <li>Its schedule comprises Houselisting &amp; Housing Census (April–September 2026), Population Enumeration in Ladakh and snow-bound areas of J&amp;K, Himachal Pradesh &amp; Uttarakhand (1–30 September 2026), and Population Enumeration across the rest of India in <strong>February 2027</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three blockbuster UPSC/BPSC Census 2027 facts are 100% accurate—memorise <strong>40 questions</strong> (vs 29 in 2011), <strong>first caste count since 1931</strong>, <strong>₹11,718.24 crore</strong> cost, and the exact 3-window timeline!", "elimination": "1931 was indeed the last full British-era caste census, and snow-bound Himalayan tracts are always enumerated in September before winter snows → <strong>All three</strong>."}, {"id": 2, "type": "Statement-Based", "topic": "BPSC Special: Bihar's Stark Findings in PLFS Annual Report 2025 (1st Calendar-Year Report)", "difficulty": "Tough", "stem": "<p>With reference to NSO's <strong>Periodic Labour Force Survey (PLFS) Annual Report 2025</strong> (India's first calendar-year PLFS covering Jan–Dec 2025; earlier 7 ran July–June), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>For ages 15+ (usual status), India's LFPR stood at <strong>59.3%</strong> (men 79.1% &gt; women 40.0%) and WPR at 57.4%, whereas <strong>Bihar's LFPR stood at 49.3%</strong> (men 75.7% &gt; <strong>women 24.7%</strong>; rural women 26.1% vs urban women 13.9%) and WPR at 47.4%.</li>\n            <li>While Bihar's overall unemployment rate was <strong>3.8%</strong> (vs India's 3.1%), Bihar's <strong>urban unemployment rate hit 10.4%</strong> (vs India 4.8%) and youth (15–29) unemployment reached <strong>12.1%</strong> (vs India 9.9%).</li>\n            <li>Among women workers in Bihar in 2025, <strong>81.3% were self-employed</strong> (48.6% own-account/employers + <strong>32.8% unpaid helpers</strong> in household enterprises), 11.0% casual labour, and only <strong>7.6% regular wage/salaried</strong> (while overall Bihar workers were 48.6% agriculture, 18.1% construction, and only 7.0% manufacturing!).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three ultra-high-yield PLFS 2025 India &amp; Bihar indicators are 100% accurate—check the arithmetic in Statement 3: 81.3% + 11.0% + 7.6% = <strong>99.9% ≈ 100%</strong>, and 48.6% + 32.8% = <strong>81.4% ≈ 81.3%</strong>!", "elimination": "Every figure cross-checks internally (LFPR 49.3%, WPR 47.4% → UR = (49.3−47.4)/49.3 = <strong>3.85% ≈ 3.8% exact!</strong>) → <strong>All three</strong>."}, {"id": 3, "type": "Statement-Based", "topic": "National Health Accounts (NHA) 2022-23 & Bihar's UDISE+ 2025-26 Gaps", "difficulty": "Tough", "stem": "<p>Consider the following findings from <strong>National Health Accounts Estimates 2022-23</strong> (MoHFW) and <strong>UDISE+ 2025-26</strong> (MoE):</p>\n        <ol class=\"stmt-list\">\n            <li><em>NHA 2022-23:</em> India's Out-of-Pocket Expenditure (OOPE) dropped sharply from 62.6% (2014-15) to 39.4% (2021-22) before edging up to <strong>43.4% in 2022-23</strong> (Bihar OOPE: <strong>47.7%</strong>), while Bihar's per-person total health expenditure was <strong>₹2,189</strong> (government ₹1,056; 48.3% share) versus India's <strong>₹6,373</strong> (govt ₹2,786; 43.7% share; 1.43% of old GDP / 1.48% of new 2022-23 GDP).</li>\n            <li><em>UDISE+ 2025-26:</em> Covering 14.67 lakh schools and 24.72 crore students, India's overall Pupil–Teacher Ratio (PTR) improved to <strong>24:1</strong> (well below NEP 2020's 30:1 benchmark; Bihar <strong>28:1</strong>; Jharkhand highest at 36:1).</li>\n            <li>In UDISE+ 2025-26, <strong>Bihar recorded India's lowest GER across primary (71.5), upper primary (70.2, tied with Nagaland), and secondary Classes 9–10 (53.1)</strong>, as well as the <strong>highest upper-primary dropout rate at 9.0%</strong> (vs India's 3.6%).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three key social-sector health and school-education statistics are 100% exact! Check the ratio in Statement 1: ₹1,056 / ₹2,189 = <strong>48.24% ≈ 48.3%</strong>; ₹2,786 / ₹6,373 = <strong>43.72% ≈ 43.7% exact!</strong>", "elimination": "Both per-capita ratios verify to the exact decimal point, and Bihar's low GER / high upper-primary dropout rate are verified UDISE+ 2025-26 benchmarks → <strong>All three</strong>."}, {"id": 4, "type": "Match the Following", "topic": "Five Mega Union Cabinet Schemes Approved in July–August 2026", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Central Scheme — 2026)</strong> with <strong>List-II (Outlay &amp; Exact Target)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Scheme)</th><th>List-II (Outlay &amp; Exact Target)</th></tr></thead>\n            <tbody>\n                <tr><td>A. <em>Samudra Manthan</em> (National Offshore Exploration Scheme)</td><td>1. ₹5,070 cr (MNRE, 2026–31) — 5,000 MW floating solar on reservoirs/ponds + 10,000 MWh storage (₹1 cr/MW CFA)</td></tr>\n                <tr><td>B. <em>PM Surya Sarovar Yojana (PM-SSY)</em></td><td>2. ₹84,084 cr (MoPNG, to FY31) — 60 deepwater wells (up to 50% drilling cost support), &gt;600 MMTOE reserves</td></tr>\n                <tr><td>C. <em>Khelo India + ANSF (2026–31)</em></td><td>3. ₹23,731 cr (MoPNG, FY27–36) — nearly 10-fold rise in domestic Compressed Biogas (CBG) output</td></tr>\n                <tr><td>D. <em>GOBARdhan (National Circular Bioenergy Scheme)</em></td><td>4. ₹36,441 cr (~8× earlier Khelo India) — KIFS, KIUV, Emerging Athletes (E-KIAs) &amp; National Coach Accreditation Board</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> <em>Samudra Manthan</em> (<em>Samudra</em> = ocean!) = ₹84,084 cr deepwater offshore oil &amp; gas exploration.</li><li><strong>B–1:</strong> <em>PM Surya Sarovar</em> (<em>Surya</em> = solar + <em>Sarovar</em> = reservoir!) = 5,000 MW floating solar + 10,000 MWh storage (₹5,070 cr).</li><li><strong>C–4:</strong> <em>Khelo India + ANSF</em> = ₹36,441 cr (~8× jump) + NCAB.</li><li><strong>D–3:</strong> <em>GOBARdhan</em> = ₹23,731 cr National Circular Bioenergy (CBG) scheme.</li></ul>", "elimination": "Sanskrit roots solve every single match instantly: <em>Samudra</em> = offshore (A–2, eliminates B), <em>Surya Sarovar</em> = floating solar on reservoirs (B–1, eliminates D), <em>Khelo</em> = sports/coaches (C–4, eliminates C) → locks (A)!"}, {"id": 5, "type": "Statement-Based", "topic": "India's Coconut Sector, Non-Fossil 300 GW Milestone & Social Protection (Aug 2026)", "difficulty": "Tough", "stem": "<p>Consider the following three national sector milestones reported in <strong>August 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Non-Fossil Power Capacity:</em> Crossed 300 GW to reach <strong>300.50 GW on 31 July 2026</strong>—over <strong>54% of India's ~552 GW total installed capacity</strong> and over 60% of the 500 GW 2030 target.</li>\n            <li><em>India's Coconut Sector:</em> India ranks <strong>1st globally in coconut production (31.24% share)</strong> and 3rd in area (17.90%; Coconut Development Board at Kochi; Coconut Promotion Scheme in Budget 2026-27)—with state leaders being <strong>Keralam (Area), Tamil Nadu (Production), and Andhra Pradesh (Productivity)</strong>.</li>\n            <li><em>Social Protection &amp; SRB:</em> About <strong>101 crore Indians (&gt;68% of population)</strong> are covered by at least one social protection benefit (citing ILO), while India's HMIS Sex Ratio at Birth improved from 918 (2014-15) to <strong>929 (2025-26 provisional)</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three ultra-high-yield Indian Economy &amp; Agriculture milestones are 100% accurate—memorise the classic UPSC coconut triad: <strong>Area = Keralam, Production = Tamil Nadu, Productivity = Andhra Pradesh</strong>!", "elimination": "Check the percentages in Statement 1: 300.50 / 552 = <strong>54.4% (&gt;54%)</strong> and 300.50 / 500 = <strong>60.1% (&gt;60%) exact!</strong> → <strong>All three</strong>."}, {"id": 6, "type": "Statement-Based", "topic": "Bihar Culture & Freedom Struggle: Ugratara Mahotsav (Saharsa) & Martyr Ramphal Mandal (Sitamarhi)", "difficulty": "Moderate", "stem": "<p>Consider the following two Bihar heritage &amp; history milestones featured in <strong>August 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Ugratara Mahotsav</em> (begun in 2012) is a state-level cultural festival held at the ancient <strong>Ugratara temple in Mahishi village (Saharsa district)</strong>.</li>\n            <li>A <strong>₹5 commemorative postage stamp</strong> was released in Patna on the 83rd martyrdom day of Quit India Movement hero <strong>Ramphal Mandal</strong> of Madhurapur, Bajpatti (<strong>Sitamarhi district</strong>), who was hanged by the British on <strong>23 August 1943</strong> at age 19.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Mahishi (Saharsa — also famed as the village of philosopher Mandana Misra and Ubhaya Bharati!) hosts Ugratara Mahotsav, and 2026 − 1943 = <strong>83rd martyrdom day</strong> of 19-year-old Sitamarhi martyr Ramphal Mandal!", "elimination": "Date math (2026 − 1943 = 83 exact!) and classic Bihar geography (Ugratara temple = Mahishi, Saharsa) confirm both → (C)."}, {"id": 7, "type": "Statement-Based", "topic": "CBDC-Based Food Subsidy DBT (PMGKAY) & First Indigenous African Swine Fever Vaccine", "difficulty": "Tough", "stem": "<p>Consider the following two major Indian tech &amp; biotech breakthroughs of <strong>August 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>CBDC-Based DBT under PMGKAY</em> (Ministry of Consumer Affairs, Food &amp; Public Distribution; following pilots in Puducherry &amp; Gujarat) pays food subsidy as Digital Rupee tokens into CBDC wallets for end-to-end traceability—with <strong>Chandigarh and Dadra &amp; Nagar Haveli</strong> becoming the <strong>first to cover 100% of eligible beneficiaries</strong> this way.</li>\n            <li><em>India's First Indigenous African Swine Fever (ASF) Vaccine</em>—a live attenuated (weakened-virus) vaccine for pigs—was developed by ICAR's <strong>National Institute of High Security Animal Diseases (NIHSAD), Bhopal</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Using programmable e₹ CBDC tokens for food subsidies guarantees zero leakage, while NIHSAD Bhopal (India's BSL-3+ high-security animal pathogen lab!) developed the indigenous live attenuated ASF vaccine!", "elimination": "NIHSAD Bhopal is universally ICAR's apex institute for exotic/high-security animal viruses (bird flu, ASF, etc.) → (C)."}, {"id": 8, "type": "Statement-Based", "topic": "RBI Monetary Policy Review (Aug 2026) & BOPP Polymer Banknotes", "difficulty": "Moderate", "stem": "<p>Consider the following Reserve Bank of India (RBI) updates from <strong>August 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>In its August 2026 Monetary Policy Review, RBI kept the <strong>Repo Rate unchanged at 5.25%</strong>, raised FY 2026-27 GDP growth projection to <strong>6.7%</strong>, and lowered CPI inflation projection to <strong>5.0%</strong>.</li>\n            <li>India's upcoming trial polymer banknotes of ₹10 and ₹20 will be printed on <strong>Biaxially Oriented Polypropylene (BOPP)</strong> film—a strong, transparent plastic sheet.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> BOPP (Biaxially Oriented Polypropylene) is the global gold-standard substrate for polymer currency notes (used by Australia, UK, Canada, etc.)!", "elimination": "Both RBI Aug 2026 policy numbers (Repo 5.25%, GDP 6.7%, CPI 5.0%) and polymer-note material (BOPP) are exact → (C)."}, {"id": 9, "type": "Statement-Based", "topic": "Bihar Digital Governance: Gram Manchitra GIS & e-Bal Adhikar (POCSO e-Box)", "difficulty": "Moderate", "stem": "<p>Consider the following two digital governance platforms rolled out in Bihar in <strong>August 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Gram Manchitra</em> (Ministry of Panchayati Raj's GIS-based village planning application) will be used by Bihar's Panchayati Raj Department to prepare a digital map of every village asset and facility so villagers can track schemes online.</li>\n            <li><em>e-Bal Adhikar Portal</em>—launched by the <strong>Bihar State Commission for Protection of Child Rights</strong> with a dedicated <strong>POCSO e-box</strong> for sexual-abuse complaints—is modelled on NCPCR's national <strong>e-Baal Nidan</strong> portal.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Both MoPR's GIS mapping app <em>Gram Manchitra</em> and Bihar SCPCR's <em>e-Bal Adhikar</em> (mirroring NCPCR's <em>e-Baal Nidan</em>) strengthen grassroots accountability.", "elimination": "<em>Manchitra</em> = map (GIS!) and <em>e-Baal Nidan</em> is universally NCPCR's national child-rights portal → (C)."}, {"id": 10, "type": "Statement-Based", "topic": "Nationwide Survey of Manual Scavengers 2024-25 & QBUSE (NSO)", "difficulty": "Tough", "stem": "<p>Consider the following two national surveys reported in <strong>August 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Nationwide Survey of Manual Scavengers 2024-25</em> (Ministry of Social Justice and Empowerment, under the 2013 Prohibition Act) reported finding <strong>zero manual scavengers in any district</strong> (earlier 2013 and 2018 surveys had identified 58,098).</li>\n            <li><em>Quarterly Bulletin of Unincorporated Sector Enterprises (QBUSE)</em> (NSO, MoSPI — quarterly edition of ASUSE tracking small enterprises not registered as companies) showed establishments rose 9.20% year-on-year to <strong>8.67 crore</strong> (April–June 2026) and employment grew 6.55% to <strong>13.70 crore</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Note QBUSE tracks India's massive unincorporated non-agricultural MSME/household economy (8.67 cr units, 13.70 cr workers!), while MoSJE's 2024-25 survey found zero manual scavengers.", "elimination": "Quick check on QBUSE growth: (8.67 − 7.94)/7.94 = <strong>9.19% ≈ 9.20% exact!</strong> Both hold cleanly → (C)."}, {"id": 11, "type": "Pair-Based", "topic": "UDISE+ 2025-26 Stage-Wise Pupil–Teacher Ratios (PTR) Check", "difficulty": "Tough", "stem": "<p>Consider the following pairs of NEP 2020 school stages and India's actual <strong>Pupil–Teacher Ratios (PTR)</strong> in <strong>UDISE+ 2025-26</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>School Stage</th><th>India's PTR (UDISE+ 2025-26)</th></tr></thead>\n            <tbody>\n                <tr><td>1. Foundational Stage</td><td>10:1</td></tr>\n                <tr><td>2. Preparatory Stage</td><td>12:1</td></tr>\n                <tr><td>3. Middle Stage</td><td>17:1</td></tr>\n                <tr><td>4. Secondary Stage</td><td>45:1</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Foundational = 10:1.</li><li><strong>Pair 2 (Correct):</strong> Preparatory = 12:1.</li><li><strong>Pair 3 (Correct):</strong> Middle = 17:1.</li><li><strong>Pair 4 (Incorrect):</strong> Secondary PTR is <strong>21:1</strong> (well below NEP 2020's 30:1 target!)—NOT 45:1!</li></ul>", "elimination": "If overall national PTR is 24:1 and all stages meet the NEP 30:1 benchmark, Secondary PTR cannot be 45:1 (it's <strong>21:1</strong>)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 12, "type": "Statement-Based", "topic": "PM-KISAN Continuation (2026-27 to 2030-31): ₹3.15 Lakh Crore Outlay", "difficulty": "Moderate", "stem": "<p>Launched in February 2019 by the Ministry of Agriculture and Farmers Welfare to provide ₹6,000/year in 3 equal DBT instalments to landholding farmer families, what outlay did the Union Cabinet approve in July 2026 to continue <strong>PM-KISAN for 5 more years (2026-27 to 2030-31)</strong>?</p>", "options": ["₹3.15 lakh crore", "₹5,070 crore", "₹23,731 crore", "₹84,084 crore"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> At ~₹63,000 crore/year × 5 years, PM-KISAN's 2026–31 outlay equals <strong>₹3.15 lakh crore</strong>! (Distinguish: ₹5,070 cr = PM-SSY; ₹23,731 cr = GOBARdhan; ₹84,084 cr = Samudra Manthan!)", "elimination": "PM-KISAN pays ~10+ crore farmer families ₹6,000/yr = ~₹60,000+ cr every single year → 5 years MUST be ~<strong>₹3+ lakh crore</strong>! Instant arithmetic locks (A)!"}, {"id": 13, "type": "Statement-Based", "topic": "Top Textile, Apparel & Handicrafts Exporting Districts of India (2025-26)", "difficulty": "Moderate", "stem": "<p>With India's textile, apparel, and handicrafts exports growing 1.8% in 2025-26, which exact top-three order of <strong>India's leading textile-exporting districts</strong> is correct?</p>", "options": ["Tiruppur (Tamil Nadu, ₹38,677 cr) > Gautam Buddha Nagar (Uttar Pradesh) > Bengaluru Urban (Karnataka)", "Patna (Bihar) > Shimla (Himachal Pradesh) > Leh (Ladakh)", "Surat (Gujarat) > Jaipur (Rajasthan) > Nagpur (Maharashtra)", "Bhopal > Ranchi > Dehradun"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> India's knitwear capital <strong>Tiruppur (TN, ₹38,677 cr)</strong> leads India's textile/apparel exporting districts ahead of <strong>Gautam Buddha Nagar (Noida, UP)</strong> and <strong>Bengaluru Urban (Karnataka)</strong>!", "elimination": "Tiruppur (Tamil Nadu) is universally celebrated as India's 'Knitwear / Dollar City' export capital → instantly locks (A)!"}, {"id": 14, "type": "Analytical", "topic": "Comparing Bihar vs India Labour Structure (PLFS 2025)", "difficulty": "Tough", "stem": "<p>Based on NSO's <strong>PLFS Annual Report 2025</strong>, which of the following structural comparisons between <strong>Bihar</strong> and <strong>all-India</strong> employment patterns is strictly accurate?</p>", "options": ["Bihar has a higher share of workers in Agriculture (48.6% vs 43.0%) and Construction (18.1% vs 12.0%), but a significantly lower share in Manufacturing (7.0% vs 12.1%) and Regular Wage/Salaried jobs (12.0% vs 23.6%)", "Bihar has over 50% of its workforce in Manufacturing and zero in Agriculture", "Bihar's regular salaried workforce (23.6%) is double India's average (12.0%)", "Bihar's urban unemployment rate (10.4%) is lower than India's rural unemployment rate (2.4%)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Every PLFS 2025 structural contrast is exact—Bihar relies much more heavily on Agriculture (48.6%), Construction (18.1%), and Self-employment (64.7% vs India 56.2%), while trailing in Manufacturing (7.0% vs 12.1%) and Salaried jobs (12.0% vs 23.6%)!", "elimination": "Basic knowledge of Bihar's agrarian &amp; construction-heavy economy kills (B), (C), and (D) immediately → locks (A)!"}, {"id": 15, "type": "Statement-Based", "topic": "India's Per Capita Milk Availability Rise (2024-25 Update)", "difficulty": "Moderate", "stem": "<p>According to the 2024-25 livestock data update, India's <strong>per capita milk availability</strong> rose from 471 grams/day (2023-24) to what level in <strong>2024-25</strong>?</p>", "options": ["485 grams per day", "150 grams per day", "250 grams per day", "1,200 grams per day"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> India's per capita milk availability increased by 14 g/day from 471 g/day (2023-24) to <strong>485 grams/day in 2024-25</strong> (far above the global average of ~320 g/day!).", "elimination": "Rising from 471 g/day rules out drops to 150/250 g (B &amp; C) and impossible 1,200 g (D) → locks <strong>485 g/day</strong> (A)!"}, {"id": 16, "type": "Statement-Based", "topic": "Khelo India + ANSF Overhaul (₹36,441 Cr, 2026–31): New Institutions", "difficulty": "Moderate", "stem": "<p>Approved by the Union Cabinet for 2026–31 with a combined outlay of <strong>₹36,441 crore</strong> (nearly 8× the previous Khelo India outlay), which of the following new structures are introduced under the expanded <strong>Khelo India + ANSF</strong> scheme?</p>\n        <ol class=\"stmt-list\">\n            <li>Two school initiatives: <em>Khelo India Feeder Schools (KIFS)</em> and <em>Khelo India Utkrishta Vidyalayas (KIUV)</em></li>\n            <li>New athlete tier: <em>Emerging Khelo India Athletes (E-KIAs)</em></li>\n            <li><em>National Coach Accreditation Board (NCAB)</em> to standardise coaching qualifications</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three grassroots-to-elite sports ecosystem reforms (KIFS, KIUV, E-KIAs, and NCAB) form the core of the ₹36,441 crore 2026–31 Khelo India + ANSF package!", "elimination": "All three initiatives directly strengthen school scouting, emerging athletes, and coaching accreditation → (D)."}, {"id": 17, "type": "Statement-Based", "topic": "Samudra Manthan (₹84,084 Cr): Four Offshore Oil & Gas Components", "difficulty": "Moderate", "stem": "<p>Under the Ministry of Petroleum and Natural Gas's Central Sector <strong>Samudra Manthan (National Offshore Exploration Scheme)</strong> (₹84,084 cr to FY 2030-31), what share of the drilling cost of a <strong>deepwater exploration well</strong> (out of 60 planned wells) is supported by the Government?</p>", "options": ["Up to 50% of the drilling cost", "0% (zero financial support)", "100% funded by state panchayats", "Up to 1% only"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> To de-risk high-cost offshore exploration targeting &gt;600 MMTOE reserves, Samudra Manthan provides government support of <strong>up to 50% of the drilling cost</strong> of deepwater exploration wells.", "elimination": "A ₹84,084-crore Central Sector Scheme obviously provides substantial cost-sharing (up to 50%), ruling out 0%, 1%, and panchayats → (A)."}, {"id": 18, "type": "Assertion-Reason", "topic": "Why PM Surya Sarovar Yojana Pairs 5,000 MW Floating Solar with 10,000 MWh Energy Storage", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding MNRE's <strong>PM Surya Sarovar Yojana (PM-SSY)</strong> (outlay ₹5,070 crore, 2026–31):</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> PM-SSY targets 5,000 MW of floating solar capacity on reservoirs and ponds (with ₹1 crore/MW Central Financial Assistance) co-located with 10,000 MWh of energy storage at the same sites.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Floating solar panels avoid scarce land acquisition, reduce reservoir water evaporation, and run cooler (boosting efficiency), while co-located battery/energy storage smooths solar intermittency to deliver dispatchable evening peak power.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Co-locating 2-hour storage (10,000 MWh / 5,000 MW = 2 hrs!) turns daytime floating solar into reliable grid-firm power while saving land and cutting evaporation.", "elimination": "Clean renewable-energy engineering logic directly explains the floating-solar + storage design → (A)."}, {"id": 19, "type": "Statement-Based", "topic": "Coconut Sector State Leaders: Area vs Production vs Productivity", "difficulty": "Tough", "stem": "<p>Match India's top-performing state for each of the three coconut-sector metrics (2024-25 data, August 2026 update): <strong>Area — Production — Productivity</strong>:</p>", "options": ["Area: Keralam | Production: Tamil Nadu | Productivity: Andhra Pradesh", "Area: Bihar | Production: Punjab | Productivity: Haryana", "Area: Rajasthan | Production: Gujarat | Productivity: Madhya Pradesh", "Area: Tamil Nadu | Production: Keralam | Productivity: Assam"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Classic UPSC/BPSC Agri-Geography distinction: <strong>Keralam</strong> has the largest coconut <em>area</em>, <strong>Tamil Nadu</strong> leads total <em>production</em>, and <strong>Andhra Pradesh</strong> leads <em>productivity</em> (yield per hectare)!", "elimination": "Eliminate non-coconut northern states (B &amp; C) and Assam (D — not a top coconut producer) → locks (A)!"}, {"id": 20, "type": "Pair-Based", "topic": "Census 2027 Exact Facts & Schedule Verification (Test 67)", "difficulty": "Moderate", "stem": "<p>Consider the following pairs regarding <strong>Census 2027</strong> (Population Enumeration notified 14 August 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Census 2027 Parameter</th><th>Exact Provision</th></tr></thead>\n            <tbody>\n                <tr><td>1. Number of questions in Population Enumeration</td><td>40 questions (up from 29 in Census 2011)</td></tr>\n                <tr><td>2. Total approved cost of Census 2027</td><td>₹11,718.24 crore</td></tr>\n                <tr><td>3. Population Enumeration in rest of India</td><td>February 2027 (snow-bound Himalayan areas: 1–30 Sep 2026)</td></tr>\n                <tr><td>4. Previous full caste count in India</td><td>Census 2001</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 40 questions (vs 29 in 2011).</li><li><strong>Pair 2 (Correct):</strong> ₹11,718.24 crore.</li><li><strong>Pair 3 (Correct):</strong> Rest of India = February 2027.</li><li><strong>Pair 4 (Incorrect):</strong> India's last comprehensive caste census was in <strong>1931</strong> (making Census 2027 the first full caste count since 1931 and the first ever in independent India)—NOT 2001!</li></ul>", "elimination": "Everyone knows India hasn't conducted a full caste count in the decennial Census since <strong>1931</strong>! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 21, "type": "Statement-Based", "topic": "BPSC Special: Bihar Freedom Fighter Ramphal Mandal (Sitamarhi)", "difficulty": "Moderate", "stem": "<p>Honoured with a ₹5 commemorative postage stamp released in Patna on his 83rd martyrdom day in August 2026, <strong>Ramphal Mandal</strong> (of Madhurapur, Bajpatti, Sitamarhi) was hanged by the British on 23 August 1943 (aged 19) for participating in which movement?</p>", "options": ["Quit India Movement (1942)", "Revolt of 1857", "Champaran Satyagraha (1917)", "Swadeshi Movement (1905)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Aged just 19 when executed on 23 August 1943 (born ~1924!), <strong>Ramphal Mandal</strong> was a heroic young martyr of the <strong>1942 Quit India Movement</strong> in Sitamarhi, Bihar!", "elimination": "Date logic alone solves it: hanged at age 19 in <strong>1943</strong> means he was born around 1924—making 1857, 1905, and 1917 chronologically impossible! Locks <strong>Quit India Movement</strong> (A)!"}, {"id": 22, "type": "Statement-Based", "topic": "PMGKAY Free Foodgrains Beneficiaries & CBDC Pioneers", "difficulty": "Moderate", "stem": "<p>Which two Union Territories became the <strong>first in India to cover 100% of eligible PMGKAY beneficiaries</strong> through CBDC-based Digital Rupee food-subsidy DBT (following pilots in Puducherry and Gujarat)?</p>", "options": ["Chandigarh and Dadra & Nagar Haveli", "Ladakh and Jammu & Kashmir", "Delhi and Lakshadweep", "Andaman & Nicobar Islands and Puducherry"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Chandigarh</strong> and <strong>Dadra &amp; Nagar Haveli</strong> became the first territories to achieve 100% CBDC-based food-subsidy DBT coverage under PMGKAY (which serves ~81 crore beneficiaries nationwide, extended 5 yrs from Jan 2024).", "elimination": "Notice Puducherry was one of the initial <em>pilots</em> (not the 100% first duo!), locking <strong>Chandigarh &amp; Dadra &amp; Nagar Haveli</strong> (A)."}, {"id": 23, "type": "Statement-Based", "topic": "National Health Accounts 2022-23: New GDP Series Adjustment", "difficulty": "Tough", "stem": "<p>In the <strong>National Health Accounts Estimates 2022-23</strong> (released May 2026), India's Total Health Expenditure (THE) and Government Health Expenditure (GHE) stood at 3.3% and 1.43% of GDP on the old GDP series. What are their exact shares on India's <strong>new 2022-23 base-year GDP series</strong>?</p>", "options": ["Total Health Expenditure 3.37% of GDP; Government Health Expenditure 1.48% of GDP", "Total Health Expenditure 10.5% of GDP; Government Health Expenditure 8.2% of GDP", "Total Health Expenditure 0.5% of GDP; Government Health Expenditure 0.1% of GDP", "Total Health Expenditure 25.0% of GDP; Government Health Expenditure 15.0% of GDP"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Rebased onto the 2022-23 GDP series, India's 2022-23 Total Health Expenditure equals <strong>3.37% of GDP</strong> and Government Health Expenditure equals <strong>1.48% of GDP</strong>.", "elimination": "A GDP base-year revision shifts ratios slightly (3.3% → 3.37% and 1.43% → 1.48%)—immediately eliminating absurd jumps like 10.5%, 25%, or 0.5%! Locks (A)."}, {"id": 24, "type": "Statement-Based", "topic": "Bihar's Highest-Need Education Benchmark in UDISE+ 2025-26", "difficulty": "Moderate", "stem": "<p>In <strong>UDISE+ 2025-26</strong>, which state recorded the <strong>highest Pupil–Teacher Ratio (36:1)</strong> in India (exceeding both the 30:1 NEP benchmark and Bihar's 28:1)?</p>", "options": ["Jharkhand", "Keralam", "Tamil Nadu", "Goa"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Neighbouring <strong>Jharkhand</strong> recorded India's highest (most stretched) Pupil–Teacher Ratio at <strong>36:1</strong> (compared to Bihar's 28:1 and India's 24:1).", "elimination": "Keralam, Tamil Nadu, and Goa all have very low PTRs (&lt;20:1)—leaving <strong>Jharkhand</strong> (36:1) as the clear answer → (A)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Surveys, Data & Schemes Recap (Test 67)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Metric / Portal — August 2026)</strong> with <strong>List-II (Exact Anchor)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Metric / Portal)</th><th>List-II (Exact Anchor)</th></tr></thead>\n            <tbody>\n                <tr><td>A. India's Non-Fossil Power Capacity (31 July 2026)</td><td>1. 929 girls per 1,000 boys (up from 918 in 2014-15, HMIS)</td></tr>\n                <tr><td>B. National Sex Ratio at Birth (2025-26 provisional)</td><td>2. 300.50 GW (&gt;54% of ~552 GW total capacity)</td></tr>\n                <tr><td>C. India's Social Protection Coverage (citing ILO)</td><td>3. Mahishi village (Saharsa, Bihar — begun 2012)</td></tr>\n                <tr><td>D. Ugratara Mahotsav</td><td>4. ~101 crore people (&gt;68% of population)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Non-fossil capacity = 300.50 GW.</li><li><strong>B–1:</strong> SRB = 929 girls/1,000 boys.</li><li><strong>C–4:</strong> Social protection = ~101 crore (&gt;68%).</li><li><strong>D–3:</strong> Ugratara Mahotsav = Mahishi, Saharsa.</li></ul>", "elimination": "GW → power capacity (A–2, eliminates B), girls per 1,000 boys → SRB (B–1, eliminates D), Mahishi Saharsa → Ugratara Mahotsav (D–3, eliminates C) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_67";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 67? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 67 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

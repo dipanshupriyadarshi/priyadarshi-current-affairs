@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 02 — Bihar Culture, GDP &amp; Economic Survey 2025-26 | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 02 / 50</span>
+        <span>Bihar Culture, GDP &amp; Economic Survey 2025-26</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 02</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 02 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Bihar Culture, GDP &amp; Economic Survey 2025-26</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 02</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Match the Following", "topic": "Bihar Culture & Festivals", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Festival / Mela held in January 2026)</strong> with <strong>List-II (Venue &amp; District)</strong> and select the correct answer using the code given below:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Festival / Mela)</th><th>List-II (Venue &amp; District)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Tapovan Mahotsav 2026</td><td>1. Bounsi (Banka)</td></tr>\n                <tr><td>B. Rajgir Makar Mela</td><td>2. Deo (Aurangabad)</td></tr>\n                <tr><td>C. Mandar Mahotsav cum Bounsi Mela</td><td>3. Tapovan, Mohra block (Gayaji)</td></tr>\n                <tr><td>D. Deo Surya Mahotsav</td><td>4. Rajgir (Nalanda)</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-3, B-1, C-4, D-2", "A-4, B-3, C-1, D-2", "A-3, B-4, C-2, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Tapovan Mahotsav 2026 began on 14 January 2026 at Tapovan, Mohra block (Gayaji).</li><li><strong>B–4:</strong> Rajgir Makar Mela began on 14 January 2026 at Rajgir (Nalanda).</li><li><strong>C–1:</strong> Mandar Mahotsav cum Bounsi Mela (a State-level festival) began on 14 January 2026 at Bounsi (Banka).</li><li><strong>D–2:</strong> Deo Surya Mahotsav began on 25 January 2026 at Deo (Aurangabad).</li></ul>", "elimination": "Matching the direct geographic anchor <strong>B–4</strong> (Rajgir → Nalanda) immediately eliminates (B) and (C). Matching <strong>C–1</strong> (Bounsi Mela → Bounsi, Banka) eliminates (D), locking (A)."}, {"id": 2, "type": "Statement-Based", "topic": "Bihar Heritage & Culture", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding cultural and heritage developments linked to Bihar in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Bihar's tableau at Bharat Parv 2026 (Red Fort, Delhi, 26–31 January 2026) carried the theme <em>'Makhana: Local se Global ki Thali mein Superfood'</em>.</li>\n            <li>A life-size statue of former Deputy Chief Minister Sushil Kumar Modi was unveiled on his birth anniversary (5 January 2026) at Sushil Modi Smriti Park in Rajendra Nagar, Patna.</li>\n            <li>The restoration survey of the Patna General Post Office (GPO), a heritage structure built by the British in 1917, was initiated by the Archaeological Survey of India (ASI).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> Bihar showcased its tableau <em>'Makhana: Local se Global ki Thali mein Superfood'</em> at Bharat Parv 2026 at the Red Fort, Delhi (26–31 Jan 2026).<br><strong>Statement 2 is correct:</strong> Sushil Kumar Modi's life-size statue was unveiled on 5 January 2026 at Sushil Modi Smriti Park, Rajendra Nagar (Patna).<br><strong>Statement 3 is incorrect:</strong> While Patna GPO was indeed built by the British in 1917, the survey for its restoration was begun by <strong>INTACH</strong> (Indian National Trust for Art and Cultural Heritage), not the ASI.", "elimination": "Agency substitution (ASI vs INTACH) is a classic UPSC/BPSC trap for colonial-era civic buildings. Recognising that INTACH—not ASI—handles such heritage restoration surveys eliminates Statement 3, immediately knocking out (C) and (D)."}, {"id": 3, "type": "Statement-Based", "topic": "GDP & Advance Estimates", "difficulty": "Tough", "stem": "<p>With reference to the <strong>First Advance Estimates of GDP for 2025-26</strong> released on 7 January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>These estimates were released by the National Statistics Office (NSO).</li>\n            <li>Nominal GDP (at current prices) for 2025-26 is estimated at ₹357.14 lakh crore, up from ₹330.68 lakh crore in 2024-25.</li>\n            <li>Per capita Net National Income (at current prices) is estimated at ₹2,19,575 for 2025-26, compared to ₹2,05,324 in 2024-25.</li>\n            <li>The base year used for these estimates is 2011-12, which is currently being revised to 2022-23.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four statements are factually accurate as per the NSO's First Advance Estimates released on 7 January 2026:<br>1. Released by <strong>NSO</strong>.<br>2. Nominal GDP: <strong>₹357.14 lakh cr</strong> (2024-25: ₹330.68 lakh cr).<br>3. Per capita income (NNI at current prices): <strong>₹2,19,575</strong> (2024-25: ₹2,05,324).<br>4. Base year: <strong>2011-12</strong>, being revised to <strong>2022-23</strong>.", "elimination": "Check internal mathematical consistency: Nominal GDP grows by ~8% (330.68 → 357.14) and per capita income grows by ~7% (2.05L → 2.19L)—realistic after ~1% population growth. Together with NSO and the 2011-12 → 2022-23 base revision, <strong>All four</strong> hold true."}, {"id": 4, "type": "Statement-Based", "topic": "Economic Survey 2025-26: Growth", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding macroeconomic growth and demand in the <strong>Economic Survey 2025-26</strong> (tabled on 29 January 2026 under CEA V. Anantha Nageswaran):</p>\n        <ol class=\"stmt-list\">\n            <li>India remains the fastest-growing major economy for the fourth consecutive year, with GDP growth for 2026-27 projected at 6.8% to 7.2%.</li>\n            <li>India's potential growth rate has been raised to 7.0%, up from 6.5% three years ago.</li>\n            <li>In 2025-26, private consumption stood at 61.5% of GDP (the highest since 2011-12), while Gross Fixed Capital Formation (GFCF) stood at 30% of GDP.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements accurately reflect the Economic Survey 2025-26 (tabled by Finance Minister Nirmala Sitharaman on 29 Jan 2026):<br>• Fastest-growing major economy for the <strong>4th year in a row</strong>; FY27 growth projected at <strong>6.8%–7.2%</strong>.<br>• Potential growth rate revised upward from <strong>6.5% to 7.0%</strong>.<br>• Private consumption reached <strong>61.5% of GDP</strong> (highest since 2011-12) and Investment (GFCF) reached <strong>30% of GDP</strong>.", "elimination": "Notice how all three statements reinforce the same macro narrative: 7.0% potential growth sits right at the midpoint of the 6.8%–7.2% FY27 projection, backed by strong domestic demand (61.5% consumption + 30% GFCF = 91.5% of GDP). No contradictions exist → (D)."}, {"id": 5, "type": "Analytical", "topic": "Economic Survey 2025-26: Sovereign Ratings", "difficulty": "Tough", "stem": "<p>According to the <strong>Economic Survey 2025-26</strong>, which of the following credit rating agencies upgraded India's sovereign rating in 2025?</p>\n        <ol class=\"stmt-list\">\n            <li>Morningstar DBRS</li>\n            <li>S&amp;P Global Ratings (from BBB- to BBB)</li>\n            <li>Rating and Investment Information (R&amp;I)</li>\n            <li>Moody's Investors Service</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 2, 3 and 4"], "answer": 1, "explanation": "The Economic Survey 2025-26 highlights that <strong>3 rating agencies</strong> upgraded India's sovereign credit rating in 2025: <strong>Morningstar DBRS</strong>, <strong>S&amp;P</strong> (upgraded from BBB- to BBB), and Japan's <strong>Rating and Investment Information (R&amp;I)</strong>. Moody's is not among these three.", "elimination": "The Survey explicitly cites <strong>3</strong> rating upgrades in 2025, which immediately eliminates (A) [only 2] and (D) [all 4]. Between (B) and (C), remembering Morningstar DBRS as one of the three upgrades rules out (C) and confirms (B)."}, {"id": 6, "type": "Statement-Based", "topic": "Government Finances", "difficulty": "Moderate", "stem": "<p>Consider the following statements based on the <strong>Economic Survey 2025-26</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The Central Government has set a fiscal goal of achieving a debt-to-GDP ratio of 50% (±1%) by 2030-31.</li>\n            <li>The combined gross fiscal deficit of States decreased from 3.2% of GDP in 2021-22 to 2.6% of GDP in 2024-25.</li>\n            <li>The number of income tax returns filed increased from 6.9 crore in 2021-22 to 9.2 crore in 2024-25.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> The Centre's fiscal anchor targets a debt-to-GDP ratio of <strong>50% (±1%) by 2030-31</strong>.<br><strong>Statement 2 is incorrect:</strong> The trend is inverted! The combined gross fiscal deficit of States <em>increased</em> from <strong>2.6% of GDP in 2021-22</strong> to <strong>3.2% of GDP in 2024-25</strong>.<br><strong>Statement 3 is correct:</strong> Income tax returns filed rose from 6.9 crore (2021-22) to 9.2 crore (2024-25).", "elimination": "Trend-reversal (swapping 2021-22 and 2024-25 numbers) is UPSC's favourite Economic Survey trap! Catching that States' combined fiscal deficit widened from 2.6% to 3.2% eliminates Statement 2, ruling out (C) and (D). Since ITR growth (6.9 cr → 9.2 cr) is clearly true, (B) stands alone."}, {"id": 7, "type": "Statement-Based", "topic": "Banking & Financial Inclusion", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's banking sector and financial inclusion as reported in the <strong>Economic Survey 2025-26</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The Gross Non-Performing Assets (GNPA) ratio of scheduled commercial banks fell to 2.2% in September 2025, the lowest in decades.</li>\n            <li>The Net NPA ratio of scheduled commercial banks declined to a record low of 0.5%.</li>\n            <li>Under the PM Jan Dhan Yojana, 55.02 crore accounts had been opened as of March 2025.</li>\n            <li>Since its launch in April 2015, PM MUDRA Yojana has facilitated loans of over ₹36.18 lakh crore across 55.45 crore loan accounts (till October 2025).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four figures are directly verified from the Economic Survey 2025-26:<br>• SCBs <strong>Gross NPA: 2.2%</strong> (Sept 2025); <strong>Net NPA: 0.5%</strong> (record low).<br>• <strong>PMJDY:</strong> 55.02 crore accounts (March 2025).<br>• <strong>PM MUDRA Yojana</strong> (launched April 2015): &gt;₹36.18 lakh crore lent across 55.45 crore loan accounts (till Oct 2025).", "elimination": "Check plausibility of ratios: Net NPA (0.5%) is always strictly lower than Gross NPA (2.2%) because Net NPA = Gross NPA minus provisions. Both PMJDY and MUDRA accounts crossing the 55 crore mark also align consistently → <strong>All four</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "External Trade & Exports", "difficulty": "Tough", "stem": "<p>With reference to India's external trade performance highlighted in the <strong>Economic Survey 2025-26</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Between 2005 and 2024, India's share in world commercial services exports more than doubled from 2% to 4.3%.</li>\n            <li>During the same period (2005 to 2024), India's share in world merchandise exports rose from 1% to 1.8%.</li>\n            <li>In 2024-25, India's total exports (goods and services) touched a record $825.3 billion, with services exports contributing more than half of the total.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statement 1 is correct:</strong> India's share of world commercial services exports increased from 2% (2005) to 4.3% (2024).<br><strong>Statement 2 is correct:</strong> India's share of world merchandise exports rose from 1% (2005) to 1.8% (2024).<br><strong>Statement 3 is incorrect:</strong> While total exports hit a record <strong>$825.3 billion</strong> and services exports hit an all-time high of <strong>$387.5 billion</strong>, $387.5 billion is about <strong>46.9%</strong>—<em>less than half</em> (not more than half) of $825.3 billion.", "elimination": "Quick mental arithmetic saves the day! Half of $825.3 bn is ~$412.6 bn, whereas India's record services exports stood at $387.5 bn (&lt; 50%). Eliminating Statement 3 knocks out (B), (C), and (D) in one stroke!"}, {"id": 9, "type": "Analytical", "topic": "External Trade Composition", "difficulty": "Moderate", "stem": "<p>According to the <strong>Economic Survey 2025-26</strong>, which of the following represents the correct descending order of India's <strong>top three exports</strong> and <strong>top three imports</strong> in 2024-25?</p>", "options": ["Exports: Petroleum products > Telecom instruments > Drug formulations & biologicals | Imports: Crude petroleum > Gold > Petroleum products", "Exports: Drug formulations & biologicals > Petroleum products > Telecom instruments | Imports: Crude petroleum > Electronic components > Gold", "Exports: Petroleum products > Drug formulations & biologicals > Telecom instruments | Imports: Crude petroleum > Petroleum products > Gold", "Exports: Telecom instruments > Petroleum products > Drug formulations & biologicals | Imports: Gold > Crude petroleum > Petroleum products"], "answer": 0, "explanation": "As per the Economic Survey 2025-26, for 2024-25:<br>• <strong>Top exports:</strong> Petroleum products &gt; Telecom instruments &gt; Drug formulations and biologicals.<br>• <strong>Top imports:</strong> Crude petroleum &gt; Gold &gt; Petroleum products.", "elimination": "Two quick anchors eliminate three options instantly: <strong>Crude petroleum</strong> is always India's #1 import (eliminates D), and <strong>Gold</strong> ranks #2 ahead of refined petroleum products (eliminates B and C). That directly leaves (A)."}, {"id": 10, "type": "Assertion-Reason", "topic": "Balance of Payments & Reserves", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding India's external sector resilience in the <strong>Economic Survey 2025-26</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> India's foreign exchange reserves stood at $701.4 billion as of 16 January 2026, providing cover for approximately 11 months of imports and about 94% of external debt.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> India's Current Account Deficit (CAD) narrowed to 0.8% of GDP during April–September 2025 (from 1.3% a year earlier), aided by record remittances of $135.4 billion (~3.5% of GDP) in 2024-25.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct from the Economic Survey 2025-26 ($701.4 bn forex reserves covering ~11 months of imports &amp; ~94% external debt; CAD narrowing to 0.8% of GDP in Apr–Sept 2025; remittances $135.4 bn or ~3.5% of GDP in 2024-25). However, Statement-II reports CAD/remittances across earlier fiscal windows rather than directly explaining the exact reserve-coverage metrics (~11 months imports / 94% external debt) in Statement-I.", "elimination": "Verify every figure first: $701.4 bn / 11 months / 94% external debt (true) and CAD 1.3% → 0.8% / remittances $135.4 bn (true). That eliminates (C) and (D). Since Statement-II does not directly account for how $701.4 bn translates into 11 months of import cover and 94% external debt coverage, (B) is the precise UPSC choice."}, {"id": 11, "type": "Statement-Based", "topic": "Inflation & Agriculture", "difficulty": "Moderate", "stem": "<p>Consider the following statements based on the <strong>Economic Survey 2025-26</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Average retail inflation (CPI) during April–December 2025 moderated sharply to 1.7%, the lowest in the current CPI series (compared to 4.6% in 2024-25).</li>\n            <li>Foodgrain production in 2024-25 reached 3,577.3 lakh tonnes, an increase of 254.3 lakh tonnes over the preceding year.</li>\n            <li>Horticulture accounts for roughly one-third (~33%) of India's agricultural Gross Value Added (GVA).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements are factually accurate:<br>1. Average CPI retail inflation (Apr–Dec 2025): <strong>1.7%</strong> (lowest in current CPI series; 2024-25: 4.6%).<br>2. Foodgrain production (2024-25): <strong>3,577.3 lakh tonnes</strong> (+254.3 lakh tonnes YoY).<br>3. Horticulture contributes <strong>~33%</strong> of agricultural GVA.", "elimination": "Notice the economic link: record foodgrain production (3,577.3 lakh tonnes) and strong horticulture (~33% of agri GVA) directly helped cool food prices, driving CPI inflation down to 1.7%. All three statements fit together seamlessly → (D)."}, {"id": 12, "type": "Pair-Based", "topic": "Agriculture & Rural Programmes", "difficulty": "Tough", "stem": "<p>Consider the following pairs based on the <strong>Economic Survey 2025-26</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Scheme / Legislation</th><th>Status / Mandate</th></tr></thead>\n            <tbody>\n                <tr><td>1. PM-KISAN</td><td>Over ₹4.09 lakh crore released in 21 instalments</td></tr>\n                <tr><td>2. e-NAM (as of 31 Dec 2025)</td><td>1,522 mandis linked across 23 States and 4 UTs</td></tr>\n                <tr><td>3. SVAMITVA Scheme (Dec 2025)</td><td>Drone survey in 3.28 lakh villages; 2.76 crore property cards prepared</td></tr>\n                <tr><td>4. Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 (VB-G RAM G Act)</td><td>New legislation that overhauls the PM-KISAN income-support scheme</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Over ₹4.09 lakh crore released under PM-KISAN across 21 instalments.</li><li><strong>Pair 2 (Correct):</strong> e-NAM linked 1,522 mandis in 23 States and 4 UTs as of 31 December 2025.</li><li><strong>Pair 3 (Correct):</strong> Under SVAMITVA (Dec 2025), drone surveys covered 3.28 lakh villages with 2.76 crore property cards prepared.</li><li><strong>Pair 4 (Incorrect):</strong> The <strong>VB-G RAM G Act, 2025</strong> overhauls the rural employment guarantee scheme <strong>MGNREGS</strong>, not PM-KISAN.</li></ul>", "elimination": "Decode the title of the Act itself: <em>'Guarantee for Rozgar and Ajeevika Mission (Gramin)'</em> explicitly refers to <strong>rural employment (MGNREGS)</strong>, not cash transfers (PM-KISAN). Spotting this mismatch eliminates 'All four pairs' and leaves <strong>Only three pairs</strong>."}, {"id": 13, "type": "Statement-Based", "topic": "Industry, MSMEs & Services", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding industry, MSMEs, and services in the <strong>Economic Survey 2025-26</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The services sector attracted 80.2% of India's total FDI on average between 2022-23 and 2024-25.</li>\n            <li>In India, MSMEs contribute approximately 31.1% of GDP, 35.4% of manufacturing, and 48.58% of exports.</li>\n            <li>Globally, MSMEs account for roughly 90% of all businesses and generate over 50% of all jobs.</li>\n            <li>Under the Production Linked Incentive (PLI) schemes across 14 sectors (till September 2025), realized investment crossed ₹2.0 lakh crore, production exceeded ₹18.70 lakh crore, and over 12.60 lakh jobs were created.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four data points are directly stated in the Economic Survey 2025-26:<br>1. Services drew <strong>80.2%</strong> of total FDI (FY23–FY25 average).<br>2. Indian MSMEs: <strong>~35.4%</strong> of manufacturing, <strong>48.58%</strong> of exports, <strong>31.1%</strong> of GDP.<br>3. Global MSMEs: <strong>~90%</strong> of businesses, <strong>&gt;50%</strong> of jobs.<br>4. PLI (14 sectors, till Sept 2025): investment <strong>&gt;₹2.0 lakh cr</strong>, production <strong>&gt;₹18.70 lakh cr</strong>, jobs <strong>&gt;12.60 lakh</strong>.", "elimination": "Check the MSME export vs GDP ratio (~48.58% of exports vs ~31.1% of GDP) and the PLI output multiplier (~₹18.7L cr production from ~₹2L cr investment ≈ 9x). Everything is economically coherent and exact → <strong>All four</strong>."}, {"id": 14, "type": "Statement-Based", "topic": "Infrastructure, Tech & R&D", "difficulty": "Tough", "stem": "<p>Consider the following statements based on the <strong>Economic Survey 2025-26</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>By August 2025, 10 semiconductor projects across 6 States had been approved with an investment of about ₹1.60 lakh crore.</li>\n            <li>India's spending on Research and Development (R&amp;D) stands at about 2.1% of GDP.</li>\n            <li>India's railway network spans 69,439 route km (March 2025), of which 99.1% had been electrified by October 2025.</li>\n            <li>5G services now reach 99.9% of districts in India.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 2, "explanation": "<strong>Statements 1, 3, and 4 are correct.</strong><br><strong>Statement 2 is incorrect:</strong> India's R&amp;D spending is approximately <strong>0.64% of GDP</strong> (well below 2.1% of GDP), a recurring structural concern noted in Economic Surveys.<br>Thus, <strong>only three</strong> statements are correct.", "elimination": "India's R&amp;D expenditure hovering around <strong>0.6%–0.7% of GDP</strong> (here 0.64%) is one of the most frequently tested UPSC Prelims macro facts! Flagging 2.1% as inflated immediately rules out 'All four' and locks <strong>Only three</strong>."}, {"id": 15, "type": "Assertion-Reason", "topic": "Energy & Infrastructure", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding infrastructure indicators in the <strong>Economic Survey 2025-26</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> As of November 2025, India's total installed power capacity stood at 509.74 GW, with renewable energy accounting for 49.83% of the total.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The National Infrastructure Enablement Index (NIEI) has been developed to measure how prepared States, UTs, and Central Ministries are for executing infrastructure projects.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are independently true according to the Economic Survey 2025-26 (Installed power capacity: 509.74 GW in Nov 2025 with 49.83% renewable energy; NIEI measures infrastructure project preparedness of States, UTs, and Central Ministries). However, Statement-II defines a newly developed readiness index and does <strong>not</strong> explain the installed power/renewable share reported in Statement-I.", "elimination": "When two statements cover distinct sub-sectors (power generation mix vs cross-ministry preparedness index) with no causal bridge, immediately eliminate (A). Verifying both facts confirms (B)."}, {"id": 16, "type": "Match the Following", "topic": "India's Global Rankings", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Domain / Sector in Economic Survey 2025-26)</strong> with <strong>List-II (India's Global Rank)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Domain / Sector)</th><th>List-II (Global Rank)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Remittances received &amp; source of international students</td><td>1. 3rd</td></tr>\n                <tr><td>B. Crude steel &amp; mobile phone manufacturing</td><td>2. 4th</td></tr>\n                <tr><td>C. Domestic aviation market &amp; installed solar capacity</td><td>3. 1st</td></tr>\n                <tr><td>D. Largest economy (overtaking Japan) &amp; satellite docking (SpaDeX)</td><td>4. 2nd</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-3, B-1, C-4, D-2", "A-4, B-3, C-1, D-2", "A-3, B-4, C-2, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–3 (1st):</strong> India ranks 1st in remittances received, source of international students, 2- &amp; 3-wheeler market, jute production, cotton area, and generic medicines supply (~20% of world).</li><li><strong>B–4 (2nd):</strong> India ranks 2nd in crude steel, cement (after China), mobile phone manufacturing, agri production by value, silk &amp; cotton production, and vegetables/fruits/potatoes.</li><li><strong>C–1 (3rd):</strong> India ranks 3rd in domestic aviation market, renewable &amp; installed solar capacity, pharma by volume, tech startup ecosystem, and passenger/commercial vehicles market.</li><li><strong>D–2 (4th):</strong> India ranks 4th largest economy (overtaking Japan), 4th nation to dock two satellites in space (SpaDeX), 4th in trademark filings (2024), and 4th in greenfield investment projects announced (2024).</li></ul>", "elimination": "Knowing India is #1 in remittances (<strong>A–3</strong>, eliminates C) and #4 nation in SpaDeX satellite docking (<strong>D–2</strong>, eliminates D) leaves only (A) and (B). Knowing India is #2 in crude steel after China (<strong>B–4</strong>) cleanly locks (A)."}, {"id": 17, "type": "Statement-Based", "topic": "India's Global Rankings", "difficulty": "Tough", "stem": "<p>According to the <strong>Economic Survey 2025-26</strong>, consider the following nuanced distinctions regarding India's global rank:</p>\n        <ol class=\"stmt-list\">\n            <li>India ranks 1st globally in cotton area, but 2nd in cotton production.</li>\n            <li>India ranks 1st globally in the supply of generic medicines (about 20% of the world's supply), but 3rd in the pharmaceutical industry by volume.</li>\n            <li>India ranks 1st globally as a market for two-wheelers and three-wheelers, and 3rd as a market for passenger and commercial vehicles.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three subtle ranking pairs are 100% accurate as per the Economic Survey 2025-26:<br>1. <strong>Cotton:</strong> 1st in cotton area; 2nd in cotton production (and silk production).<br>2. <strong>Pharma:</strong> 1st in generic medicine supply (~20% of world); 3rd in pharmaceutical industry by volume.<br>3. <strong>Automobiles:</strong> 1st in 2-wheeler &amp; 3-wheeler market; 3rd in passenger &amp; commercial vehicles market.", "elimination": "Each pair reflects a well-known structural feature of India's economy: lower cotton yield/hectare than China explains 1st in area vs 2nd in output; generic dominance vs total volume explains 1st vs 3rd; mass two-wheeler adoption explains 1st vs 3rd in cars. All three are structurally sound → (D)."}, {"id": 18, "type": "Pair-Based", "topic": "Global Indices & Milestones", "difficulty": "Tough", "stem": "<p>Consider the following pairs regarding India's international standings reported in the <strong>Economic Survey 2025-26</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Index / Parameter</th><th>India's Rank / Position</th></tr></thead>\n            <tbody>\n                <tr><td>1. Global Innovation Index 2025</td><td>38th (improved from 66th in 2019)</td></tr>\n                <tr><td>2. Economic Complexity Index 2023</td><td>44th out of 145 countries</td></tr>\n                <tr><td>3. Patent filings globally</td><td>6th</td></tr>\n                <tr><td>4. Exporter of services globally</td><td>3rd</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 38th in Global Innovation Index 2025 (up from 66th in 2019).</li><li><strong>Pair 2 (Correct):</strong> 44th out of 145 in Economic Complexity Index 2023.</li><li><strong>Pair 3 (Correct):</strong> 6th globally in patent filings (and 7th in industrial design filings; 4th in trademark filings).</li><li><strong>Pair 4 (Incorrect):</strong> India ranks <strong>7th</strong> globally as an exporter of services, not 3rd.</li></ul>", "elimination": "India's share in world commercial services exports is 4.3%—large enough for Top 10 (<strong>7th</strong>), but behind major services hubs like the US, UK, Germany, Ireland, China, and France, so '3rd' is clearly overstated. Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 19, "type": "Statement-Based", "topic": "Global South & Trade Diversity", "difficulty": "Tough", "stem": "<p>Consider the following statements based on the <strong>Economic Survey 2025-26</strong> and UNCTAD data:</p>\n        <ol class=\"stmt-list\">\n            <li>According to UNCTAD's <em>Trade and Development Report 2025</em>, India ranks 3rd in the Global South for diversity of trade partners, after China and the UAE.</li>\n            <li>India ranks 4th in the Global South for merchandise trade diversity, after Thailand, China, and Turkey.</li>\n            <li>In intellectual property filings (2024), India ranks higher in patent filings than in trademark filings.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statement 1 is correct:</strong> India is 3rd in the Global South for diversity of trade partners (after China and UAE), per UNCTAD's Trade and Development Report 2025.<br><strong>Statement 2 is correct:</strong> India is 4th in the Global South for merchandise trade diversity (after Thailand, China, and Turkey).<br><strong>Statement 3 is incorrect:</strong> India ranks <strong>4th in trademark filings</strong>, <strong>6th in patent filings</strong>, and <strong>7th in industrial design filings</strong>—so India ranks higher in <em>trademark</em> filings than in patent filings.", "elimination": "Remember the IP ladder: <strong>Trademarks (4th) &gt; Patents (6th) &gt; Industrial Designs (7th)</strong>. Spotting that Statement 3 reverses trademarks and patents eliminates (B), (C), and (D) immediately!"}, {"id": 20, "type": "Statement-Based", "topic": "Education & UDISE+ 2024-25", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding school and higher education in India as cited in the <strong>Economic Survey 2025-26</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>According to UDISE+ 2024-25, India has 24.69 crore school students, 14.71 lakh schools, and over 1.01 crore teachers.</li>\n            <li>Under UDISE+ 2024-25, Gross Enrolment Ratio (GER) declines progressively across higher stages: Primary (90.9) &gt; Upper Primary (90.3) &gt; Secondary (78.7) &gt; Higher Secondary (58.4).</li>\n            <li>There are 13,076 PM SHRI (PM Schools for Rising India) schools across 33 States and UTs.</li>\n            <li>The National Education Policy (NEP) targets achieving 50% GER in higher education by 2030.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above are correct?</p>", "options": ["1, 2 and 3 only", "1, 3 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"], "answer": 0, "explanation": "<strong>Statements 1, 2, and 3 are correct</strong> per the Economic Survey 2025-26.<br><strong>Statement 4 is incorrect:</strong> The National Education Policy target of <strong>50% GER in higher education</strong> is set for <strong>2035</strong> (not 2030).", "elimination": "Target-year shifting (2030 vs 2035) is a classic UPSC Prelims trap! NEP 2020 targets 100% GER in preschool-to-secondary by 2030, and <strong>50% GER in higher education by 2035</strong>. Eliminating Statement 4 immediately knocks out (B), (C), and (D)!"}, {"id": 21, "type": "Analytical", "topic": "Higher Education & Global Campuses", "difficulty": "Moderate", "stem": "<p>With reference to India's premier higher-education and medical institutions cited in the <strong>Economic Survey 2025-26</strong>, which of the following statements is <strong>NOT</strong> correct?</p>", "options": ["India currently has 23 IITs, 21 IIMs, and 20 AIIMS.", "India has established two IIT campuses abroad located at Zanzibar and Abu Dhabi.", "Jal Jeevan Mission has provided tap water connections to over 81% of rural households.", "All 36 States and Union Territories are currently participating in the PM SHRI schools initiative."], "answer": 3, "explanation": "<strong>Option (D) is NOT correct:</strong> As reported in the Economic Survey 2025-26, 13,076 PM SHRI schools operate across <strong>33 States and UTs</strong>—not all 36 States and UTs. Options (A), (B), and (C) are completely accurate.", "elimination": "Watch the extreme quantifier <strong>'All 36 States and Union Territories'</strong> in Option (D)! Because a few states held out from signing the PM SHRI MoU, participation stands at 33 States/UTs. That flags (D) right away."}, {"id": 22, "type": "Statement-Based", "topic": "Health, Labour & Poverty", "difficulty": "Tough", "stem": "<p>Consider the following statements from the <strong>Economic Survey 2025-26</strong> on social indicators:</p>\n        <ol class=\"stmt-list\">\n            <li>Since 1990, maternal mortality in India has declined by 86%, compared to a global decline of 48%.</li>\n            <li>As of January 2026, over 31 crore unorganised workers have registered on the e-Shram portal.</li>\n            <li>In June 2025, the World Bank revised its extreme poverty line upward from $2.15 to $3.00 per day.</li>\n            <li>Based on this new $3.00/day World Bank line, India's extreme poverty rate in 2022-23 stood at 5.3%.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four social-sector statistics are exact figures from the Economic Survey 2025-26:<br>1. Maternal mortality decline since 1990: <strong>India 86%</strong> vs <strong>World 48%</strong>.<br>2. e-Shram registrations (Jan 2026): <strong>&gt;31 crore</strong> unorganised workers.<br>3. World Bank extreme poverty line (June 2025): raised from <strong>$2.15 to $3.00/day</strong>.<br>4. India's extreme poverty (2022-23, new $3.00 line): <strong>5.3%</strong>.", "elimination": "Double-check the benchmark comparisons: India's MMR reduction outperforming the global average (86% vs 48%) and the June 2025 World Bank PPP revision ($2.15 → $3.00) giving 5.3% extreme poverty are flagship Economic Survey 2025-26 highlights → <strong>All four</strong>."}, {"id": 23, "type": "Assertion-Reason", "topic": "Economic Survey 2025-26: Policy Ideas", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the core strategic framework articulated in the <strong>Economic Survey 2025-26</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The Survey advocates 'disciplined Swadeshi' through a three-tier plan for manufacturing critical goods domestically and proposes a National Input Cost Reduction Strategy.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The strategic pathway envisioned by the Survey moves sequentially from <em>Swadeshi</em> to <em>Strategic Resilience</em>, and ultimately to <em>Strategic Indispensability</em>—a stage where the world cannot do without India.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> The Economic Survey 2025-26 champions <em>'disciplined Swadeshi'</em> (a 3-tier domestic plan for critical goods) alongside a <em>National Input Cost Reduction Strategy</em> specifically to advance India along the trajectory: <strong>Swadeshi → Strategic Resilience → Strategic Indispensability</strong>.", "elimination": "Ask 'Why does the Survey prescribe disciplined Swadeshi and input cost reduction?' → To move India from Swadeshi to Strategic Resilience and finally Strategic Indispensability (Statement-II). The direct means-to-end rationale confirms (A)."}, {"id": 24, "type": "Statement-Based", "topic": "Export Preparedness Index 2024 & Bihar", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Export Preparedness Index (EPI) 2024</strong> released on 14 January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is the 4th edition of the index, released by NITI Aayog to rank States and UTs on export readiness.</li>\n            <li>Bihar ranked 16th among the 17 Large States with a score of 46.31, and 19th overall among 36 States and UTs.</li>\n            <li>Bihar was placed in the 'Challenger' category, the middle tier among Leaders, Challengers, and Aspirers.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> EPI 2024 is the 4th edition, released by NITI Aayog on 14 January 2026.<br><strong>Statement 2 is correct:</strong> Bihar ranked <strong>16th among 17 Large States</strong> (score <strong>46.31</strong>) and <strong>19th overall</strong> among 36 States and UTs.<br><strong>Statement 3 is incorrect:</strong> Bihar was placed in the <strong>'Aspirer'</strong> category—the <em>lowest</em> of the three classes (Leaders, Challengers, Aspirers), not 'Challenger'.", "elimination": "Internal logic solves this instantly! If Bihar is <strong>16th out of 17</strong> Large States (second from bottom), it cannot be in the middle tier ('Challenger')—it must be in the lowest tier ('Aspirer'). Eliminating Statement 3 immediately knocks out (C) and (D)!"}, {"id": 25, "type": "Pair-Based", "topic": "High-Yield Cross-Sectional Revision", "difficulty": "Tough", "stem": "<p>Consider the following pairs from January 2026 Current Affairs &amp; Economic Survey 2025-26:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Indicator / Event</th><th>Reported Fact / Figure</th></tr></thead>\n            <tbody>\n                <tr><td>1. Gross FDI inflows (April–November 2025)</td><td>$64.7 billion (up from $55.8 billion a year earlier)</td></tr>\n                <tr><td>2. Bodh Mahotsav 2026</td><td>Began on 22 January 2026 at Bodh Gaya (Gayaji)</td></tr>\n                <tr><td>3. Mandar Mahotsav cum Bounsi Mela</td><td>State-level festival in Banka district (began 14 Jan 2026)</td></tr>\n                <tr><td>4. India's global rank in industrial design filings</td><td>4th</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Gross FDI inflows during April–November 2025 stood at $64.7 billion (vs $55.8 billion in the prior year).</li><li><strong>Pair 2 (Correct):</strong> Bodh Mahotsav 2026 began on 22 January 2026 at Bodh Gaya (Gayaji).</li><li><strong>Pair 3 (Correct):</strong> Mandar Mahotsav cum Bounsi Mela is a State-level festival held at Bounsi (Banka), beginning 14 January 2026.</li><li><strong>Pair 4 (Incorrect):</strong> India ranks <strong>7th</strong> in industrial design filings (4th is for <em>trademark</em> filings; 6th is for <em>patent</em> filings).</li></ul>", "elimination": "Recall the IP ranking trio from the Economic Survey: Trademarks = <strong>4th</strong>, Patents = <strong>6th</strong>, Industrial Designs = <strong>7th</strong>. Spotting the swap in Pair 4 eliminates 'All four pairs', leaving <strong>Only three pairs</strong>."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_02";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 02? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 02 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

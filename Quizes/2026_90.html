@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 90 — Bihar on the Map (9 Pins) &amp; India on the Map (17 Pins) Keys (October 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 90 / 98</span>
+        <span>Bihar on the Map (9 Pins: Valmiki T138, Motipur Leather, Supaul Motel, Simaria Kalpvas, Chakai Ethanol, Mokama Bridge, Rajgir, Dobhi IMC, CUSB Aethalometer) &amp; India on the Map (17 Pins: Bhildi, Gandhinagar QKD, Leh, Sukhna/Sauj Jheel, Asaphila, Visakhapatnam, A&amp;N UNESCO, Sirpur &amp; Desert NP) — Oct 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 90</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 90 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Bihar on the Map (9 Pins: Valmiki T138, Motipur Leather, Supaul Motel, Simaria Kalpvas, Chakai Ethanol, Mokama Bridge, Rajgir, Dobhi IMC, CUSB Aethalometer) &amp; India on the Map (17 Pins: Bhildi, Gandhinagar QKD, Leh, Sukhna/Sauj Jheel, Asaphila, Visakhapatnam, A&amp;N UNESCO, Sirpur &amp; Desert NP) — Oct 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 90</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Match the Following", "topic": "Bihar on the Map (October 2026): Four North Bihar Mega Pins (Pins #1 to #4)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (North Bihar Map Pin — October 2026)</strong> with <strong>List-II (Exact October 2026 Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Valmiki Tiger Reserve (West Champaran)</td><td>1. <em>Mega Leather, Footwear &amp; Accessories Cluster + CFC</em> opened at Mahwal industrial area</td></tr>\n                <tr><td>B. Motipur (Muzaffarpur)</td><td>2. <strong>Tigress T138</strong> translocated to Buxa Tiger Reserve (WB) on 2 Oct — Bihar's 1st interstate tigress translocation</td></tr>\n                <tr><td>C. Asanpur Kupaha (Supaul)</td><td>3. <em>Rajkiya Kalpvas Mela</em> on the bank of the Ganga (lasting till Kartik Purnima)</td></tr>\n                <tr><td>D. Simaria Dham (Begusarai)</td><td>4. <em>Mid-way Service Plaza Motel</em> — Bihar's first motel, near Kosi Mahasetu on NH-27</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Valmiki TR (West Champaran) = Tigress T138 → Buxa TR.</li><li><strong>B–1:</strong> Motipur (Muzaffarpur) = Mega Leather Cluster &amp; CFC.</li><li><strong>C–4:</strong> Asanpur Kupaha (Supaul) = Bihar's 1st motel near Kosi Mahasetu (NH-27).</li><li><strong>D–3:</strong> Simaria Dham (Begusarai) = Rajkiya Kalpvas Mela.</li></ul>", "elimination": "Valmiki TR → Tigress T138 (A–2, eliminates B), Simaria Dham → Kalpvas Mela (D–3, eliminates C & D) → locks (A)!"}, {"id": 2, "type": "Match the Following", "topic": "Bihar on the Map (October 2026): Four South Bihar Industrial, Rail & Science Pins (Pins #5 to #9)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (South Bihar Map Pin — October 2026)</strong> with <strong>List-II (Exact October 2026 Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Chakai (Jamui)</td><td>1. New rail bridge parallel to Rajendra Setu — trains began running on 5 October 2026</td></tr>\n                <tr><td>B. Mokama (Patna)</td><td>2. <em>Ankur Biochem</em> grain-based ethanol plant — one of Asia's largest</td></tr>\n                <tr><td>C. Dobhi (Gayaji)</td><td>3. Bihar's first <em>aethalometer</em> (measuring black carbon/soot particles in the air)</td></tr>\n                <tr><td>D. Central University of South Bihar (Gayaji)</td><td>4. <em>Integrated Manufacturing Cluster (IMC)</em> — part of Amritsar–Kolkata Industrial Corridor (AKIC)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Chakai (Jamui) = Ankur Biochem 1,000 KLPD grain-based ethanol plant.</li><li><strong>B–1:</strong> Mokama (Patna) = parallel Rajendra Setu rail bridge (trains from 5 Oct 2026).</li><li><strong>C–4:</strong> Dobhi (Gayaji) = IMC Gayaji (AKIC).</li><li><strong>D–3:</strong> CUSB (Gayaji) = Bihar's 1st aethalometer! (And Pin #7 = Rajgir, Nalanda for International Rajgir Mahotsav 26–28 Nov 2026!)</li></ul>", "elimination": "Mokama → Rajendra Setu (B–1, eliminates B & D), CUSB university → scientific aethalometer (D–3, eliminates C) → locks (A)!"}, {"id": 3, "type": "Analytical", "topic": "Bihar Spatial Geography: West-to-East Ordering of October 2026 North Bihar Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>North Bihar pins</strong> from the October 2026 Bihar Map strictly from <strong>WEST to EAST</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Valmiki Tiger Reserve (West Champaran)</li>\n            <li>Motipur (Muzaffarpur)</li>\n            <li>Simaria Dham (Begusarai)</li>\n            <li>Asanpur Kupaha (Supaul — near Kosi Mahasetu)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct West-to-East sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "1 – 3 – 2 – 4", "2 – 1 – 3 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact longitudes moving West → East across North Bihar:<br>1. <strong>Valmiki TR, West Champaran</strong> (~84.1°E — extreme NW corner!) →<br>2. <strong>Motipur, Muzaffarpur</strong> (~85.15°E) →<br>3. <strong>Simaria Dham, Begusarai</strong> (~85.99°E) →<br>4. <strong>Asanpur Kupaha, Supaul</strong> (~86.65°E — Kosi division!).", "elimination": "Valmiki TR (extreme NW Bihar, 1) → Muzaffarpur (2) → Begusarai (3) → Supaul Kosi Mahasetu (4) is cleanly <strong>1–2–3–4</strong> → (A)!"}, {"id": 4, "type": "Match the Following", "topic": "India on the Map (October 2026): Western & Northern Firsts (Pins #1 to #6)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Indian Location — October 2026 Map)</strong> with <strong>List-II (Exact October 2026 Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Bhildi (Gujarat)</td><td>1. India's first free-space Quantum Key Distribution (QKD) link over 5.56 km</td></tr>\n                <tr><td>B. Gandhinagar (Gujarat)</td><td>2. <em>Bharat Bovine Breeding &amp; Research Centre (BBBRC)</em> — India's 1st for Kankrej cattle breed</td></tr>\n                <tr><td>C. Leh (Ladakh)</td><td>3. Named Ramsar sites in October 2026, taking India's Ramsar tally to 103</td></tr>\n                <tr><td>D. Sukhna Wetland (Chandigarh) &amp; Sauj Jheel (Mainpuri, UP)</td><td>4. India's 1st Petroglyph Conservation Park (Sindhu Ghat) &amp; 1st geothermal-heated airport terminal (Kushok Bakula Rimpochee)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Bhildi (Banaskantha, Gujarat) = BBBRC (Kankrej cattle).</li><li><strong>B–1:</strong> Gandhinagar = 5.56-km free-space QKD (BISAG-N ↔ IIT Gandhinagar).</li><li><strong>C–4:</strong> Leh (Ladakh) = Petroglyph Park + geothermal airport terminal.</li><li><strong>D–3:</strong> Sukhna Wetland + Sauj Jheel = India's 102nd &amp; 103rd Ramsar sites!</li></ul>", "elimination": "Sukhna + Sauj Jheel → Ramsar sites (D–3, eliminates C & D), Leh → Kushok Bakula Rimpochee Airport (C–4) → locks (A)!"}, {"id": 5, "type": "Match the Following", "topic": "India on the Map (October 2026): Four Andhra Pradesh Coastal Pins (Pins #9, #11, #12 & #13)!", "difficulty": "Tough", "stem": "<p>Remarkably, <strong>Andhra Pradesh</strong> holds FOUR separate pins on the October 2026 India Map! Match <strong>List-I (AP Location)</strong> with <strong>List-II (Exact October 2026 Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (AP Pin)</th><th>List-II (Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Visakhapatnam (Pin #9)</td><td>1. Very Severe Cyclonic Storm <em>Arnab</em> made landfall near here on 28 October 2026</td></tr>\n                <tr><td>B. Narsapur (Pin #11)</td><td>2. <em>FSS-1 'Surya'</em> launched at Hindustan Shipyard Limited &amp; <em>SIMBEX-2026</em> (Singapore–India Navy)</td></tr>\n                <tr><td>C. Vijayawada (Pin #12)</td><td>3. <em>NVS-03</em> navigation satellite launched by ISRO on GSLV-F18 (30 October 2026)</td></tr>\n                <tr><td>D. Sriharikota (Pin #13)</td><td>4. <em>National SARAS Mela</em> held outside Delhi–NCR for the very first time (Punnami Ghat)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Visakhapatnam = HSL FSS-1 <em>Surya</em> + SIMBEX-2026.</li><li><strong>B–1:</strong> Narsapur (West Godavari) = Cyclone Arnab landfall (28 Oct).</li><li><strong>C–4:</strong> Vijayawada = National SARAS Mela (1st outside Delhi–NCR).</li><li><strong>D–3:</strong> Sriharikota = ISRO GSLV-F18 / NVS-03 launch (30 Oct)!</li></ul>", "elimination": "Sriharikota = ISRO launchport (D–3, eliminates C), Visakhapatnam = Hindustan Shipyard (A–2, eliminates B & D) → locks (A)!"}, {"id": 6, "type": "Analytical", "topic": "India Spatial Geography: North-to-South Ordering of Four October 2026 India Map Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>October 2026 India Map locations</strong> strictly from <strong>NORTH to SOUTH</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Leh (Ladakh — Petroglyph Park &amp; geothermal airport terminal)</li>\n            <li>Sukhna Wetland (Chandigarh — Ramsar Site)</li>\n            <li>Sauj Jheel (Mainpuri, Uttar Pradesh — Ramsar Site)</li>\n            <li>Karwar (Karnataka — INS <em>Samarthak</em> commissioning)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct North-to-South sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "1 – 3 – 2 – 4", "2 – 1 – 3 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact latitudes moving North → South across India:<br>1. <strong>Leh, Ladakh</strong> (~34.15°N) →<br>2. <strong>Sukhna Wetland, Chandigarh</strong> (~30.74°N) →<br>3. <strong>Sauj Jheel, Mainpuri (UP)</strong> (~27.23°N) →<br>4. <strong>Karwar, Karnataka</strong> (~14.81°N).", "elimination": "Ladakh (1) → Chandigarh Shivalik foothills (2) → UP Ganga plains (3) → Coastal Karnataka (4) is textbook North-to-South → locks <strong>1–2–3–4</strong> (A)!"}, {"id": 7, "type": "Analytical", "topic": "India Spatial Geography: West-to-East Ordering of Four October 2026 India Map Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>October 2026 India Map locations</strong> strictly from <strong>WEST to EAST</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Desert National Park, Jaisalmer (Rajasthan — GIB release)</li>\n            <li>Sirpur, Mahasamund (Chhattisgarh — UNESCO Tentative List)</li>\n            <li>Kolkata (West Bengal — Chorbagan stampede)</li>\n            <li>Asaphila, Upper Subansiri (Arunachal Pradesh — India–China face-off)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct West-to-East sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "1 – 3 – 2 – 4", "2 – 1 – 3 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact longitudes moving West → East across India:<br>1. <strong>Desert NP, Jaisalmer</strong> (~70.6°E — Thar Desert!) →<br>2. <strong>Sirpur, Chhattisgarh</strong> (~82.2°E) →<br>3. <strong>Kolkata, WB</strong> (~88.4°E) →<br>4. <strong>Asaphila, Upper Subansiri, Arunachal Pradesh</strong> (~93.5°E).", "elimination": "Thar Desert Rajasthan (West) → Chhattisgarh (Central-East) → West Bengal (East) → Arunachal Pradesh (Northeast) is textbook <strong>1–2–3–4</strong> → (A)!"}, {"id": 8, "type": "Statement-Based", "topic": "Two Gayaji Pins on the October 2026 Bihar Map (Pins #8 & #9)", "difficulty": "Moderate", "stem": "<p>Which exact pair of milestones earned <strong>Gayaji district</strong> TWO separate pins (#8 and #9) on the October 2026 Bihar Map?</p>", "options": ["Dobhi block: Integrated Manufacturing Cluster (IMC, part of AKIC) AND Central University of South Bihar (CUSB): Bihar's first aethalometer measuring black carbon", "Vishnupad Temple Corridor AND Pitrapaksha Mela (those were on the September 2026 map!)", "Soman Rana CWG Gold AND Gaya Rubber Dam", "Ankur Biochem Ethanol Plant AND Kosi Mahasetu Motel"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> On the October 2026 Bihar Map, Gayaji appears twice—Pin #8 at <strong>Dobhi (IMC Gayaji, AKIC)</strong> and Pin #9 at <strong>CUSB (Bihar's 1st aethalometer)</strong>!", "elimination": "Option (B) was September's map, (C) was August's map, and (D) belongs to Jamui/Supaul → locks (A)!"}, {"id": 9, "type": "Statement-Based", "topic": "Three Gujarat Pins on the October 2026 India Map (Pins #1, #2 & #3)", "difficulty": "Moderate", "stem": "<p>Consider the following three consecutive <strong>Gujarat</strong> pins (#1, #2, #3) on the October 2026 India Map:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Bhildi (Pin #1):</em> Bharat Bovine Breeding &amp; Research Centre (BBBRC) — India's first for the <strong>Kankrej cattle breed</strong>.</li>\n            <li><em>Gandhinagar (Pin #2):</em> India's first free-space <strong>Quantum Key Distribution (QKD)</strong> link over <strong>5.56 km</strong>.</li>\n            <li><em>Ahmedabad (Pin #3):</em> Awarded the <strong>World Weightlifting Championships 2029</strong> (India's 1st time as host) AND hosted the <strong>1st Commonwealth Kabaddi Championship</strong>!</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three October 2026 Gujarat pins (Bhildi Kankrej BBBRC, Gandhinagar 5.56-km QKD, and Ahmedabad Weightlifting 2029 + 1st Commonwealth Kabaddi) are 100% accurate!", "elimination": "Every Gujarat pin matches its exact October 2026 headline → <strong>All three</strong>."}, {"id": 10, "type": "Pair-Based", "topic": "October 2026 Bihar Map — Pin-to-District Verification Audit", "difficulty": "Tough", "stem": "<p>Consider the following four pairs from the <strong>October 2026 Bihar Map Key</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Map Pin Location</th><th>District in Bihar</th></tr></thead>\n            <tbody>\n                <tr><td>1. Asanpur Kupaha (Mid-way Service Plaza Motel, NH-27)</td><td>Supaul</td></tr>\n                <tr><td>2. Chakai (Ankur Biochem 1,000 KLPD grain-based ethanol plant)</td><td>Jamui</td></tr>\n                <tr><td>3. Motipur (Mahwal Mega Leather, Footwear &amp; Accessories Cluster)</td><td>Muzaffarpur</td></tr>\n                <tr><td>4. Dobhi (Integrated Manufacturing Cluster, AKIC)</td><td>Nalanda</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Asanpur Kupaha = Supaul.</li><li><strong>Pair 2 (Correct):</strong> Chakai = Jamui.</li><li><strong>Pair 3 (Correct):</strong> Motipur = Muzaffarpur.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Dobhi</strong> (site of IMC Gayaji on NH-19/AKIC!) is in <strong>Gayaji district</strong>—while <strong>Rajgir (Pin #7)</strong> is in Nalanda!</li></ul>", "elimination": "Dobhi lies along GT Road in <strong>Gayaji district</strong> (not Nalanda)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 11, "type": "Pair-Based", "topic": "October 2026 India Map — Marine, Coastal & Heritage Pin Audit", "difficulty": "Tough", "stem": "<p>Consider the following four pairs from the <strong>October 2026 India Map Key</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>India Map Pin (October 2026)</th><th>Exact Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. Karwar, Karnataka (Pin #14)</td><td><em>INS Samarthak</em> commissioned — 1st major warship built by an Indian private shipyard (L&amp;T)</td></tr>\n                <tr><td>2. Mumbai, Maharashtra (Pin #16)</td><td><em>Jawahar Dweep Marine Oil Terminal</em> — India's 1st plastic-free oil terminal</td></tr>\n                <tr><td>3. Andaman &amp; Nicobar Islands (Pin #10)</td><td>Two UNESCO Tentative List additions: Baratang mud volcanoes &amp; Barren/Narcondam subduction volcanoes</td></tr>\n                <tr><td>4. Sirpur, Chhattisgarh (Pin #15)</td><td>India's 1st geothermal-heated airport terminal</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Karwar = INS Samarthak commissioning.</li><li><strong>Pair 2 (Correct):</strong> Mumbai = Jawahar Dweep plastic-free oil terminal.</li><li><strong>Pair 3 (Correct):</strong> A&amp;N Islands = Baratang + Barren/Narcondam UNESCO Tentative sites.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Sirpur (Chhattisgarh)</strong> is an ancient <strong>UNESCO Tentative List archaeological site</strong> on the Mahanadi (capital of Dakshina Kosala)—India's 1st geothermal-heated airport terminal is at <strong>Leh, Ladakh (Pin #4)</strong>!</li></ul>", "elimination": "Why would hot tropical Chhattisgarh need a geothermal-<em>heated</em> airport terminal? Geothermal heating is in freezing <strong>Leh, Ladakh</strong>! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 12, "type": "Analytical", "topic": "North-to-South Ordering of October 2026 South Bihar Pins (Pins #5 to #9)", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>South Bihar pins</strong> from the October 2026 Bihar Map strictly from <strong>NORTH to SOUTH</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Mokama (Patna — Ganga bank parallel rail bridge)</li>\n            <li>Rajgir (Nalanda — International Rajgir Mahotsav)</li>\n            <li>CUSB, Tikari (Gayaji — 1st aethalometer)</li>\n            <li>Dobhi (Gayaji — IMC Gayaji on NH-19 near Jharkhand border)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct North-to-South sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "2 – 1 – 3 – 4", "1 – 3 – 2 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact latitudes moving North → South across Magadh/South Bihar:<br>1. <strong>Mokama, Patna</strong> (~25.39°N — Ganga south bank) →<br>2. <strong>Rajgir, Nalanda</strong> (~25.02°N) →<br>3. <strong>CUSB Tikari, Gayaji</strong> (~24.93°N, north of Gaya city) →<br>4. <strong>Dobhi, Gayaji</strong> (~24.53°N — southern Gayaji on NH-19 approaching Jharkhand!).", "elimination": "Mokama sits on the Ganga (northernmost, 1) while Dobhi sits right near the Jharkhand border (southernmost, 4), with Rajgir north of CUSB → locks <strong>1–2–3–4</strong> (A)!"}, {"id": 13, "type": "Statement-Based", "topic": "Two West-Coast Naval & Port Pins on the October 2026 India Map (Mumbai & Karwar)", "difficulty": "Moderate", "stem": "<p>Which exact pair of <strong>Arabian Sea (West Coast)</strong> hubs appears as Pins #14 and #16 on the October 2026 India Map?</p>", "options": ["Karwar, Karnataka (INS Samarthak commissioning) and Mumbai, Maharashtra (Jawahar Dweep plastic-free oil terminal)", "Visakhapatnam and Chennai", "Kolkata and Paradip", "Kochi and Tuticorin"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Both <strong>Karwar (Karnataka, Pin #14)</strong> and <strong>Mumbai (Maharashtra, Pin #16)</strong> lie on India's Arabian Sea west coast!", "elimination": "Visakhapatnam, Chennai, Kolkata, Paradip, and Tuticorin are all on the East Coast (Bay of Bengal!) → cleanly locks <strong>Karwar &amp; Mumbai</strong> (A)!"}, {"id": 14, "type": "Statement-Based", "topic": "Pin #7 (Asaphila, Arunachal Pradesh) on the October 2026 India Map: Exact District & Nearby Village", "difficulty": "Moderate", "stem": "<p>Pinned at #7 on the October 2026 India Map as the main site of the <strong>India–China LAC face-off</strong> ongoing since late July 2026, near which settlement and in which Arunachal Pradesh district is <strong>Asaphila</strong> located?</p>", "options": ["Near Taksing, Upper Subansiri district", "Near Lohitpur, Lohit district (that is Glaw Lake!)", "Near Tawang Monastery, Tawang district", "Near Namdapha, Changlang district"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Asaphila</strong> lies near <strong>Taksing in Upper Subansiri district</strong> (central Arunachal Pradesh along the Subansiri headwaters near the LAC!).", "elimination": "Pin #7 explicitly identifies <strong>Asaphila near Taksing (Upper Subansiri district)</strong> → (A)."}, {"id": 15, "type": "Statement-Based", "topic": "Pin #5 (Sukhna Wetland) & Pin #6 (Sauj Jheel): Two Distinct Wetland Types Added as Ramsar Sites", "difficulty": "Moderate", "stem": "<p>Pinned back-to-back as Pins #5 and #6 on the October 2026 India Map (taking India's Ramsar total from 101 to 103), how do <strong>Sukhna Wetland</strong> and <strong>Sauj Jheel</strong> differ geographically?</p>", "options": ["Sukhna Wetland is a man-made foothill reservoir at the edge of Chandigarh, whereas Sauj Jheel is a natural shallow lake in the Ganga floodplain of Mainpuri district, Uttar Pradesh", "Both are coral lagoons in Lakshadweep", "Both are high-altitude glacial lakes in Ladakh", "Both are coastal mangrove estuaries in Tamil Nadu"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Sukhna Lake (built 1958 by damming Sukhna Choe at the Shivalik foothills of Chandigarh) is an urban-edge reservoir, while Mainpuri's Sauj Jheel is a Ganga-floodplain wetland in UP!", "elimination": "Chandigarh and UP are landlocked northern plains/foothills—eliminating coral lagoons (B), Ladakh glaciers (C), and Tamil Nadu estuaries (D) instantly → locks (A)!"}, {"id": 16, "type": "Assertion-Reason", "topic": "Why Both Simaria Dham (Pin #4) and Mokama (Pin #6) Appear Right Across From Each Other on the October 2026 Bihar Map", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Pins #4 and #6 on the <strong>October 2026 Bihar Map</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Pin #4 highlights Simaria Dham (Begusarai — Rajkiya Kalpvas Mela on the Ganga) and Pin #6 highlights Mokama (Patna — trains commencing on the new double-line rail bridge parallel to 1959 Rajendra Setu on 5 October 2026).</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Simaria (north bank, Begusarai) and Hathidah–Mokama (south bank, Patna) face each other directly across the Ganga River—making this historic river crossing both North–South Bihar's vital rail gateway and one of Bihar's holiest Ganga bathing sites.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Rajendra Setu (1959) and the new parallel double-line bridge literally link Hathidah (Mokama, Patna) straight into Simaria (Begusarai)!", "elimination": "Direct Bihar River Geography connects Simaria (north bank) and Mokama–Hathidah (south bank) across the Ganga → (A)."}, {"id": 17, "type": "Statement-Based", "topic": "Pin #7 (Rajgir, Nalanda) on the October 2026 Bihar Map: Festival Dates", "difficulty": "Moderate", "stem": "<p>Pinned at #7 (<strong>Rajgir, Nalanda</strong>) on the October 2026 Bihar Map, on which exact dates is the <strong>International Rajgir Mahotsav 2026</strong> scheduled?</p>", "options": ["26–28 November 2026", "1–3 January 2026", "15–17 August 2026", "2–4 October 2026"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> International Rajgir Mahotsav 2026 is scheduled for <strong>26–28 November 2026</strong> at historic Rajgir (Nalanda).", "elimination": "Exact Pin #7 dates = <strong>26–28 November 2026</strong> → (A)."}, {"id": 18, "type": "Statement-Based", "topic": "Pin #17 (Desert National Park, Rajasthan): First Captive-Bred Wild Release", "difficulty": "Moderate", "stem": "<p>Pinned at #17 (<strong>Desert National Park, Rajasthan</strong>) on the October 2026 India Map, how many captive-bred <strong>Great Indian Bustards (GIBs)</strong> were released into the wild for the very first time?</p>", "options": ["2 male birds", "500 birds", "100 female birds", "Zero (release was cancelled)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Marking a landmark conservation breakthrough for India's critically endangered bustard, <strong>2 captive-bred male GIBs</strong> were released into the wild at Desert National Park, Jaisalmer!", "elimination": "With fewer than ~150 GIBs alive globally, a cautious inaugural soft release of <strong>2 male birds</strong> is scientifically realistic (ruling out 100 or 500!) → locks (A)."}, {"id": 19, "type": "Statement-Based", "topic": "Pin #4 (Leh, Ladakh): Two 'India's First' Landmarks Bundled in One City", "difficulty": "Moderate", "stem": "<p>Which exact pair of <strong>'India's First'</strong> landmarks is bundled together at Pin #4 (<strong>Leh, Ladakh</strong>) on the October 2026 India Map?</p>", "options": ["Petroglyph Conservation Park at Sindhu Ghat AND geothermal-heated airport terminal at Kushok Bakula Rimpochee Airport", "India's 1st geothermal power wells (those are at Puga Valley!) AND 1st plastic-free oil terminal", "India's 1st free-space QKD link AND 1st 3D concrete housing", "India's 1st greenfield international airport AND 1st submarine museum"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Pin #4 (Leh) celebrates BOTH India's 1st <strong>Petroglyph Conservation Park (Sindhu Ghat)</strong> AND India's 1st <strong>geothermal-heated terminal (Kushok Bakula Rimpochee Airport)</strong>!", "elimination": "Sindhu Ghat (Indus River) and Kushok Bakula Rimpochee Airport are iconic Leh landmarks → locks (A) in 1 second!"}, {"id": 20, "type": "Statement-Based", "topic": "Pin #8 (Kolkata, West Bengal): Exact Pandal & Neighbourhood of the October 2026 Stampede", "difficulty": "Moderate", "stem": "<p>Pinned at #8 on the October 2026 India Map where a tragic Durga Puja stampede claimed 19 lives, at which pandal and locality in north Kolkata did the incident occur?</p>", "options": ["Chorbagan Sarbojanin Durga Puja pandal, Girish Park (north Kolkata)", "Rishi Bankim Shipyard, Kolkata", "Howrah Railway Station", "Victoria Memorial Grounds"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The tragedy occurred at the <strong>Chorbagan Sarbojanin Durga Puja pandal in Girish Park, north Kolkata</strong> (while Rishi Bankim Shipyard was Kolkata's September pin for <em>ORV Sagar Manthan</em>!).", "elimination": "Only Option (A) names a Durga Puja pandal in north Kolkata → locks (A)."}, {"id": 21, "type": "Analytical", "topic": "North Bihar vs South Bihar Split of All 9 Pins on the October 2026 Bihar Map", "difficulty": "Moderate", "stem": "<p>Out of the <strong>9 pins</strong> on the October 2026 Bihar Map, how many lie <strong>NORTH of the Ganga River</strong> and how many lie <strong>SOUTH of the Ganga River</strong>?</p>", "options": ["4 North of the Ganga (Valmiki TR, Motipur, Supaul, Simaria Dham) and 5 South of the Ganga (Chakai, Mokama, Rajgir, Dobhi, CUSB Gayaji)", "9 North of the Ganga and 0 South of the Ganga", "0 North of the Ganga and 9 South of the Ganga", "7 North of the Ganga and 2 South of the Ganga"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact count:<br>• <strong>North of Ganga (4):</strong> #1 Valmiki TR (W. Champaran), #2 Motipur (Muzaffarpur), #3 Asanpur Kupaha (Supaul), #4 Simaria Dham (Begusarai).<br>• <strong>South of Ganga (5):</strong> #5 Chakai (Jamui), #6 Mokama (Patna), #7 Rajgir (Nalanda), #8 Dobhi (Gayaji), #9 CUSB (Gayaji). Total = <strong>4 + 5 = 9 exact!</strong>", "elimination": "Pins #1–#4 are all North Bihar and Pins #5–#9 are all South Bihar → <strong>4 North + 5 South</strong> (A)!"}, {"id": 22, "type": "Statement-Based", "topic": "Pin #9 (Visakhapatnam) Dual Naval Spotlight on the October 2026 India Map", "difficulty": "Moderate", "stem": "<p>Which two major October 2026 naval milestones are combined at Pin #9 (<strong>Visakhapatnam, Andhra Pradesh</strong>) on the India Map?</p>", "options": ["Launch of Navy's 1st indigenous Fleet Support Ship FSS-1 'Surya' at Hindustan Shipyard AND 33rd Singapore–India Maritime Bilateral Exercise (SIMBEX-2026)", "Commissioning of INS Samarthak AND KONKAN-26", "Rafale Marine landing on INS Vikrant AND INDRA 2026", "National SARAS Mela AND Cyclone Arnab landfall"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Visakhapatnam (Eastern Naval Command HQ &amp; HSL!) paired the launch of <strong>FSS-1 'Surya'</strong> with <strong>SIMBEX-2026</strong>!", "elimination": "INS Samarthak = Karwar (B), SARAS/Arnab = Vijayawada/Narsapur (D) → locks (A)!"}, {"id": 23, "type": "Statement-Based", "topic": "Pin #10 (Andaman & Nicobar Islands): Identifying South Asia's Only Active Volcano", "difficulty": "Moderate", "stem": "<p>Included within the <strong>Andaman Subduction Volcanoes</strong> UNESCO Tentative List nomination (Pin #10, October 2026 India Map), which island is <strong>South Asia's only active volcano</strong> (paired with dormant/extinct Narcondam Island)?</p>", "options": ["Barren Island", "Baratang Island", "Great Nicobar Island", "Agatti Island"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Barren Island</strong> in the Andaman Sea is South Asia's lone active volcano (paired with Narcondam Island in the Andaman Subduction Volcanoes nomination, while Baratang is separately nominated for its karst mud volcanoes!).", "elimination": "Classic Indian Geography anchor: <strong>Barren Island</strong> = South Asia's only active volcano → locks (A) in 1 second!"}, {"id": 24, "type": "Pair-Based", "topic": "October 2026 Bihar & India Map — Cross-Pin Precision Verification (Test 90)", "difficulty": "Moderate", "stem": "<p>Consider the following four pairs from Test 90 (October 2026 Bihar &amp; India Maps):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Map Pin</th><th>Exact Headline</th></tr></thead>\n            <tbody>\n                <tr><td>1. Chakai, Jamui (Bihar Pin #5)</td><td>Ankur Biochem grain-based ethanol plant (one of Asia's largest)</td></tr>\n                <tr><td>2. Motipur, Muzaffarpur (Bihar Pin #2)</td><td>Mega Leather, Footwear &amp; Accessories Cluster + CFC (Mahwal industrial area)</td></tr>\n                <tr><td>3. Ahmedabad, Gujarat (India Pin #3)</td><td>World Weightlifting Championships 2029 host &amp; 1st Commonwealth Kabaddi Championship</td></tr>\n                <tr><td>4. Sriharikota, Andhra Pradesh (India Pin #13)</td><td>First captive-bred release of Great Indian Bustards into the wild</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Chakai (Jamui) = Ankur Biochem ethanol plant.</li><li><strong>Pair 2 (Correct):</strong> Motipur (Muzaffarpur) = Mega Leather Cluster.</li><li><strong>Pair 3 (Correct):</strong> Ahmedabad = Weightlifting Worlds 2029 + 1st Commonwealth Kabaddi.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Sriharikota (Pin #13)</strong> is ISRO's spaceport (<strong>NVS-03 on GSLV-F18, 30 Oct 2026</strong>)—captive-bred GIBs were released at <strong>Desert National Park, Rajasthan (Pin #17)</strong>!</li></ul>", "elimination": "Sriharikota = ISRO launchpad (NVS-03!), NOT Desert National Park! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 25, "type": "Match the Following", "topic": "October 2026 Bihar & India Maps Master Recap (Test 90)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (October 2026 Map Pin — Test 90)</strong> with <strong>List-II (Exact Date / Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Map Pin)</th><th>List-II (Date / Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Valmiki TR → Buxa TR (Tigress T138)</td><td>1. 5 October 2026 (trains commenced on parallel Ganga rail bridge)</td></tr>\n                <tr><td>B. Mokama, Patna (parallel Rajendra Setu rail bridge)</td><td>2. 2 October 2026 (Bihar's 1st interstate tigress translocation)</td></tr>\n                <tr><td>C. Narsapur, Andhra Pradesh (Cyclone Arnab)</td><td>3. 30 October 2026 (ISRO GSLV-F18 launch of NVS-03)</td></tr>\n                <tr><td>D. Sriharikota, Andhra Pradesh (NVS-03)</td><td>4. 28 October 2026 (Very Severe Cyclonic Storm landfall)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Tigress T138 release at Buxa TR = 2 October 2026.</li><li><strong>B–1:</strong> Mokama parallel rail bridge trains = 5 October 2026.</li><li><strong>C–4:</strong> Cyclone Arnab landfall near Narsapur = 28 October 2026.</li><li><strong>D–3:</strong> ISRO NVS-03 launch at Sriharikota = 30 October 2026.</li></ul>", "elimination": "ISRO launch → Sriharikota (D–3, eliminates C), Tigress translocation → Valmiki/Buxa (A–2, eliminates B), parallel Ganga rail bridge → Mokama (B–1, eliminates D) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_90";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 90? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 90 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

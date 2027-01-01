@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 37 — Operation RAGEPILL, NE Missions, Portals, 2026 Elections, SC SIR &amp; Global Visits (May 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 37 / 50</span>
+        <span>Operation RAGEPILL, NE USP Missions, 2026 Assembly Elections, SC SIR Ruling &amp; Summits — May 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 37</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 37 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Operation RAGEPILL, NE USP Missions, 2026 Assembly Elections, SC SIR Ruling &amp; Summits — May 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 37</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Internal Security & Narcotics: Operation RAGEPILL", "difficulty": "Tough", "stem": "<p>With reference to <strong>Operation RAGEPILL</strong> conducted by the Narcotics Control Bureau (NCB) in May 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It targeted an international trafficking network and resulted in India's first-ever seizure of <em>Captagon</em>—commonly referred to as the 'Jihadi Drug'.</li>\n            <li>Captagon is an amphetamine-type psychotropic substance seized during operations at Neb Sarai (New Delhi, 11 May) and Mundra (Gujarat, 14 May).</li>\n            <li>Operation RAGEPILL was a joint naval anti-piracy drill between India and Egypt in the Red Sea.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NCB's <em>Operation RAGEPILL</em> achieved India's 1st seizure of Captagon (amphetamine-type psychotropic drug) at Neb Sarai (Delhi) and Mundra (Gujarat).<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statements 1 &amp; 2 (<em>PILL</em> = Captagon tablets, not a naval drill!).", "elimination": "Notice the word 'PILL' inside <em>RAGEPILL</em>—instantly ruling out a Red Sea naval drill (Statement 3) → locks (B)."}, {"id": 2, "type": "Match the Following", "topic": "MDoNER North-East USP Value-Chain Missions (13–27 May 2026)", "difficulty": "Moderate", "stem": "<p>In May 2026, the Ministry of Development of North Eastern Region (MDoNER) launched five signature Unique Selling Proposition (USP) missions. Match <strong>List-I (North-Eastern State)</strong> with <strong>List-II (Signature Product / Mission)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (State)</th><th>List-II (Signature Product / Mission)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Mizoram</td><td>1. Queen Pineapple (GI-tagged) — <em>Mission Queen Pineapple</em></td></tr>\n                <tr><td>B. Nagaland</td><td>2. Pharma-grade ginger — <em>Mizoram Ginger Mission</em></td></tr>\n                <tr><td>C. Arunachal Pradesh</td><td>3. Kiwi — <em>Arunachal Kiwi: The USP of Arunachal Pradesh</em></td></tr>\n                <tr><td>D. Tripura</td><td>4. Arabica &amp; Robusta Coffee — <em>Coffees of Nagaland</em></td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-4, C-3, D-1", "A-2, B-3, C-4, D-1", "A-4, B-2, C-3, D-1", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Mizoram = Pharma-grade ginger (<em>Mizoram Ginger Mission</em>).</li><li><strong>B–4:</strong> Nagaland = Arabica &amp; Robusta coffee (<em>Coffees of Nagaland</em>).</li><li><strong>C–3:</strong> Arunachal Pradesh = Kiwi (Ziro Valley kiwi!).</li><li><strong>D–1:</strong> Tripura = GI-tagged Queen Pineapple (plus 5th mission: <em>Mission Sikkim Organics</em> for Sikkim!).</li></ul>", "elimination": "State names appear right inside the mission titles! Mizoram → Ginger (A–2, eliminates C), Arunachal → Kiwi (C–3, eliminates B & D) → locks (A)!"}, {"id": 3, "type": "Match the Following", "topic": "National Health, Social Welfare & Census Portals (April–May 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Portal / App — April/May 2026)</strong> with <strong>List-II (Ministry &amp; Core Mandate)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Portal / App)</th><th>List-II (Ministry &amp; Mandate)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Swasth Bharat Portal (30 Apr)</td><td>1. MoHFW — upgraded RCH portal with QR-code MCH cards, high-risk pregnancy alerts, linked to U-WIN &amp; POSHAN</td></tr>\n                <tr><td>B. JANANI Platform (30 Apr)</td><td>2. MoSJE (22 May) — senior citizens' welfare app launched alongside SHATAYU carer dashboard</td></tr>\n                <tr><td>C. JEEVAN App &amp; SHATAYU</td><td>3. MoSJE (26 May) — digitises SC welfare planning across Adarsh Gram, Grants-in-Aid &amp; Hostels</td></tr>\n                <tr><td>D. PM-AJAY Portal &amp; App</td><td>4. MoHFW — single-login umbrella integrating national health apps, linked with 14-digit ABHA ID</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-1, C-2, D-3", "A-1, B-4, C-2, D-3", "A-4, B-1, C-3, D-2", "A-4, B-2, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> <em>Swasth Bharat Portal</em> = single-login umbrella linked with 14-digit ABHA ID.</li><li><strong>B–1:</strong> <em>JANANI</em> (Journey of Antenatal, Natal and Neonatal Integrated Care) = upgraded RCH maternal/newborn platform.</li><li><strong>C–2:</strong> <em>JEEVAN</em> (Joint Elderly Empowerment and Virtual Assistance Network) &amp; <em>SHATAYU</em> (district-wise elderly carers dashboard).</li><li><strong>D–3:</strong> <em>PM-AJAY</em> (PM Anusuchit Jaati Abhyuday Yojana) = Adarsh Gram + Grants-in-Aid + Hostels.</li></ul>", "elimination": "<em>Janani</em> = mother/birth → antenatal/neonatal RCH (B–1, eliminates B & D), <em>Anusuchit Jaati</em> in PM-AJAY → SC welfare (D–3, eliminates C) → locks (A)!"}, {"id": 4, "type": "Match the Following", "topic": "Historic 2026 Assembly Elections (Results Declared 4 May 2026)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (State / UT — May 2026 Election Result)</strong> with <strong>List-II (Sworn-in Chief Minister &amp; Historic Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (State / UT)</th><th>List-II (Chief Minister &amp; Significance)</th></tr></thead>\n            <tbody>\n                <tr><td>A. West Bengal (BJP 208/294; TMC 80)</td><td>1. C. Joseph Vijay (TVK — 108/234, backed to 120) — 1st govt outside DMK &amp; AIADMK since 1967</td></tr>\n                <tr><td>B. Tamil Nadu (TVK 108/234; DMK 59)</td><td>2. V.D. Satheesan (Congress UDF 102/140) — no Indian state has a Left govt for 1st time since 1977</td></tr>\n                <tr><td>C. Kerala (UDF 102/140; LDF 35; BJP 3)</td><td>3. Himanta Biswa Sarma (BJP 82/126, NDA 102) — BJP's 1st solo majority &amp; NDA's 3rd straight term</td></tr>\n                <tr><td>D. Assam (NDA 102/126; Congress 19)</td><td>4. Suvendu Adhikari (BJP; beat Mamata Banerjee at Bhabanipur) — 1st BJP govt in the state</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-1, C-2, D-3", "A-4, B-2, C-1, D-3", "A-1, B-4, C-2, D-3", "A-4, B-1, C-3, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> West Bengal = CM <strong>Suvendu Adhikari</strong> (BJP, won both Bhabanipur &amp; Nandigram; 1st BJP govt in WB).</li><li><strong>B–1:</strong> Tamil Nadu = CM <strong>C. Joseph Vijay</strong> (TVK, won Perambur &amp; Tiruchi East; 1st non-DMK/AIADMK govt since 1967).</li><li><strong>C–2:</strong> Kerala = CM <strong>V.D. Satheesan</strong> (Congress/UDF, MLA Paravur; LDF defeat leaves no Left govt in India for 1st time since 1977).</li><li><strong>D–3:</strong> Assam = CM <strong>Himanta Biswa Sarma</strong> (BJP, Jalukbari; 2nd consecutive term; BJP's 1st solo majority). (Plus Puducherry: N. Rangasamy of AINRC/NDA 18/30, 5th term!)</li></ul>", "elimination": "State-specific party tags solve all four in 2 seconds: DMK/AIADMK → Tamil Nadu (B–1, eliminates B & C), LDF/Left → Kerala (C–2, eliminates D) → locks (A)!"}, {"id": 5, "type": "Statement-Based", "topic": "Supreme Court Landmark: Special Intensive Revision (SIR) of Electoral Rolls (27 May 2026)", "difficulty": "Tough", "stem": "<p>With reference to the Supreme Court's <strong>27 May 2026 ruling on the Special Intensive Revision (SIR) of electoral rolls</strong> (including in Bihar and West Bengal), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The Supreme Court upheld the Election Commission of India's constitutional power to conduct Special Intensive Revision (SIR) of electoral rolls.</li>\n            <li>The Court clarified that while the Election Commission may conduct a limited citizenship inquiry for roll inclusion, it cannot make a final legal determination of citizenship, and omission from an electoral roll does not affect a person's citizenship.</li>\n            <li>The Court held that an Aadhaar card serves as conclusive, standalone proof of Indian citizenship.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> SC upheld ECI's power to run SIR (including Bihar &amp; WB), permitting limited inquiry while barring final citizenship adjudication; roll omission does not revoke citizenship.<br><strong>Statement 3 is incorrect:</strong> Classic Polity &amp; Aadhaar Act bedrock! The SC explicitly reiterated that <strong>Aadhaar is NOT proof of citizenship</strong> (it proves identity/residence only, under Section 9 of the Aadhaar Act)!", "elimination": "Every UPSC/BPSC aspirant knows <strong>Aadhaar is NOT proof of citizenship</strong>! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 6, "type": "Statement-Based", "topic": "Key National Appointments & Committee on Knowledge Systems (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following national appointments announced in <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Lyricist Prasoon Joshi (earlier CBFC Chairperson, 2017–2026) was appointed Chairman of Prasar Bharati (succeeding Navneet Kumar Sehgal), while former Prasar Bharati CEO Shashi Shekhar Vempati succeeded him as Chairperson of CBFC.</li>\n            <li>Dr Ashok Kumar Panda was appointed Chairman &amp; Managing Director of SAIL, and CBI Director Praveen Sood's tenure was extended by one year beyond 24 May 2026.</li>\n            <li>The <em>Committee on Knowledge Systems</em>—tasked with preparing an actionable policy paper on measuring the economic value of research, patents, digital, and traditional knowledge—is chaired by Ratan P. Watal.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three May 2026 appointment clusters are 100% accurate:<br>1. Iconic institutional swap: <strong>Prasoon Joshi → Prasar Bharati Chairman</strong>; <strong>Shashi Shekhar Vempati → CBFC Chairperson</strong>.<br>2. <strong>Dr Ashok Kumar Panda → CMD SAIL</strong>; <strong>Praveen Sood → CBI Director</strong> (+1 yr extension).<br>3. <strong>Ratan P. Watal</strong> (former Member Secretary, EAC-PM) → Chair, Committee on Knowledge Systems.", "elimination": "Notice the memorable Prasar Bharati ↔ CBFC role crossover between Prasoon Joshi and Shashi Shekhar Vempati, plus Ratan P. Watal (EAC-PM veteran) → <strong>All three</strong>."}, {"id": 7, "type": "Statement-Based", "topic": "BRICS FMs New Delhi & 3rd India–Nordic Summit Oslo (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following two major multilateral diplomatic summits held in <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>At the <em>BRICS Foreign Ministers' Meeting</em> held at Bharat Mandapam, New Delhi (14–15 May 2026; chaired by EAM S. Jaishankar under India's 2026 BRICS Chairship), members could not reach consensus on a Joint Statement, leading to issuance of a Chair's Statement instead.</li>\n            <li>At the <em>3rd India–Nordic Summit</em> in Oslo, Norway (19 May 2026; following Stockholm 2018 and Copenhagen 2022), India and the five Nordic nations (Denmark, Finland, Iceland, Norway, Sweden) upgraded ties to a 'Green Technology and Innovation Strategic Partnership', with Finland set to host the next summit.</li>\n            <li>Estonia and Latvia are among the five Nordic countries participating in the India–Nordic Summit.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> BRICS FMs at Bharat Mandapam issued a Chair's Statement; 3rd India–Nordic Summit (Oslo) upgraded ties to Green Tech &amp; Innovation Strategic Partnership (next host: Finland).<br><strong>Statement 3 is incorrect:</strong> Estonia and Latvia are <strong>Baltic</strong> states, NOT Nordic states! (The exact 5 Nordic countries are listed in Statement 2: Denmark, Finland, Iceland, Norway, Sweden.)", "elimination": "Statement 2 literally lists all five Nordic countries (Denmark, Finland, Iceland, Norway, Sweden), instantly proving Baltic states Estonia &amp; Latvia in Statement 3 wrong → (B)."}, {"id": 8, "type": "Statement-Based", "topic": "BPSC Special: Vietnam President To Lam's Visit & UAE Strategic Ties (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following bilateral diplomatic breakthroughs achieved by India in <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>During Vietnamese President To Lam's State Visit (5–7 May 2026)—which began at Bodh Gaya (Gayaji)—India and Vietnam established an Enhanced Comprehensive Strategic Partnership, Vietnam joined the Indo-Pacific Oceans Initiative (IPOI), and Nalanda University (Rajgir) signed an MoU with the Ho Chi Minh National Academy of Politics (Hanoi).</li>\n            <li>During PM Modi's 15 May 2026 visit to Abu Dhabi, India and the UAE signed a Framework for Strategic Defence Partnership, agreed to expand UAE's participation in India's Strategic Petroleum Reserves (SPR) to 30 million barrels, and operationalised the Virtual Trade Corridor via the <em>MAITRI</em> digital platform.</li>\n            <li>The UAE was the first country to partner with India in Strategic Petroleum Reserves (at Mangaluru in 2018), while Vietnam was India's first Comprehensive Strategic Partner in ASEAN (2016).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three bilateral &amp; Bihar-heritage diplomatic milestones are 100% accurate:<br>1. <strong>Vietnam President To Lam (5–7 May):</strong> Started at <strong>Bodh Gaya</strong>; Enhanced CSP; Vietnam joined IPOI; <strong>Nalanda University–Hanoi</strong> MoU.<br>2. <strong>UAE (15 May, Abu Dhabi):</strong> Strategic Defence Partnership + <strong>30 million barrels SPR</strong> + <strong>MAITRI</strong> (Master Application for International Trade and Regulatory Interface) Virtual Trade Corridor.<br>3. Static firsts: UAE = 1st SPR partner (Mangaluru, 2018); Vietnam = 1st ASEAN CSP (2016).", "elimination": "Both Bihar ties (Bodh Gaya + Nalanda University) and exact historical firsts (UAE Mangaluru SPR 2018; Vietnam ASEAN CSP 2016) check out cleanly → <strong>All three</strong>."}, {"id": 9, "type": "Statement-Based", "topic": "Science & Genetics: UMMID Programme (21 May 2026)", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Unique Methods of Management of Inherited Disorders (UMMID) Programme</strong> dedicated to the nation on 21 May 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Implemented by the Department of Biotechnology (Ministry of Science and Technology), it builds a national network for managing rare inherited genetic disorders.</li>\n            <li>It provides affordable genetic testing, prenatal and newborn screening, genetic counselling, and specialised training for doctors.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> DBT's <strong>UMMID</strong> network tackles India's burden of inherited genetic disorders (such as thalassemia, sickle cell disease, and metabolic disorders) via affordable prenatal/newborn screening, genetic counselling, and clinician training.", "elimination": "UMMID literally expands to <em>Unique Methods of Management of Inherited Disorders</em> under DBT—both statements describe it accurately → (C)."}, {"id": 10, "type": "Statement-Based", "topic": "BPSC Special: Census 2027 Self-Enumeration & Bihar House-Listing Dates", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Census 2027 Self-Enumeration Portal (se.census.gov.in)</strong> by the Ministry of Home Affairs, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It allows households to optionally fill in their own Phase-I census details online across 33 questions covering house structure, amenities, and assets.</li>\n            <li>Census 2027 is the 16th Census of India overall and the 8th Census since Independence.</li>\n            <li>In Bihar, Phase-I door-to-door house-listing was scheduled from 2 to 31 May 2026.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Census 2027 anchors (including Bihar's exact May 2026 house-listing dates!) are exact: 33 questions online, 16th Census overall / 8th post-Independence, and Bihar door-to-door house-listing = <strong>2–31 May 2026</strong>.", "elimination": "Count post-Independence censuses: 1951 (1), 1961 (2), 1971 (3), 1981 (4), 1991 (5), 2001 (6), 2011 (7), 2027 (<strong>8th</strong>)! All three hold → <strong>All three</strong>."}, {"id": 11, "type": "Assertion-Reason", "topic": "Supreme Court Stray-Dog Ruling (19 May 2026) & Article 21", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the Supreme Court's <strong>19 May 2026 ruling on stray dogs</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The Supreme Court permitted humane euthanasia for rabies-infected, incurably ill, or dangerously aggressive stray dogs.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The Court held that the fundamental right to life under Article 21 encompasses citizens' right to move freely in public spaces without fear of stray dog bites.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Grounding human safety in public spaces within Article 21 directly underpinned the Court's calibrated allowance for euthanising rabid, incurably ill, or dangerous stray dogs.", "elimination": "Balancing animal welfare with citizens' Article 21 right to move safely in public spaces directly explains the Court's narrow carve-out → (A)."}, {"id": 12, "type": "Pair-Based", "topic": "2026 Assembly Elections: Constituencies of Newly Elected Chief Ministers", "difficulty": "Tough", "stem": "<p>Consider the following pairs of Chief Ministers sworn in after the <strong>May 2026 Assembly Elections</strong> and their winning constituencies:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Chief Minister (State/UT)</th><th>Winning Constituency / Constituencies</th></tr></thead>\n            <tbody>\n                <tr><td>1. Suvendu Adhikari (West Bengal)</td><td>Bhabanipur and Nandigram (won both)</td></tr>\n                <tr><td>2. C. Joseph Vijay (Tamil Nadu)</td><td>Perambur and Tiruchi East (won both)</td></tr>\n                <tr><td>3. Himanta Biswa Sarma (Assam)</td><td>Jalukbari</td></tr>\n                <tr><td>4. N. Rangasamy (Puducherry, 5th term)</td><td>Paravur</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Suvendu Adhikari won both Bhabanipur (defeating Mamata Banerjee) and Nandigram.</li><li><strong>Pair 2 (Correct):</strong> C. Joseph Vijay won both Perambur and Tiruchi East.</li><li><strong>Pair 3 (Correct):</strong> Himanta Biswa Sarma represents Jalukbari.</li><li><strong>Pair 4 (Incorrect):</strong> Constituency swap! <strong>Paravur</strong> is Kerala CM <strong>V.D. Satheesan's</strong> seat; Puducherry CM <strong>N. Rangasamy</strong> won both <strong>Thattanchavady and Mangalam</strong>!</li></ul>", "elimination": "Paravur is in Ernakulam district of <strong>Kerala</strong> (V.D. Satheesan's seat), NOT Puducherry! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 13, "type": "Analytical", "topic": "PM-AJAY Scheme: Three Core Components", "difficulty": "Moderate", "stem": "<p>The Ministry of Social Justice and Empowerment launched the <strong>PM-AJAY Portal and AJAY mobile app</strong> on 26 May 2026 to digitise village-level planning for Scheduled Castes' socio-economic development. Which of the following is <strong>NOT</strong> one of the three core components of PM-AJAY?</p>", "options": ["Adarsh Gram (Model Village)", "Grants-in-Aid", "Hostels", "Deep-Sea Mining Royalties"], "answer": 3, "explanation": "<strong>Option (D) is NOT a component:</strong> PM-AJAY (PM Anusuchit Jaati Abhyuday Yojana) merged three existing SC welfare schemes into its three exact components: (1) <strong>Adarsh Gram</strong>, (2) <strong>Grants-in-Aid</strong> for district/state-level projects, and (3) <strong>Hostels</strong> for SC students.", "elimination": "Options (A), (B), and (C) form all 3 merged components of PM-AJAY, while deep-sea mining has zero link to SC social welfare → (D)."}, {"id": 14, "type": "Statement-Based", "topic": "National Campaigns: Yoga 365, BBSC 2026 & Jan Bhagidari Abhiyan", "difficulty": "Moderate", "stem": "<p>Consider the following national campaigns launched in <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Yoga 365</em> is a campaign by the Ministry of Ayush with the Morarji Desai National Institute of Yoga (MDNIY) to integrate yoga into daily life.</li>\n            <li><em>Bharatiya Bhasha Summer Camp (BBSC) 2026</em> (launched 13 May by the Ministry of Education) promotes multilingualism among school students.</li>\n            <li><em>Jan Bhagidari Abhiyan – Sabse Door, Sabse Pehle</em> ('the farthest, first'; 18–25 May 2026) is a nationwide drive by the Ministry of Tribal Affairs delivering government schemes to remote tribal villages.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three May 2026 ministry campaigns are exact: Yoga 365 (Ayush + MDNIY), BBSC 2026 (Ministry of Education), and <em>Jan Bhagidari Abhiyan – Sabse Door, Sabse Pehle</em> (Ministry of Tribal Affairs).", "elimination": "Every ministry–mandate pairing (Ayush/MDNIY, Education/Bharatiya Bhasha, Tribal Affairs/remote tribal villages) is 100% consistent → <strong>All three</strong>."}, {"id": 15, "type": "Statement-Based", "topic": "Ayush Anudan Portal & India–New Zealand Traditional Medicine Annexe", "difficulty": "Moderate", "stem": "<p>Consider the following two Ayush &amp; traditional-medicine milestones reported in <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Launched on 19 May 2026, the <em>Ayush Anudan Portal</em> digitises grant proposals under the Central Sector schemes of the Ministry of Ayush, replacing paper-based applications.</li>\n            <li>Under the India–New Zealand Free Trade Agreement, New Zealand agreed for the first time to include a dedicated <em>Health and Traditional Medicine Annexe</em> in an FTA with India.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Both the paperless <em>Ayush Anudan</em> (<em>Anudan</em> = grant!) portal and New Zealand's pioneering Health &amp; Traditional Medicine Annexe in the India–NZ FTA are exact May 2026 highlights.", "elimination": "Both Ayush digital governance and FTA traditional-medicine diplomacy facts check out cleanly → (C)."}, {"id": 16, "type": "Statement-Based", "topic": "India–Caribbean Outreach: EAM S. Jaishankar's Visit to Jamaica", "difficulty": "Moderate", "stem": "<p>From 2 to 4 May 2026, External Affairs Minister S. Jaishankar undertook the <strong>first-ever bilateral visit by an Indian External Affairs Minister</strong> to which Caribbean nation?</p>", "options": ["Jamaica", "Guyana", "Trinidad and Tobago", "Barbados"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> EAM S. Jaishankar paid the first-ever bilateral visit by an Indian External Affairs Minister to <strong>Jamaica</strong> from 2 to 4 May 2026.", "elimination": "Remember PM Modi and earlier EAMs visited Guyana/Barbados/Trinidad, whereas 2–4 May 2026 marked the 1st-ever Indian EAM bilateral visit to <strong>Jamaica</strong> → (A)."}, {"id": 17, "type": "Statement-Based", "topic": "Historic Political Milestones of 2026 Assembly Elections", "difficulty": "Tough", "stem": "<p>Which of the following historic electoral firsts occurred in the <strong>May 2026 State Assembly election results</strong>?</p>\n        <ol class=\"stmt-list\">\n            <li>For the first time since 1977, no Indian State has a Left Front government (following LDF's defeat in Kerala).</li>\n            <li>For the first time since 1967, Tamil Nadu formed a government outside the two Dravidian parties—DMK and AIADMK—led by TVK founder C. Joseph Vijay.</li>\n            <li>West Bengal got its first-ever BJP government (208 of 294 seats), while Assam gave the BJP its first-ever majority on its own (82 of 126 seats).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the electoral milestones given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three watershed electoral milestones of 4 May 2026 are 100% accurate:<br>1. No Left govt in any Indian state since <strong>1977</strong> (when Jyoti Basu first became WB CM).<br>2. 1st non-DMK/AIADMK govt in Tamil Nadu since <strong>1967</strong> (when Annadurai's DMK first won).<br>3. 1st BJP govt in West Bengal (208/294) &amp; 1st solo BJP majority in Assam (82/126).", "elimination": "Historical anchors verify both years cleanly: 1967 = dawn of Dravidian rule in TN; 1977 = start of continuous Left rule in WB/Tripura/Kerala → <strong>All three</strong>."}, {"id": 18, "type": "Pair-Based", "topic": "Digital Platforms & Exact Linkages (Test 37)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of newly launched platforms/corridors and their technical anchors:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Platform / System</th><th>Technical Anchor</th></tr></thead>\n            <tbody>\n                <tr><td>1. Swasth Bharat Portal</td><td>Linked with 14-digit Ayushman Bharat Health Account (ABHA) ID</td></tr>\n                <tr><td>2. JANANI maternal/newborn platform</td><td>Linked with U-WIN (vaccination) &amp; POSHAN (nutrition) platforms</td></tr>\n                <tr><td>3. India–UAE Virtual Trade Corridor</td><td>Operates on MAITRI (Master Application for International Trade &amp; Regulatory Interface)</td></tr>\n                <tr><td>4. SHATAYU Dashboard (MoSJE)</td><td>Tracks tiger density across India's 58 Tiger Reserves</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> ABHA = 14-digit digital health ID linked to Swasth Bharat Portal.</li><li><strong>Pair 2 (Correct):</strong> JANANI linked to U-WIN &amp; POSHAN.</li><li><strong>Pair 3 (Correct):</strong> India–UAE Virtual Trade Corridor runs on MAITRI.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>SHATAYU</strong> (<em>Shat</em> = 100, <em>Ayu</em> = age/lifespan!) is MoSJE's dashboard displaying <strong>district-wise availability of carers for senior citizens</strong> (launched with JEEVAN App)—nothing to do with tigers!</li></ul>", "elimination": "Sanskrit root <em>Shatayu</em> ('living 100 years') + Ministry of Social Justice &amp; Empowerment instantly identify elderly care, NOT Tiger Reserves! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 19, "type": "Analytical", "topic": "North-East USP Missions: The Fifth State (Sikkim)", "difficulty": "Moderate", "stem": "<p>Alongside Mizoram (pharma-grade ginger), Nagaland (Arabica &amp; Robusta coffee), Arunachal Pradesh (kiwi), and Tripura (GI-tagged Queen pineapple), MDoNER launched a 5th USP value-chain mission in May 2026 for <strong>Sikkim</strong>. What is the focus of Sikkim's mission?</p>", "options": ["Organic produce (Mission Sikkim Organics)", "Deep-sea marine tuna exports", "Desert bajra and castor oil", "Offshore oil refining"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Building on Sikkim's status as India's (and the world's) first 100% organic state, MDoNER launched <strong>Mission Sikkim Organics</strong>.", "elimination": "Landlocked Himalayan Sikkim obviously has no deep-sea tuna (B), desert bajra (C), or offshore oil (D), and is globally famous for organic farming → (A)."}, {"id": 20, "type": "Statement-Based", "topic": "Puducherry Assembly Elections 2026", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Puducherry Union Territory Assembly elections (May 2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The NDA retained power winning 18 of the 30 seats (AINRC 12, BJP 4, AIADMK 1, Latchiya Jananayaga Katchi 1).</li>\n            <li>AINRC founder N. Rangasamy became Chief Minister for a 5th term after winning both the Thattanchavady and Mangalam seats.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> NDA won 18/30 seats in Puducherry (Congress alliance 6, TVK+ally 3, Independents 3), returning N. Rangasamy (AINRC) as CM for a 5th term.", "elimination": "Quick seat math confirms Statement 1: 12 + 4 + 1 + 1 = <strong>18 seats</strong> (out of 30 elected Puducherry seats) → (C)."}, {"id": 21, "type": "Statement-Based", "topic": "India–Nordic Summit Chronology (2018–2026)", "difficulty": "Tough", "stem": "<p>Which of the following correctly lists the host cities of the <strong>1st, 2nd, and 3rd India–Nordic Summits</strong> along with the announced host country for the <strong>4th Summit</strong>?</p>", "options": ["1st: Stockholm (2018) → 2nd: Copenhagen (2022) → 3rd: Oslo (2026) → Next: Finland", "1st: Oslo (2018) → 2nd: Helsinki (2022) → 3rd: Stockholm (2026) → Next: Denmark", "1st: Reykjavik (2018) → 2nd: Oslo (2022) → 3rd: Copenhagen (2026) → Next: Sweden", "1st: New Delhi (2018) → 2nd: Mumbai (2022) → 3rd: Oslo (2026) → Next: Norway"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The rotating Nordic capitals hosting the India–Nordic Summit are: <strong>1st Stockholm, Sweden (2018) → 2nd Copenhagen, Denmark (2022) → 3rd Oslo, Norway (19 May 2026) → Next: Finland</strong>.", "elimination": "Knowing the 3rd summit was just held in <strong>Oslo (May 2026)</strong> eliminates (B) and (C), and the summits rotate across Nordic capitals (not New Delhi/Mumbai, eliminating D) → locks (A)!"}, {"id": 22, "type": "Statement-Based", "topic": "India's Strategic Petroleum Reserves (SPR) & UAE Partnership", "difficulty": "Moderate", "stem": "<p>With reference to India's <strong>Strategic Petroleum Reserves (SPR)</strong> partnership with the UAE (expanded on 15 May 2026), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>In 2018, the UAE became the first country to partner with India in Strategic Petroleum Reserves (at Mangaluru).</li>\n            <li>On 15 May 2026 in Abu Dhabi, both countries signed an MoU to expand UAE's participation in India's SPR to 30 million barrels of crude oil.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> ADNOC (UAE) first partnered with ISPRL at the Mangaluru cavern in 2018, and the 15 May 2026 MoU scales UAE's SPR participation up to 30 million barrels.", "elimination": "Mangaluru (Karnataka), Padur (Karnataka), and Visakhapatnam (AP) are India's Phase-I SPR caverns, with UAE as the pioneering Mangaluru partner → (C)."}, {"id": 23, "type": "Statement-Based", "topic": "BPSC Special: Bihar Link in Vietnam President To Lam's State Visit", "difficulty": "Moderate", "stem": "<p>Which of the following Bihar locations featured prominently during Vietnamese President <strong>To Lam's State Visit to India (5–7 May 2026)</strong>?</p>\n        <ol class=\"stmt-list\">\n            <li>Bodh Gaya (Gayaji), where President To Lam's State Visit began.</li>\n            <li>Nalanda University, Rajgir (Nalanda), which signed an MoU with the Ho Chi Minh National Academy of Politics, Hanoi.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Vietnam's deep Buddhist cultural ties with Bihar were highlighted by President To Lam opening his State Visit at <strong>Bodh Gaya</strong> and signing a <strong>Nalanda University – Ho Chi Minh National Academy of Politics</strong> MoU.", "elimination": "Both Buddhist-diplomacy anchors in Bihar (Bodh Gaya + Nalanda University, Rajgir) match cleanly → (C)."}, {"id": 24, "type": "Pair-Based", "topic": "May 2026 Senior Appointments Check (Test 37)", "difficulty": "Moderate", "stem": "<p>Consider the following pairs of May 2026 appointments and organisations:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Person</th><th>Appointment / Role</th></tr></thead>\n            <tbody>\n                <tr><td>1. Prasoon Joshi</td><td>Chairman, Prasar Bharati</td></tr>\n                <tr><td>2. Shashi Shekhar Vempati</td><td>Chairperson, Central Board of Film Certification (CBFC)</td></tr>\n                <tr><td>3. Dr Ashok Kumar Panda</td><td>Chairman &amp; Managing Director, SAIL</td></tr>\n                <tr><td>4. Ratan P. Watal</td><td>Director, Central Bureau of Investigation (CBI)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Prasoon Joshi = Chairman, Prasar Bharati.</li><li><strong>Pair 2 (Correct):</strong> Shashi Shekhar Vempati = Chairperson, CBFC.</li><li><strong>Pair 3 (Correct):</strong> Dr Ashok Kumar Panda = CMD, SAIL.</li><li><strong>Pair 4 (Incorrect):</strong> Person swap! <strong>Praveen Sood</strong> is Director of the CBI (extended by 1 year beyond 24 May 2026), whereas <strong>Ratan P. Watal</strong> chairs the <strong>Committee on Knowledge Systems</strong>!</li></ul>", "elimination": "Praveen Sood is India's well-known CBI Director (not Ratan P. Watal, former Finance Secretary &amp; EAC-PM Member Secretary)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 25, "type": "Statement-Based", "topic": "BRICS 2026 Chairship & Bharat Mandapam", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>BRICS Foreign Ministers' Meeting</strong> held on 14–15 May 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>It was held at Bharat Mandapam, New Delhi under India's BRICS Chairship for 2026 and chaired by External Affairs Minister S. Jaishankar.</li>\n            <li>Because member states could not reach agreement on a Joint Statement, a Chair's Statement was issued instead.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> India holds the 2026 BRICS Chairship, and the 14–15 May FMs meeting at Bharat Mandapam concluded with a Chair's Statement due to lack of consensus on a joint communiqué.", "elimination": "India is the 2026 BRICS Chair (following Brazil 2025), and both statements accurately record the New Delhi meeting → (C)."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_37";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 37? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 37 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

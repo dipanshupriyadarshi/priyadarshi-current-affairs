@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 15 — Defence Exercises, BharatGen, Semiconductors, Health AI &amp; Infra (Feb 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 15 / 50</span>
+        <span>Defence Exercises, BharatGen, Semiconductors, Health AI &amp; Infra — February 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 15</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 15 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Defence Exercises, BharatGen, Semiconductors, Health AI &amp; Infra — February 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 15</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Indian Navy: International Fleet Review (IFR) 2026 & MILAN 2026", "difficulty": "Tough", "stem": "<p>With reference to the <strong>International Fleet Review (IFR) 2026</strong> and <strong>Exercise MILAN 2026</strong> hosted by the Indian Navy at Visakhapatnam in February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>IFR 2026 (18 February 2026, theme: <em>'United Through Oceans'</em>) was India's third IFR (after Mumbai in 2001 and Visakhapatnam in 2016) and was reviewed by President Droupadi Murmu from INS Sumedha with 74 nations participating.</li>\n            <li>Exercise MILAN 2026 (15–25 February 2026, theme: <em>'Camaraderie, Cooperation, Collaboration'</em>) was the 13th edition (first held in 1995), inaugurated on 19 February by Defence Minister Rajnath Singh, featuring 74 countries—the largest ever.</li>\n            <li>Both IFR 2026 and Exercise MILAN 2026 were hosted by the Western Naval Command at Mumbai.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> 3rd IFR (after Mumbai 2001 &amp; Vizag 2016) reviewed by President Murmu from <strong>INS Sumedha</strong>; 13th MILAN (since 1995) inaugurated by Rajnath Singh; both saw <strong>74 countries</strong> participate.<br><strong>Statement 3 is incorrect:</strong> Both were hosted at <strong>Visakhapatnam (Andhra Pradesh)</strong> under the <strong>Eastern Naval Command</strong>—not Western Naval Command at Mumbai!", "elimination": "Notice Statement 3 contradicts the question stem itself ('at Visakhapatnam')! Visakhapatnam is the HQ of the <strong>Eastern Naval Command</strong>. Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 2, "type": "Match the Following", "topic": "Bilateral Military Exercises (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Military Exercise — February 2026)</strong> with <strong>List-II (Partner Country &amp; Venue)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Exercise)</th><th>List-II (Partner Country &amp; Venue)</th></tr></thead>\n            <tbody>\n                <tr><td>A. 16th Exercise Vajra Prahar</td><td>1. Japan (JGSDF) — Foreign Training Node, Chaubattia (Uttarakhand)</td></tr>\n                <tr><td>B. 7th Exercise Dharma Guardian</td><td>2. Kyrgyzstan (Special Forces) — Missamari (Assam)</td></tr>\n                <tr><td>C. 13th Exercise KHANJAR</td><td>3. Thailand (RTAF) — In-situ air exercise over Indian Ocean Region</td></tr>\n                <tr><td>D. IAF–RTAF In-situ Exercise</td><td>4. USA (Army Green Berets) — Bakloh (Himachal Pradesh)</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-1, C-2, D-3", "A-4, B-2, C-1, D-3", "A-1, B-4, C-2, D-3", "A-4, B-1, C-3, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> 16th Vajra Prahar (India–USA Special Forces / Green Berets) at Bakloh, Himachal Pradesh (24 Feb – 16 Mar 2026).</li><li><strong>B–1:</strong> 7th Dharma Guardian (India–Japan Army) at Chaubattia, Uttarakhand (24 Feb – 9 Mar 2026).</li><li><strong>C–2:</strong> 13th KHANJAR (India–Kyrgyzstan Special Forces) at Missamari, Assam (4–17 Feb 2026).</li><li><strong>D–3:</strong> IAF–Royal Thai Air Force In-situ Exercise over IOR (9–12 Feb 2026; IAF flew from Andaman &amp; Nicobar bases).</li></ul>", "elimination": "Evergreen exercise pairs make this effortless: Vajra Prahar = USA (<strong>A–4</strong>, eliminates C), Dharma Guardian = Japan (<strong>B–1</strong>, eliminates B), KHANJAR = Kyrgyzstan (<strong>C–2</strong>, eliminates D) → locks (A)!"}, {"id": 3, "type": "Statement-Based", "topic": "Maritime Security, Rafale DAC & SFDR Propulsion", "difficulty": "Tough", "stem": "<p>Consider the following defence milestones of February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 11 February 2026, the Indian Navy took command of <em>Combined Task Force (CTF) 154</em>—the training task force of the 47-nation Combined Maritime Forces (headquartered at Manama, Bahrain)—for the first time.</li>\n            <li>On 12 February 2026, the Defence Acquisition Council (DAC, chaired by Defence Minister Rajnath Singh) granted Acceptance of Necessity (AoN) for procuring 114 Rafale Multi Role Fighter Aircraft (MRFA) made by Dassault Aviation (France) for the IAF.</li>\n            <li>On 3 February 2026, DRDO demonstrated its <em>Solid Fuel Ducted Ramjet (SFDR)</em> propulsion technology for long-range air-to-air missiles from the Integrated Test Range (ITR), Chandipur (Odisha).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three February 2026 defence developments are exact:<br>1. <strong>CTF 154 (11 Feb 2026):</strong> First-ever Indian Navy command of CMF's maritime training task force (47 nations; HQ Manama, Bahrain).<br>2. <strong>DAC AoN (12 Feb 2026):</strong> 114 Dassault Rafale MRFA for IAF.<br>3. <strong>SFDR (3 Feb 2026):</strong> DRDO demonstrated ramjet propulsion for long-range air-to-air missiles at ITR Chandipur, Odisha.", "elimination": "Check every technical anchor: CMF HQ = Manama, Bahrain; DAC Chair = Defence Minister; SFDR = air-to-air missile propulsion (like Astra Mk-3) tested at ITR Chandipur. All three check out → <strong>All three</strong>."}, {"id": 4, "type": "Statement-Based", "topic": "Sovereign AI: BharatGen & Param-2", "difficulty": "Tough", "stem": "<p>With reference to <strong>BharatGen (Bharat GenAI)</strong> showcased at the India AI Impact Summit 2026 in New Delhi, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is India's first government-owned sovereign Large Language Model (LLM) built specifically for Indian languages by a consortium led by IIT Bombay.</li>\n            <li>It was developed under the National Mission on Interdisciplinary Cyber-Physical Systems (NM-ICPS) and taken forward through the IndiaAI Mission.</li>\n            <li>Its text foundation model, <em>Param-2</em> (launched by PM Modi), supports all 22 scheduled Indian languages.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three facts regarding <strong>BharatGen</strong> are completely accurate:<br>1. India's 1st government-owned sovereign LLM; consortium led by <strong>IIT Bombay</strong>.<br>2. Developed under DST's <strong>NM-ICPS</strong> and advanced via the <strong>IndiaAI Mission</strong>.<br>3. Text foundation model <strong><em>Param-2</em></strong> covers all <strong>22 scheduled Indian languages</strong> (Eighth Schedule).", "elimination": "Verify the institutional chain: IIT Bombay leads BharatGen (under NM-ICPS + IndiaAI), and 22 scheduled languages matches India's Eighth Schedule count. No traps → (D)."}, {"id": 5, "type": "Statement-Based", "topic": "Semiconductor Ecosystem: Micron Sanand & HCL–Foxconn Jewar", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two major semiconductor facilities in India highlighted in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>USA firm Micron's Assembly, Test, Marking and Packaging (ATMP) plant at Sanand (Gujarat)—the first proposal approved under ISM with an outlay of over ₹22,500 crore—was inaugurated by PM Modi on 28 February 2026, beginning commercial production and shipment of India's first made-in-India semiconductor memory modules.</li>\n            <li>The HCL–Foxconn OSAT (Outsourced Semiconductor Assembly and Test) plant at Jewar (Uttar Pradesh), developed by their joint venture <em>India Chip Pvt Ltd</em> (groundbreaking 21 February 2026), will manufacture display driver chips with a capacity of 20,000 wafers per month.</li>\n            <li>Both Micron's Sanand plant and the HCL–Foxconn Jewar plant are full front-end silicon wafer fabrication foundries (fabs) producing 2-nanometre logic processors.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Micron ATMP at Sanand (₹22,500+ cr, 28 Feb 2026 — memory modules) and HCL–Foxconn OSAT at Jewar (<em>India Chip Pvt Ltd</em>, 21 Feb 2026 — display driver chips, 20,000 wafers/month).<br><strong>Statement 3 is incorrect:</strong> Technical contradiction! Both ATMP and OSAT are <strong>back-end assembly, testing, and packaging plants</strong>—NOT front-end 2nm wafer fabrication foundries!", "elimination": "Statements 1 and 2 explicitly label the plants <strong>ATMP</strong> (Assembly, Test, Marking &amp; Packaging) and <strong>OSAT</strong> (Outsourced Semiconductor Assembly &amp; Test)—directly contradicting 'front-end 2nm logic foundry' in Statement 3! Eliminating 3 knocks out (C) and (D)."}, {"id": 6, "type": "Statement-Based", "topic": "Aerospace & Industry Firsts: Airbus H125 FAL", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Airbus H125 Final Assembly Line (FAL)</strong> inaugurated virtually from Mumbai by PM Modi and French President Emmanuel Macron on 17 February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Located at Vemagal in Kolar district (Karnataka), it is India's first private-sector helicopter final assembly line, operated by Tata Advanced Systems Limited (TASL).</li>\n            <li>The Airbus H125 light utility helicopter holds the distinction of being the only helicopter to have landed on the summit of Mount Everest.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> TASL's Airbus H125 FAL at Vemagal (Kolar district, Karnataka)—India's first private-sector helicopter FAL—was virtually inaugurated by PM Modi &amp; President Macron on 17 Feb 2026; the H125 is famously the only helicopter to land atop Mount Everest.", "elimination": "Tata–Airbus already runs India's 1st private fixed-wing aircraft FAL (C-295 in Vadodara) and now its 1st private helicopter FAL (H125 in Vemagal, Kolar, Karnataka). Both statements are exact → (C)."}, {"id": 7, "type": "Match the Following", "topic": "Industry, AI & Financial Firsts (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Platform / Product / Initiative — Feb 2026)</strong> with <strong>List-II (Exact Description)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Item)</th><th>List-II (Description)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Bharat Taxi</td><td>1. Social media platform built exclusively for AI agents where humans can only observe</td></tr>\n                <tr><td>B. Moltbook</td><td>2. AI smart glasses launched by Indian firm Sarvam AI</td></tr>\n                <tr><td>C. Sarvam Kaze</td><td>3. World's first &amp; largest cooperative-based driver-owned ride-hailing platform (Delhi-NCR &amp; Gujarat)</td></tr>\n                <tr><td>D. LIC Mutual Fund (South Delhi branch, 9 Feb 2026)</td><td>4. India's first asset management company branch run wholly by women</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <em>Bharat Taxi</em> launched by Union Cooperation Minister Amit Shah on 5 Feb 2026 in New Delhi (initial rollout: Delhi-NCR &amp; Gujarat).</li><li><strong>B–1:</strong> <em>Moltbook</em> is an AI-agents-only social network.</li><li><strong>C–2:</strong> <em>Sarvam Kaze</em> = AI smart glasses by Sarvam AI.</li><li><strong>D–4:</strong> LIC Mutual Fund opened India's first all-women AMC branch in South Delhi on 9 Feb 2026.</li></ul>", "elimination": "Name cues solve all four cleanly: <em>Taxi</em> → ride-hailing (A–3, eliminates C), <em>Sarvam</em> → Sarvam AI (C–2, eliminates B & D). Only (A) remains!"}, {"id": 8, "type": "Statement-Based", "topic": "Health & Medicine: Nafithromycin & Td Vaccine", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two indigenous medical breakthroughs highlighted in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Nafithromycin</em> is India's first indigenous antibiotic (a new macrolide), developed by the Wockhardt group with Phase III clinical trials part-funded by BIRAC, to treat Community Acquired Bacterial Pneumonia (CABP) in adults.</li>\n            <li>The made-in-India Tetanus and Adult Diphtheria (Td) vaccine—manufactured by the Central Research Institute (CRI), Kasauli (Himachal Pradesh) and launched on 21 February 2026 by Health Minister J.P. Nadda—replaces the Tetanus Toxoid (TT) vaccine in the Universal Immunization Programme (UIP).</li>\n            <li><em>Nafithromycin</em> is an antiviral drug designed specifically for treating seasonal influenza.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Nafithromycin (Wockhardt + BIRAC) is India's 1st indigenous macrolide antibiotic for adult CABP; CRI Kasauli's Td vaccine replaces TT in the UIP.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 1—the suffix <em>'-mycin'</em> marks a macrolide <strong>antibiotic</strong> (for bacterial pneumonia), NOT an antiviral!", "elimination": "Biology/pharmacology cue: '-mycin' (like azithromycin, erythromycin, <strong>nafithromycin</strong>) is a macrolide <strong>antibiotic</strong> targeting bacteria, never a viral flu drug! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 9, "type": "Statement-Based", "topic": "Health AI Frameworks: SAHI & BODH", "difficulty": "Tough", "stem": "<p>With reference to <strong>SAHI</strong> and <strong>BODH</strong>, launched by Union Health Minister J.P. Nadda at the India AI Impact Summit (17 February 2026), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li><em>SAHI</em> (Strategy for Artificial Intelligence in Healthcare for India) serves as the national guidance framework for safe and ethical deployment of AI in healthcare.</li>\n            <li><em>BODH</em> (Benchmarking Open Data Platform for Health AI), developed jointly by IIT Kanpur and the National Health Authority (NHA), tests health AI models on real health data without exposing or sharing the underlying patient data.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Launched on 17 Feb 2026 at the India AI Impact Summit, <strong>SAHI</strong> provides the ethical/safety governance framework for healthcare AI, while <strong>BODH</strong> (IIT Kanpur + NHA) enables privacy-preserving benchmarking of health AI models against real-world data without sharing raw patient data.", "elimination": "Decode both acronyms letter by letter: S-A-H-I (Strategy for AI in Healthcare for India) &amp; B-O-D-H (Benchmarking Open Data Platform for Health AI). Both match cleanly with NHA + IIT Kanpur → (C)."}, {"id": 10, "type": "Statement-Based", "topic": "Palaeontology & Gondwanaland: Glossopteris & Spinosaurus", "difficulty": "Tough", "stem": "<p>Consider the following scientific discoveries reported in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>A study led by the Birbal Sahni Institute of Palaeosciences (BSIP) discovered the first-ever juvenile male cone fossil of <em>Glossopteris</em> (an extinct Gondwanaland seed plant) in the Damodar Basin at Ashoka Coal Mine, Jharkhand, dated to about 290 million years ago.</li>\n            <li>Fossils of a new species of <em>Spinosaurus</em>—among the largest carnivorous dinosaurs—were discovered in the Sahara Desert of Niger.</li>\n            <li><em>Glossopteris</em> fossils provide geological evidence that peninsular India was part of the northern supercontinent Laurasia rather than Gondwanaland.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> BSIP found the 290-million-year-old juvenile male cone of <em>Glossopteris</em> at Ashoka Coal Mine, Jharkhand (Damodar Basin); a new <em>Spinosaurus</em> species was found in the Sahara Desert, Niger.<br><strong>Statement 3 is incorrect:</strong> NCERT Class 11 Geography bedrock! <em>Glossopteris</em> flora is the signature fossil proof of the southern supercontinent <strong>Gondwanaland</strong> (India, Africa, Antarctica, Australia, South America)—NOT Laurasia!", "elimination": "Classic NCERT Continental Drift Theory (Wegener): <em>Glossopteris</em> = <strong>Gondwanaland</strong> (southern continents), NEVER Laurasia! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 11, "type": "Assertion-Reason", "topic": "Northeast Mega-Infra: Gohpur–Numaligarh Underwater Tunnel", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Gohpur–Numaligarh tunnel</strong> approved by the Cabinet Committee on Economic Affairs (CCEA) on 13 February 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Measuring 15.79 km under the Brahmaputra river in Assam, the Gohpur–Numaligarh project will be India's first—and the world's second—underwater road-cum-rail tunnel.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The project was approved solely by the Assam State Cabinet without Central Cabinet Committee (CCEA) involvement.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 2, "explanation": "<strong>Statement-I is correct:</strong> The 15.79 km Gohpur–Numaligarh underwater road-cum-rail tunnel beneath the Brahmaputra (Assam) is India's 1st and the world's 2nd underwater road-cum-rail tunnel.<br><strong>Statement-II is incorrect:</strong> It directly contradicts the stem—it was approved by the Union Government's <strong>Cabinet Committee on Economic Affairs (CCEA)</strong> on 13 Feb 2026.", "elimination": "Notice 'solely' + direct contradiction with the stem ('approved by CCEA')! Statement-II is blatantly false, instantly ruling out (A), (B), and (D) and locking (C)."}, {"id": 12, "type": "Pair-Based", "topic": "Space & Tech Headlines (February 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following pairs from February 2026 Science, Tech &amp; Space news:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Event / Entity</th><th>Associated Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. SpaceX acquires xAI (2 Feb 2026)</td><td>Elon Musk's space company acquired his AI company</td></tr>\n                <tr><td>2. EO-2 Satellite (12 Feb 2026)</td><td>Pakistan's second indigenous Earth Observation Satellite, launched from China's Yangjiang Seashore Launch Centre</td></tr>\n                <tr><td>3. Bharat Taxi (launched 5 Feb 2026)</td><td>Launched by Union Cooperation Minister Amit Shah in New Delhi</td></tr>\n                <tr><td>4. In-situ IAF–RTAF Air Exercise (9–12 Feb 2026)</td><td>Indian Air Force aircraft operated from airbases in Ladakh</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> SpaceX acquired xAI on 2 Feb 2026.</li><li><strong>Pair 2 (Correct):</strong> Pakistan's EO-2 satellite launched from China's Yangjiang Seashore Launch Centre on 12 Feb 2026.</li><li><strong>Pair 3 (Correct):</strong> Amit Shah launched Bharat Taxi on 5 Feb 2026 (cooperative mobility platform).</li><li><strong>Pair 4 (Incorrect):</strong> Geographic absurdity! In the IAF–Royal Thai Air Force exercise over the <strong>Indian Ocean Region</strong>, IAF aircraft flew from airbases in the <strong>Andaman and Nicobar Islands</strong> (right across the Andaman Sea from Thailand)—not Ladakh!</li></ul>", "elimination": "Map logic! Thailand borders the Andaman Sea, right next to the <strong>Andaman &amp; Nicobar Islands</strong>—flying fighters from Ladakh for an Indian Ocean in-situ exercise with Thailand makes zero geographical sense! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 13, "type": "Statement-Based", "topic": "IFR 2026 & MILAN 2026: Subtle Distinctions", "difficulty": "Tough", "stem": "<p>Compare <strong>International Fleet Review (IFR) 2026</strong> and <strong>Exercise MILAN 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>IFR 2026 was a ceremonial review of warships held on 18 February 2026 under the theme <em>'United Through Oceans'</em>, whereas Exercise MILAN 2026 (15–25 February 2026) was a multilateral naval exercise under the theme <em>'Camaraderie, Cooperation, Collaboration'</em>.</li>\n            <li>President Droupadi Murmu reviewed IFR 2026 aboard INS Sumedha, while Defence Minister Rajnath Singh inaugurated Exercise MILAN 2026 on 19 February.</li>\n            <li>Exercise MILAN was held for the very first time in 2016.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Exact themes, dates, and dignitaries (President Murmu on INS Sumedha for IFR; Rajnath Singh for MILAN).<br><strong>Statement 3 is incorrect:</strong> Year confusion! 2016 was the year of India's 2nd <em>IFR</em> at Visakhapatnam—whereas Exercise <strong>MILAN</strong> was first held way back in <strong>1995</strong> (making 2026 its 13th edition!).", "elimination": "Math check! If 2026 is the <strong>13th edition</strong> of biennial Exercise MILAN, it could not possibly have started only 10 years ago in 2016—it started in <strong>1995</strong>! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 14, "type": "Analytical", "topic": "Defence Diplomacy: Combined Task Force (CTF) 154", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Combined Task Force (CTF) 154</strong>, whose command the Indian Navy assumed for the first time on 11 February 2026, which of the following statements is <strong>NOT</strong> correct?</p>", "options": ["CTF 154 is the maritime security training task force of the Combined Maritime Forces (CMF).", "The Combined Maritime Forces (CMF) is a multinational maritime partnership comprising 47 nations.", "The headquarters of the Combined Maritime Forces (CMF) is located in Manama, Bahrain.", "CTF 154 is a bilateral India–France submarine combat wing headquartered at Visakhapatnam."], "answer": 3, "explanation": "<strong>Option (D) is NOT correct:</strong> CTF 154 is the multinational <em>training</em> task force of the 47-nation Combined Maritime Forces (CMF) headquartered at Manama, Bahrain—not a bilateral India–France submarine wing at Visakhapatnam.", "elimination": "Options (A)/(B)/(C) are mutually consistent and directly contradict Option (D) (47-nation Bahrain-based training force vs bilateral India–France submarine wing) → (D)."}, {"id": 15, "type": "Statement-Based", "topic": "Semiconductor Units: Locations & Products", "difficulty": "Moderate", "stem": "<p>Consider the following statements comparing India's two semiconductor milestones of February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Micron's ATMP facility at Sanand (Gujarat) produces semiconductor memory modules and was the first proposal approved under the India Semiconductor Mission (ISM).</li>\n            <li>The HCL–Foxconn joint venture (<em>India Chip Pvt Ltd</em>) OSAT facility at Jewar (Uttar Pradesh) will produce display driver chips for mobile phones, laptops, and vehicles.</li>\n            <li>Foxconn, HCL's joint venture partner in the Jewar plant, is a semiconductor company headquartered in South Korea.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Micron Sanand (memory modules, 1st ISM approval) and HCL–Foxconn Jewar (display driver chips).<br><strong>Statement 3 is incorrect:</strong> Country-swap trap! <strong>Foxconn</strong> is a global electronics giant from <strong>Taiwan</strong> (not South Korea!).", "elimination": "Everyone in tech/current affairs knows <strong>Foxconn = Taiwan</strong> (Samsung/SK Hynix are South Korea)! Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 16, "type": "Statement-Based", "topic": "Cooperative Mobility & Women in Finance", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding institutional firsts launched in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Bharat Taxi</em>—the world's first and largest cooperative-based, driver-owned ride-hailing platform—was launched on 5 February 2026 by Union Cooperation Minister Amit Shah, starting in Delhi-NCR and Gujarat.</li>\n            <li>LIC Mutual Fund became India's first asset management company to open a branch run wholly by women, inaugurated in South Delhi on 9 February 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> <em>Bharat Taxi</em> (driver-owned cooperative mobility app, launched by Cooperation Minister Amit Shah, starting in Delhi-NCR &amp; Gujarat) and LIC Mutual Fund's all-women AMC branch in South Delhi (9 Feb 2026) are both exact February 2026 firsts.", "elimination": "Notice the crisp ministry-to-initiative fit (Cooperation Minister Amit Shah → cooperative-based Bharat Taxi) and clear Delhi-NCR/South Delhi launch details → (C)."}, {"id": 17, "type": "Assertion-Reason", "topic": "Public Health: Switching from TT to Td Vaccine in UIP", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the indigenous <strong>Tetanus and Adult Diphtheria (Td) vaccine</strong> launched on 21 February 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Manufactured by the Central Research Institute (CRI), Kasauli (Himachal Pradesh), the indigenous Td vaccine replaces the standalone Tetanus Toxoid (TT) vaccine in India's Universal Immunization Programme (UIP).</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Unlike standalone TT, the Td vaccine provides dual protection against both tetanus and diphtheria for adolescents and adults.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Replacing TT with Td in the UIP ensures adolescents and adults receive booster immunity against <em>both</em> tetanus and diphtheria (as childhood diphtheria immunity wanes over time).", "elimination": "Ask 'Why is UIP replacing standalone TT with Td?' → Because Td protects adolescents and adults against <em>both</em> tetanus and diphtheria (Statement-II). Direct medical rationale → (A)."}, {"id": 18, "type": "Pair-Based", "topic": "Key Venues & Institutes (Test 15)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of February 2026 events/projects and their exact locations:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Project / Event / Facility</th><th>Exact Location</th></tr></thead>\n            <tbody>\n                <tr><td>1. Airbus H125 Helicopter Final Assembly Line (TASL)</td><td>Vemagal, Kolar district (Karnataka)</td></tr>\n                <tr><td>2. Central Research Institute (CRI) — indigenous Td vaccine</td><td>Kasauli (Himachal Pradesh)</td></tr>\n                <tr><td>3. Glossopteris juvenile male cone fossil (290 mn yrs old)</td><td>Ashoka Coal Mine, Jharkhand (Damodar Basin)</td></tr>\n                <tr><td>4. Gohpur–Numaligarh 15.79 km underwater tunnel</td><td>Under the Hooghly River, West Bengal</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Airbus H125 FAL = Vemagal, Kolar (Karnataka).</li><li><strong>Pair 2 (Correct):</strong> CRI = Kasauli (Himachal Pradesh).</li><li><strong>Pair 3 (Correct):</strong> <em>Glossopteris</em> juvenile male cone = Ashoka Coal Mine, Jharkhand (Damodar Basin).</li><li><strong>Pair 4 (Incorrect):</strong> River &amp; state swap! Gohpur and Numaligarh are in <strong>Assam</strong>, and the 15.79 km road-cum-rail tunnel passes under the <strong>Brahmaputra River</strong>—not the Hooghly in West Bengal!</li></ul>", "elimination": "Remember Numaligarh (famous for Numaligarh Refinery &amp; Kaziranga NH-715!) is in <strong>Assam</strong> along the <strong>Brahmaputra</strong>—never West Bengal/Hooghly! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 19, "type": "Statement-Based", "topic": "Defence Exercises: Edition & Forces Check", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's joint military exercises conducted in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The 16th edition of <em>Exercise Vajra Prahar</em> involved Indian Army Special Forces and US Army Green Berets at Bakloh, Himachal Pradesh.</li>\n            <li>The 7th edition of <em>Exercise Dharma Guardian</em> involved the Indian Army and the Japan Ground Self-Defense Force (JGSDF) at Chaubattia, Uttarakhand.</li>\n            <li>The 13th edition of <em>Exercise KHANJAR</em> was a trilateral naval exercise between India, Kyrgyzstan, and Kazakhstan in the Arabian Sea.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> 16th Vajra Prahar (Bakloh, HP) and 7th Dharma Guardian (Chaubattia, Uttarakhand).<br><strong>Statement 3 is incorrect:</strong> Kyrgyzstan is a <strong>landlocked</strong> Central Asian country—it does not hold naval exercises in the Arabian Sea! <em>Exercise KHANJAR</em> is a bilateral India–Kyrgyzstan <strong>Special Forces</strong> exercise held at <strong>Missamari (Assam)</strong>!", "elimination": "Geography laugh-test! Landlocked <strong>Kyrgyzstan</strong> has no ocean navy—calling KHANJAR a 'naval exercise in the Arabian Sea' is absurd! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 20, "type": "Statement-Based", "topic": "Indian AI Ecosystem: BharatGen, Sarvam Kaze & BODH", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding indigenous AI tools showcased in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Param-2</em> is the 22-scheduled-language text foundation model of BharatGen, India's first government-owned sovereign LLM led by IIT Bombay.</li>\n            <li><em>BODH</em> (Benchmarking Open Data Platform for Health AI) was developed by IIT Kanpur in collaboration with the National Health Authority (NHA).</li>\n            <li><em>Sarvam Kaze</em> is an AI-enabled smart glasses product developed by the Indian firm Sarvam AI, whereas <em>Moltbook</em> is a social media platform built solely for autonomous AI agents.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three AI ecosystem facts are exact:<br>1. <strong>BharatGen / Param-2:</strong> IIT Bombay-led consortium; 22 scheduled languages.<br>2. <strong>BODH:</strong> IIT Kanpur + NHA (tests health AI without sharing raw data).<br>3. <strong>Sarvam Kaze</strong> (Sarvam AI smart glasses) &amp; <strong>Moltbook</strong> (AI-agent-only social platform).", "elimination": "Verify the two IIT leads carefully—no swap occurred here: <strong>IIT Bombay = BharatGen</strong>, <strong>IIT Kanpur = BODH</strong>! All three statements are accurate → <strong>All three</strong>."}, {"id": 21, "type": "Analytical", "topic": "Defence Tech: Solid Fuel Ducted Ramjet (SFDR)", "difficulty": "Moderate", "stem": "<p>Demonstrated by DRDO from ITR Chandipur on 3 February 2026, <strong>Solid Fuel Ducted Ramjet (SFDR)</strong> technology is primarily developed to power which class of weapons?</p>", "options": ["Long-range air-to-air missiles", "Nuclear-powered ballistic missile submarines", "Anti-satellite kinetic interceptors in geostationary orbit", "Deep-sea autonomous mine-clearing torpedoes"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> SFDR is an air-breathing solid-fuel ramjet propulsion system developed by DRDO specifically for <strong>long-range air-to-air missiles</strong> (enabling sustained supersonic speed and a larger no-escape zone).", "elimination": "Physics cue: a <strong>ramjet</strong> is an air-breathing jet engine that requires atmospheric oxygen at supersonic speeds—so it cannot operate underwater (eliminates B &amp; D) or in the vacuum of space (eliminates C)! Only atmospheric <strong>air-to-air missiles (A)</strong> work!"}, {"id": 22, "type": "Statement-Based", "topic": "Palaeosciences & Space Updates (Feb 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The Birbal Sahni Institute of Palaeosciences (BSIP) led the study reporting the first juvenile male cone of <em>Glossopteris</em> in Jharkhand's Damodar Basin (~290 million years old).</li>\n            <li>Pakistan's second indigenous Earth Observation Satellite, <em>EO-2</em>, was launched on 12 February 2026 from China's Yangjiang Seashore Launch Centre.</li>\n            <li>The new <em>Spinosaurus</em> dinosaur species fossils reported in February 2026 were excavated in Antarctica.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> BSIP study at Ashoka Coal Mine, Jharkhand; Pakistan's EO-2 launched from Yangjiang Seashore Launch Centre, China (12 Feb 2026).<br><strong>Statement 3 is incorrect:</strong> The new <em>Spinosaurus</em> species fossils were discovered in the <strong>Sahara Desert of Niger</strong>—not Antarctica!", "elimination": "Spinosaurus is famously associated with North/West African Cretaceous formations (Sahara Desert, <strong>Niger</strong>), not Antarctica. Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 23, "type": "Statement-Based", "topic": "Nafithromycin: Developer & Clinical Trial Support", "difficulty": "Tough", "stem": "<p>With reference to <strong>Nafithromycin</strong>, India's first indigenous antibiotic, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It belongs to the macrolide class of antibiotics and is indicated for treating Community Acquired Bacterial Pneumonia (CABP) in adults.</li>\n            <li>It was developed by the Wockhardt group.</li>\n            <li>Its Phase III clinical trial in India was part-funded by the Biotechnology Industry Research Assistance Council (BIRAC).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three facts regarding <strong>Nafithromycin</strong> are exact:<br>1. Macrolide antibiotic for adult <strong>CABP</strong>.<br>2. Developed by <strong>Wockhardt</strong>.<br>3. Phase III clinical trials part-funded by DBT's <strong>BIRAC</strong>.", "elimination": "BIRAC (under DBT) is India's dedicated biotech clinical-trial funding agency, matching Wockhardt's indigenous macrolide antibiotic development cleanly → <strong>All three</strong>."}, {"id": 24, "type": "Assertion-Reason", "topic": "Privacy-Preserving Health AI: BODH Platform", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding <strong>BODH (Benchmarking Open Data Platform for Health AI)</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Developed by IIT Kanpur with the National Health Authority (NHA), BODH evaluates health AI models against real-world health datasets without disclosing or sharing the raw underlying patient data.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Evaluating AI tools on real health data without exposing underlying patient records allows rigorous accuracy testing while preserving patient privacy.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Healthcare AI faces a twin challenge—needing real-world clinical validation while strictly protecting sensitive patient privacy—which is exactly why BODH benchmarks models without sharing underlying raw data.", "elimination": "Direct design-to-purpose explanation: why build BODH to test models <em>without sharing</em> real health data? To ensure rigorous real-world accuracy validation while safeguarding patient privacy → (A)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Revision: Institutions & Firsts (Test 15)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Landmark — February 2026)</strong> with <strong>List-II (Exact Numerical / Institutional Anchor)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Landmark)</th><th>List-II (Exact Anchor)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Gohpur–Numaligarh Brahmaputra underwater road-cum-rail tunnel</td><td>1. 114 fighter aircraft AoN by DAC (Dassault Aviation, France)</td></tr>\n                <tr><td>B. Rafale MRFA procurement for IAF (12 Feb 2026)</td><td>2. 15.79 km length (India's 1st, world's 2nd)</td></tr>\n                <tr><td>C. Micron ATMP semiconductor plant, Sanand (Gujarat)</td><td>3. 20,000 wafers/month capacity (India Chip Pvt Ltd, Jewar)</td></tr>\n                <tr><td>D. HCL–Foxconn OSAT plant (display driver chips)</td><td>4. Over ₹22,500 crore outlay; 1st made-in-India memory modules</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-2, B-4, C-1, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Gohpur–Numaligarh tunnel = 15.79 km (India's 1st, world's 2nd underwater road-cum-rail tunnel).</li><li><strong>B–1:</strong> DAC AoN for 114 Rafale MRFA (Dassault Aviation).</li><li><strong>C–4:</strong> Micron Sanand ATMP = &gt;₹22,500 cr outlay; memory modules.</li><li><strong>D–3:</strong> HCL–Foxconn OSAT (India Chip Pvt Ltd, Jewar) = 20,000 wafers/month.</li></ul>", "elimination": "Unit cues lock all four immediately: Tunnel = km (<strong>A–2</strong>, eliminates C), Rafale = aircraft (<strong>B–1</strong>, eliminates B), and Jewar/India Chip Pvt Ltd = HCL–Foxconn (<strong>D–3</strong>, eliminates D) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_15";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 15? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 15 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

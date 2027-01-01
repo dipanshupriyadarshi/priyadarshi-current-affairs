@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 04 — Committees, World Affairs, Space &amp; Defence (Jan 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 04 / 50</span>
+        <span>Committees, World Affairs, Space &amp; Defence — January 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 04</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 04 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Committees, World Affairs, Space &amp; Defence — January 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 04</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Match the Following", "topic": "Committees & Commissions", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Committee / Task Force in News — January 2026)</strong> with <strong>List-II (Chairperson)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Committee / Task Force)</th><th>List-II (Chairperson)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Task Force on Unified Framework for Development of Coaching Ecosystem</td><td>1. Dr M.S. Sahoo</td></tr>\n                <tr><td>B. PFRDA Committee on Assured Payouts under NPS</td><td>2. Prof Manindra Agrawal</td></tr>\n                <tr><td>C. PFRDA Committee for Strategic Asset Allocation &amp; Risk Governance (SAARG)</td><td>3. Pullela Gopichand</td></tr>\n                <tr><td>D. Committee on JEE Advanced Reform</td><td>4. Narayan Ramachandran</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-4, D-2", "A-3, B-4, C-1, D-2", "A-2, B-1, C-4, D-3", "A-3, B-1, C-2, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Sports coaching Task Force chaired by national badminton head coach <strong>Pullela Gopichand</strong> (recommended a National Coach Accreditation Board — NCAB).</li><li><strong>B–1:</strong> PFRDA Committee on Assured Payouts under NPS chaired by <strong>Dr M.S. Sahoo</strong> (former IBBI Chairperson).</li><li><strong>C–4:</strong> PFRDA SAARG Committee (investment rules of NPS) chaired by <strong>Narayan Ramachandran</strong> (former CEO, Morgan Stanley India).</li><li><strong>D–2:</strong> IIT experts' committee on JEE Advanced reform chaired by <strong>Prof Manindra Agrawal</strong> (Director, IIT Kanpur).</li></ul>", "elimination": "Domain matching nails two pairs immediately: <em>Sports Coaching</em> → Pullela Gopichand (A–3, eliminates C) and <em>JEE Advanced</em> → IIT Kanpur Director Prof Manindra Agrawal (D–2, eliminates D). Between (A) and (B), link <em>Morgan Stanley CEO</em> (Narayan Ramachandran) to <em>Strategic Asset Allocation</em> (C–4) → locks (A)!"}, {"id": 2, "type": "Statement-Based", "topic": "Supreme Court & Polity", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding legal and institutional developments in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>In January 2026, the Supreme Court held that abusive language constitutes an offence under the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989 only if used with intent to humiliate a person on account of caste, while quashing a case from Bihar.</li>\n            <li>The Pullela Gopichand Task Force on the sports coaching ecosystem recommended establishing a National Coach Accreditation Board (NCAB) as the apex national body for coach education and accreditation.</li>\n            <li>Both the Dr M.S. Sahoo Committee and the SAARG Committee were constituted by SEBI to reform mutual fund regulations.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> The SC clarified this requirement under the SC/ST (PoA) Act, 1989 while quashing a Bihar case earlier permitted by the trial court and Patna High Court.<br><strong>Statement 2 is correct:</strong> Pullela Gopichand's Task Force recommended setting up the <strong>National Coach Accreditation Board (NCAB)</strong>.<br><strong>Statement 3 is incorrect:</strong> Both committees were set up by <strong>PFRDA</strong> for the <strong>National Pension System (NPS)</strong>, not by SEBI for mutual funds.", "elimination": "Regulator-swap trap (PFRDA vs SEBI)! Knowing both Sahoo (Assured Payouts under NPS) and SAARG (NPS investment rules) belong to <strong>PFRDA</strong> eliminates Statement 3, instantly knocking out (C) and (D)."}, {"id": 3, "type": "Statement-Based", "topic": "16th India–EU Summit & FTA", "difficulty": "Tough", "stem": "<p>With reference to the <strong>16th India–EU Summit</strong> held in New Delhi on 27 January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India and the 27-member European Union concluded their Free Trade Agreement (FTA) negotiations, making the EU India's 22nd FTA partner and the largest FTA in India's history.</li>\n            <li>Under the concluded FTA, more than 99% of India's exports to the EU by trade value will receive market access at lower or zero duty.</li>\n            <li>India (4th largest economy) and the EU (2nd largest economy) together account for 25% of world GDP and one-third of global trade.</li>\n            <li>The summit also launched the <em>'Towards 2030'</em> Joint India–EU Comprehensive Strategic Agenda and the India–EU Security and Defence Partnership.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four statements accurately summarize the historic 16th India–EU Summit (27 Jan 2026, New Delhi; announced by PM Modi and EC President Ursula von der Leyen):<br>1. Largest FTA in India's history; 27-member EU becomes India's <strong>22nd FTA partner</strong>.<br>2. <strong>&gt;99%</strong> of India's exports by trade value gain market access (goods trade in 2024-25 was $136.54 bn).<br>3. India (4th) + EU (2nd) = <strong>25% of global GDP</strong> and <strong>1/3rd of world trade</strong>.<br>4. Launched <em>'Towards 2030'</em> agenda and the <strong>India–EU Security and Defence Partnership</strong>.", "elimination": "Notice every figure is internally consistent (27 EU members, India 4th + EU 2nd = 25% GDP, &gt;99% export value access). None of the strategic agreements or numbers are twisted → <strong>All four</strong>."}, {"id": 4, "type": "Statement-Based", "topic": "India–EU Trade & Finance", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India–EU financial and trade developments in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>India's bilateral goods trade with the European Union stood at $136.54 billion in 2024-25.</li>\n            <li>The European Union suspended its Generalised Scheme of Preferences (GSP) duty concessions for India across 13 sectors for the period 1 January 2026 to 31 December 2028.</li>\n            <li>On 27 January 2026, SEBI signed an MoU with the European Securities and Markets Authority (ESMA) to recognise the Clearing Corporation of India Ltd (CCIL).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statement 1 is correct:</strong> India–EU goods trade in 2024-25 stood at $136.54 billion.<br><strong>Statement 2 is correct:</strong> The EU suspended GSP duty concessions for India in 13 sectors from 1 Jan 2026 to 31 Dec 2028.<br><strong>Statement 3 is incorrect:</strong> The MoU with ESMA on 27 January 2026 was signed by the <strong>Reserve Bank of India (RBI)</strong>—not SEBI—because CCIL and other central counterparties (CCPs) covered by the MoU are <strong>RBI-regulated</strong>.", "elimination": "CCIL (Clearing Corporation of India Ltd) clears government securities/forex and is regulated by the <strong>RBI</strong>, not SEBI! Catching the RBI vs SEBI swap eliminates Statement 3, knocking out (B), (C), and (D) in one shot."}, {"id": 5, "type": "Statement-Based", "topic": "India–Germany Relations", "difficulty": "Tough", "stem": "<p>With reference to German Chancellor <strong>Friedrich Merz's</strong> official visit to India on 12–13 January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was his first official visit to India as well as his first visit to Asia as Chancellor, and Prime Minister Modi received him in Ahmedabad (Gujarat).</li>\n            <li>Germany announced visa-free transit through Germany for Indian passport holders and EUR 1.24 billion in new funding for green projects in India under the Green and Sustainable Development Partnership.</li>\n            <li>The year 2026 marks 50 years of India–Germany diplomatic relations.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> Chancellor Friedrich Merz made his first official visit to India (and Asia) on 12–13 Jan 2026 and was received by PM Modi at Ahmedabad (Gujarat).<br><strong>Statement 2 is correct:</strong> Visa-free transit through Germany for Indian passport holders and EUR 1.24 bn in new green funding were announced (alongside JDIs on defence industry, semiconductors, critical minerals, telecom).<br><strong>Statement 3 is incorrect:</strong> 2026 marks <strong>75 years</strong> (established 1951), not 50 years, of India–Germany diplomatic relations.", "elimination": "Milestone-year check: India established ties with West Germany in 1951 → 2026 − 1951 = <strong>75 years</strong> (not 50)! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 6, "type": "Statement-Based", "topic": "India–UAE & Bilateral Pacts", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding UAE President <strong>Sheikh Mohamed bin Zayed Al Nahyan's</strong> visit to New Delhi on 19 January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>India and the UAE signed a Letter of Intent on an India–UAE Strategic Defence Partnership.</li>\n            <li>Both nations set a bilateral trade target of $200 billion by 2032, aiming to double their $100 billion trade volume of 2024-25.</li>\n            <li>A Letter of Intent was signed with the Government of Maharashtra for UAE partnership in developing the Dholera Special Investment Region.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statements 1 and 2 are correct:</strong> LoI on Strategic Defence Partnership signed; bilateral trade target set at <strong>$200 billion by 2032</strong> (double the $100 bn in 2024-25).<br><strong>Statement 3 is incorrect:</strong> The Dholera Special Investment Region (SIR) is in <strong>Gujarat</strong>—the LoI was signed with the <strong>Government of Gujarat</strong>, not Maharashtra.", "elimination": "Simple Indian geography eliminates Statement 3 immediately: <strong>Dholera SIR</strong> is India's flagship greenfield smart city in <strong>Gujarat</strong>, not Maharashtra! Knocking out Statement 3 leaves only (A)."}, {"id": 7, "type": "Match the Following", "topic": "Bilateral & Global Partnerships", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Agreement / Initiative — January 2026)</strong> with <strong>List-II (Partner / Venue / Details)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Agreement / Initiative)</th><th>List-II (Partner / Venue / Details)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Joint Ministerial Declaration of Intent on Fisheries (14 Jan 2026)</td><td>1. MoU between MSDE and World Economic Forum (WEF)</td></tr>\n                <tr><td>B. India Skills Accelerator</td><td>2. Signed with Israel at the 2nd Global Summit on 'Blue Food Security' at Eilat</td></tr>\n                <tr><td>C. EU–Mercosur Partnership Agreement (17 Jan 2026)</td><td>3. Oman became the 61st signatory at Muscat (26 Jan 2026)</td></tr>\n                <tr><td>D. Artemis Accords</td><td>4. Signed at Asuncion (Paraguay) creating a market of over 700 million people</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-2, B-4, C-1, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> India–Israel Joint Ministerial Declaration of Intent on Fisheries &amp; Aquaculture signed 14 Jan 2026 at Eilat, Israel (<em>Blue Food Security: Sea the Future 2026</em>).</li><li><strong>B–1:</strong> <em>India Skills Accelerator</em> launched via MoU between Ministry of Skill Development &amp; Entrepreneurship (MSDE) and WEF.</li><li><strong>C–4:</strong> EU–Mercosur Partnership Agreement signed 17 Jan 2026 at Asuncion (Paraguay) with Argentina, Brazil, Paraguay, and Uruguay (&gt;700 million market).</li><li><strong>D–3:</strong> Oman signed the NASA-led Artemis Accords (2020 principles) at Muscat on 26 Jan 2026 as its 61st signatory.</li></ul>", "elimination": "<em>Blue Food Security</em> = Fisheries (<strong>A–2</strong>, eliminates C) and <em>Mercosur</em> = South America/Paraguay (<strong>C–4</strong>, eliminates B & D). That isolates (A) effortlessly!"}, {"id": 8, "type": "Statement-Based", "topic": "Geopolitics: USA & Venezuela", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding <strong>Operation Absolute Resolve</strong> and political developments in Venezuela in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Operation Absolute Resolve</em> was a US military operation carried out on 3 January 2026 that captured Venezuelan President Nicolas Maduro and his wife Cilia Flores from Caracas and took them to New York to face trial on narco-terrorism charges.</li>\n            <li>Following the capture, Vice-President Delcy Rodriguez was sworn in as Venezuela's acting President in Parliament on 5 January 2026.</li>\n            <li>Venezuelan opposition leader Maria Corina Machado, winner of the 2025 Nobel Peace Prize, presented her Nobel Peace Prize medal to US President Donald Trump on 15 January 2026.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are accurate:<br>1. <strong>Operation Absolute Resolve (3 Jan 2026):</strong> US military seized Nicolas Maduro and Cilia Flores from Caracas for narco-terrorism trial in New York.<br>2. <strong>5 Jan 2026:</strong> Vice-President <strong>Delcy Rodriguez</strong> was sworn in as acting President.<br>3. <strong>15 Jan 2026:</strong> 2025 Nobel Peace Prize laureate <strong>Maria Corina Machado</strong> gave her Nobel medal to US President Donald Trump.", "elimination": "All three chronologically linked events (3 Jan capture → 5 Jan acting president sworn in → 15 Jan Machado's medal gesture) are accurately reported without name or date swaps → <strong>All three</strong>."}, {"id": 9, "type": "Statement-Based", "topic": "International Organisations & USA", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the United States' withdrawal from multilateral bodies in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 7 January 2026, US President Donald Trump signed a memorandum to withdraw the USA from 66 international organisations, including the International Solar Alliance (ISA), UNFCCC, and IPCC.</li>\n            <li>The International Solar Alliance (ISA), launched by India and France at COP21 (Paris) in November 2015 and headquartered in Gurugram, is the first treaty-based international organisation headquartered in India.</li>\n            <li>The USA formally withdrew from the World Health Organization (WHO, headquartered in Geneva) on 22 January 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements are completely accurate:<br>1. 7 Jan 2026 memorandum: US exit from <strong>66 international organisations</strong> including ISA, UNFCCC, and IPCC.<br>2. <strong>ISA:</strong> Co-launched by India &amp; France at COP21 Paris (Nov 2015); HQ Gurugram; first treaty-based IO headquartered in India.<br>3. <strong>WHO exit:</strong> USA left WHO (HQ Geneva) on <strong>22 January 2026</strong>.", "elimination": "ISA's static facts (India–France, COP21 Paris 2015, Gurugram HQ, 1st treaty-based IO in India) are 100% solid. Combined with the Jan 2026 exits (7 Jan: 66 orgs; 22 Jan: WHO), all three statements stand verified → (D)."}, {"id": 10, "type": "Statement-Based", "topic": "West Asia & Global Governance", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Gaza Board of Peace</strong> launched in January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is an international board chaired by US President Donald Trump to supervise Gaza's governance during a transitional period.</li>\n            <li>Its charter was signed at Davos (Switzerland) on 22 January 2026 during the World Economic Forum meeting, and members named by the White House include World Bank President Ajay Banga.</li>\n            <li>India was a founding signatory to the Gaza Board of Peace charter at Davos.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> The Gaza Board of Peace (chaired by Donald Trump; charter signed 22 Jan 2026 at Davos during WEF) supervises transitional Gaza governance and includes World Bank President <strong>Ajay Banga</strong> among White House–named members.<br><strong>Statement 3 is incorrect:</strong> India was <strong>invited, but did NOT sign</strong> the charter.", "elimination": "India's membership/signatory status is UPSC's favourite IR trap! Remember: India was invited to the Gaza Board of Peace at Davos, <strong>did not sign</strong>. Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 11, "type": "Analytical", "topic": "World Trade Blocs", "difficulty": "Moderate", "stem": "<p>The <strong>EU–Mercosur Partnership Agreement</strong>, signed on 17 January 2026 at Asuncion (Paraguay), was signed between the European Union and which of the following South American countries?</p>\n        <ol class=\"stmt-list\">\n            <li>Argentina</li>\n            <li>Brazil</li>\n            <li>Paraguay</li>\n            <li>Uruguay</li>\n            <li>Chile</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1, 2, 3 and 4 only", "1, 2, 4 and 5 only", "1, 2, 3 and 5 only", "1, 2, 3, 4 and 5"], "answer": 0, "explanation": "The EU–Mercosur Partnership Agreement was signed on 17 January 2026 at Asuncion (Paraguay) by the EU and the <strong>4 founding Mercosur countries: Argentina, Brazil, Paraguay, and Uruguay</strong> (creating a free trade market of over 700 million people). Chile is not one of the four Mercosur signatories.", "elimination": "Chile is an associate member of Mercosur (and a Pacific Alliance member), <em>not</em> one of the 4 full founding Mercosur signatories. Eliminating Chile (5) knocks out (B), (C), and (D) in one go!"}, {"id": 12, "type": "Pair-Based", "topic": "World Affairs & Regional Groupings", "difficulty": "Tough", "stem": "<p>Consider the following pairs from International Current Affairs (January 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Country / Leader</th><th>January 2026 Development</th></tr></thead>\n            <tbody>\n                <tr><td>1. Bulgaria</td><td>Adopted the euro on 1 January 2026 replacing the <em>lev</em>, becoming the 21st member of the euro area</td></tr>\n                <tr><td>2. Guinea</td><td>Membership restored by the African Union (AU) after its 2021 coup suspension (President: Mamady Doumbouya)</td></tr>\n                <tr><td>3. Yemen</td><td>Shaya Mohsin al-Zindani became Prime Minister</td></tr>\n                <tr><td>4. Honduras</td><td>Nasry Asfura took office as Prime Minister</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Bulgaria replaced its currency (the <em>lev</em>) with the euro on 1 Jan 2026 to become the 21st euro area member.</li><li><strong>Pair 2 (Correct):</strong> AU readmitted Guinea in Jan 2026; elected President is Mamady Doumbouya.</li><li><strong>Pair 3 (Correct):</strong> Former Foreign Minister Shaya Mohsin al-Zindani became Prime Minister of Yemen.</li><li><strong>Pair 4 (Incorrect):</strong> Nasry Asfura took office as <strong>President</strong> of Honduras (a presidential republic in Central America), not Prime Minister.</li></ul>", "elimination": "Latin American republics like Honduras follow a presidential system (President, not Prime Minister)! Catching the title swap in Pair 4 eliminates 'All four pairs', leaving <strong>Only three pairs</strong>."}, {"id": 13, "type": "Statement-Based", "topic": "Global Tech, Governance & Society", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding notable global developments reported in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Zohran Mamdani, an Indian-origin Democratic leader, was sworn in on 1 January 2026 as the Mayor of New York City—becoming its first Muslim Mayor and its first Mayor of South Asian origin.</li>\n            <li>South Korea's AI Basic Act came into force on 22 January 2026, mandating human oversight of high-impact AI as well as disclosure and labelling of certain AI uses.</li>\n            <li>Denmark ended letter delivery by its state postal service, PostNord, with the final letter delivered on 30 December 2025.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three global news milestones are factually exact:<br>1. <strong>Zohran Mamdani:</strong> Sworn in 1 Jan 2026 as NYC's 1st Muslim &amp; 1st South Asian-origin Mayor (Democrat).<br>2. <strong>South Korea's AI Basic Act:</strong> Effective 22 Jan 2026 (human oversight for high-impact AI; disclosure &amp; labelling).<br>3. <strong>Denmark (PostNord):</strong> Ended state letter delivery; last letter delivered on 30 Dec 2025.", "elimination": "Every country–institution pair (NYC/Democratic Party, South Korea/AI Basic Act, Denmark/PostNord) is precisely aligned with no swapped dates or names → <strong>All three</strong>."}, {"id": 14, "type": "Statement-Based", "topic": "ISRO & Space Technology", "difficulty": "Tough", "stem": "<p>With reference to ISRO's <strong>PSLV-C62 / EOS-N1 mission</strong> (12 January 2026), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The vehicle lifted off from the First Launch Pad at Sriharikota carrying 16 satellites in total—EOS-N1 (an earth observation satellite) and 15 co-passenger satellites.</li>\n            <li>The mission failed following an anomaly at the end of the third stage (PS3).</li>\n            <li>It marked the first-ever failure of a PSLV mission in ISRO's history.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> PSLV-C62 lifted off from the First Launch Pad, Sriharikota on 12 Jan 2026 with EOS-N1 + 15 co-passengers (16 payloads total) and failed due to an anomaly at the end of the third stage (PS3). (ISRO Chairman: V. Narayanan.)<br><strong>Statement 3 is incorrect:</strong> It was the <strong>2nd consecutive failure</strong> of PSLV, immediately following the failure of <strong>PSLV-C61 (EOS-09)</strong>—certainly not the first-ever failure.", "elimination": "Extreme claim alert! <em>'First-ever failure in ISRO's history'</em> is blatantly false—PSLV-C62 was in fact the <strong>2nd straight PSLV failure</strong> after PSLV-C61 (EOS-09). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 15, "type": "Assertion-Reason", "topic": "International Space Missions", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding <strong>NASA's SpaceX Crew-11 mission</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Crew-11 astronauts returned to Earth from the International Space Station (ISS) on 15 January 2026, roughly a month ahead of schedule.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The early return was prompted by a medical concern involving one of the crew members, making it NASA's first medical evacuation from the space station.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II directly explains Statement-I.</strong> NASA's SpaceX Crew-11 returned ~1 month early on 15 January 2026 specifically because of a medical issue with a crew member—marking NASA's first-ever medical evacuation from the ISS.", "elimination": "Ask 'Why did Crew-11 return a month ahead of schedule?' → Because of a crew medical concern (Statement-II). Direct cause-and-effect link → (A)."}, {"id": 16, "type": "Statement-Based", "topic": "Space Personalities", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding NASA astronaut <strong>Sunita Williams</strong>, whose retirement (effective 27 December 2025) was announced in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Across 3 missions aboard the International Space Station (ISS), she logged 608 days in space—the second-most by any NASA astronaut.</li>\n            <li>She completed 9 spacewalks totalling 62 hours and 6 minutes, the highest cumulative spacewalk time by a woman.</li>\n            <li>She holds the distinction of being the first person to run a marathon in space.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three career records of Sunita Williams are exact:<br>1. <strong>3 ISS missions</strong>, <strong>608 days</strong> in space (2nd-most by a NASA astronaut).<br>2. <strong>9 spacewalks</strong>, <strong>62 hours 6 minutes</strong> (most by a woman).<br>3. <strong>First person to run a marathon in space</strong> (2007 Boston Marathon on ISS treadmill).", "elimination": "All three iconic records (608 days / 2nd-most NASA; 62h 6m / woman record; 1st marathon in space) are verified without any superlative distortion (note: carefully says 'second-most' for days, not 'most') → <strong>All three</strong>."}, {"id": 17, "type": "Statement-Based", "topic": "Defence: 78th Army Day 2026", "difficulty": "Tough", "stem": "<p>With reference to the <strong>78th Army Day Parade</strong> held on 15 January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was held on Mahal Road in Jaipur (Rajasthan), making it the 4th Army Day parade held outside Delhi (after Bengaluru, Lucknow, and Pune since 2023).</li>\n            <li>It was both the first Army Day parade held outside an Army cantonment and the first hosted by the South Western Command.</li>\n            <li>For the first time, contingents of the newly raised <em>Bhairav Battalions</em>—specialised units for rapid, high-impact border operations—marched in the parade.</li>\n            <li>Army Day marks 15 January 1949, when Field Marshal Sam Manekshaw took over as the first Indian Commander-in-Chief of the Indian Army.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above are correct?</p>", "options": ["1, 2 and 3 only", "1, 3 and 4 only", "2, 3 and 4 only", "1, 2, 3 and 4"], "answer": 0, "explanation": "<strong>Statements 1, 2, and 3 are correct</strong> regarding the 78th Army Day Parade at Jaipur (15 Jan 2026).<br><strong>Statement 4 is incorrect:</strong> Army Day (15 January) commemorates the day in 1949 when <strong>General (later Field Marshal) K.M. Cariappa</strong>—not Sam Manekshaw—became the first Indian Commander-in-Chief of the Indian Army.", "elimination": "Classic history swap (K.M. Cariappa vs Sam Manekshaw)! Catching that <strong>K.M. Cariappa</strong> took over on 15 January 1949 eliminates Statement 4, immediately knocking out (B), (C), and (D)!"}, {"id": 18, "type": "Statement-Based", "topic": "Defence & Maritime Security", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding <strong>Indian Coast Guard Ship (ICGS) Samudra Pratap</strong> commissioned on 5 January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>It is India's first indigenously designed Pollution Control Vessel (PCV) and the largest ship in the Indian Coast Guard fleet.</li>\n            <li>It is the first of two PCVs built by Mazagon Dock Shipbuilders Limited (MDL), Mumbai.</li>\n            <li>Commissioned by Defence Minister Rajnath Singh in Goa, the vessel is based at Kochi (Keralam).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> ICGS Samudra Pratap is India's first indigenously designed Pollution Control Vessel (PCV) and the largest ship in the ICG fleet.<br><strong>Statement 2 is incorrect:</strong> It is the first of 2 PCVs built by <strong>Goa Shipyard Limited (GSL)</strong>, not Mazagon Dock Shipbuilders (MDL).<br><strong>Statement 3 is correct:</strong> Commissioned in Goa on 5 Jan 2026 by Rajnath Singh, and based at <strong>Kochi (Keralam)</strong>.", "elimination": "Notice the clue inside Statement 3: the ship was commissioned <strong>in Goa</strong>—pointing directly to <strong>Goa Shipyard Limited (GSL)</strong> rather than Mumbai's MDL! Eliminating Statement 2 knocks out (C) and (D), confirming (B)."}, {"id": 19, "type": "Analytical", "topic": "Space Governance: Artemis Accords", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Artemis Accords</strong>, in news in January 2026, which of the following statements is <strong>NOT</strong> correct?</p>", "options": ["Oman signed the Artemis Accords at Muscat on 26 January 2026, becoming its 61st signatory.", "The Accords represent a set of USA-led (NASA) principles established in 2020 for safe and peaceful exploration of the Moon, Mars, and beyond.", "The Accords are legally binding under the European Union's Brussels headquarters.", "The Accords aim to promote peaceful norms for civil space exploration."], "answer": 2, "explanation": "<strong>Option (C) is NOT correct:</strong> The Artemis Accords are <strong>USA/NASA-led</strong> (2020) principles for civil space exploration—they have nothing to do with the European Union's Brussels headquarters. Options (A), (B), and (D) are accurate.", "elimination": "Options (B) and (C) directly contradict each other (USA/NASA-led principles vs EU Brussels-administered legal treaty). Since Artemis is NASA's iconic lunar program, (C) is immediately spotted as false."}, {"id": 20, "type": "Pair-Based", "topic": "Global Headquarters & Capitals", "difficulty": "Moderate", "stem": "<p>Consider the following pairs of institutions/agreements and their associated cities featured in January 2026 news:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Organisation / Event</th><th>City (Country)</th></tr></thead>\n            <tbody>\n                <tr><td>1. European Union (EU) Headquarters</td><td>Brussels (Belgium)</td></tr>\n                <tr><td>2. International Solar Alliance (ISA) Headquarters</td><td>Gurugram (India)</td></tr>\n                <tr><td>3. EU–Mercosur Partnership Agreement Signing (17 Jan 2026)</td><td>Asuncion (Paraguay)</td></tr>\n                <tr><td>4. Gaza Board of Peace Charter Signing (22 Jan 2026)</td><td>Geneva (Switzerland)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> EU headquarters is in Brussels, Belgium.</li><li><strong>Pair 2 (Correct):</strong> ISA headquarters is in Gurugram, Haryana (India).</li><li><strong>Pair 3 (Correct):</strong> EU–Mercosur Partnership Agreement was signed at Asuncion, Paraguay on 17 Jan 2026.</li><li><strong>Pair 4 (Incorrect):</strong> The Gaza Board of Peace charter was signed on 22 Jan 2026 at <strong>Davos</strong> (Switzerland) during the WEF Annual Meeting—not Geneva (Geneva is WHO's HQ).</li></ul>", "elimination": "Same-country city swap (Davos vs Geneva, both in Switzerland)! Linking the 22 Jan signing to the <strong>World Economic Forum (WEF)</strong> instantly points to <strong>Davos</strong>, flagging Pair 4 as incorrect → <strong>Only three pairs</strong>."}, {"id": 21, "type": "Statement-Based", "topic": "Bilateral Agreements (Jan 2026)", "difficulty": "Tough", "stem": "<p>During German Chancellor Friedrich Merz's visit to India (12–13 January 2026), Joint Declarations of Intent (JDIs) were signed across which of the following sectors?</p>\n        <ol class=\"stmt-list\">\n            <li>Defence industrial cooperation</li>\n            <li>Semiconductors</li>\n            <li>Critical minerals</li>\n            <li>Telecommunications</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 and 2 only", "2, 3 and 4 only", "1, 3 and 4 only", "1, 2, 3 and 4"], "answer": 3, "explanation": "During Chancellor Friedrich Merz's official visit on 12–13 January 2026, India and Germany signed Joint Declarations of Intent across <strong>all four</strong> strategic tech and security sectors: <strong>defence industrial cooperation, semiconductors, critical minerals, and telecommunications</strong>.", "elimination": "All four domains (defence industry, semiconductors, critical minerals, telecom) form the standard core quartet of India's 2025–26 strategic tech partnerships with Western powers (like Germany/EU) → (D)."}, {"id": 22, "type": "Assertion-Reason", "topic": "European Monetary Union", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Euro Area</strong> as of January 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> On 1 January 2026, Bulgaria adopted the euro in place of its national currency, the <em>lev</em>, becoming the 21st member of the euro area.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Every member state of the 27-member European Union is now part of the euro area following Bulgaria's accession.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 2, "explanation": "<strong>Statement-I is correct:</strong> Bulgaria adopted the euro on 1 Jan 2026, replacing the <em>lev</em>, to become the <strong>21st member</strong> of the euro area.<br><strong>Statement-II is incorrect:</strong> The EU has <strong>27 members</strong>, so with 21 eurozone members, 6 EU states (e.g., Sweden, Denmark, Poland, Hungary, Czechia, Romania) still do not use the euro.", "elimination": "Pure logic from the numbers right inside the question! If Bulgaria is the <strong>21st</strong> eurozone member out of <strong>27</strong> EU states, then obviously 'Every member state' (Statement-II) is mathematically false! That directly locks (C)."}, {"id": 23, "type": "Statement-Based", "topic": "Science, Defence & Governance", "difficulty": "Tough", "stem": "<p>Consider the following statements from January 2026 developments:</p>\n        <ol class=\"stmt-list\">\n            <li>V. Narayanan is the Chairman of the Indian Space Research Organisation (ISRO).</li>\n            <li>The 78th Army Day Parade in Jaipur was preceded by Army Day parades outside Delhi in Bengaluru, Lucknow, and Pune.</li>\n            <li>The RBI–ESMA MoU signed on 27 January 2026 opens the way for ESMA to recognise Clearing Corporation of India Ltd (CCIL) and other RBI-regulated central counterparties.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are accurate:<br>1. ISRO Chairman: <strong>V. Narayanan</strong>.<br>2. Army Day parades held outside Delhi since 2023: <strong>Bengaluru → Lucknow → Pune → Jaipur (4th, 2026)</strong>.<br>3. <strong>RBI–ESMA MoU (27 Jan 2026):</strong> Paves the way for ESMA recognition of CCIL and other RBI-regulated CCPs.", "elimination": "Verify the 4-year sequence since 2023 (2023 Bengaluru, 2024 Lucknow, 2025 Pune, 2026 Jaipur = 4th outside Delhi). Together with ISRO Chair V. Narayanan and RBI–ESMA/CCIL, <strong>All three</strong> are exact."}, {"id": 24, "type": "Analytical", "topic": "BPSC Special: Bihar Judiciary & Committees", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>PFRDA Committees</strong> constituted in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The Committee on Assured Payouts under NPS, chaired by Dr M.S. Sahoo (former IBBI Chairperson), is tasked with framing rules for guaranteed pension payouts under NPS.</li>\n            <li>The Committee for Strategic Asset Allocation and Risk Governance (SAARG), chaired by Narayan Ramachandran (former Country Head &amp; CEO of Morgan Stanley India), is tasked with reviewing and modernising NPS investment rules.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> In January 2026, PFRDA constituted two distinct expert committees for the National Pension System (NPS): (i) Dr M.S. Sahoo Committee for assured/guaranteed payout rules, and (ii) Narayan Ramachandran (SAARG) Committee for modernising NPS investment and risk-governance norms.", "elimination": "Notice the logical chair–mandate fit: former regulator (IBBI Chair M.S. Sahoo) handles regulatory payout rules, while former investment bank head (Morgan Stanley India CEO Narayan Ramachandran) handles asset allocation & risk governance. Both statements align seamlessly → (C)."}, {"id": 25, "type": "Pair-Based", "topic": "High-Yield Revision (Test 04)", "difficulty": "Tough", "stem": "<p>Consider the following pairs from January 2026 World, Space &amp; Defence Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Term / Name</th><th>Exact Association</th></tr></thead>\n            <tbody>\n                <tr><td>1. Bhairav Battalions</td><td>Indian Army's newly created units for rapid, high-impact border operations</td></tr>\n                <tr><td>2. EOS-N1</td><td>Earth observation satellite aboard ISRO's PSLV-C62 mission</td></tr>\n                <tr><td>3. Generalised Scheme of Preferences (GSP)</td><td>EU scheme of lower/zero customs duty on imports from developing countries</td></tr>\n                <tr><td>4. PostNord</td><td>Sweden-only private airline that suspended flights in December 2025</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Bhairav Battalions debuted at the 78th Army Day Parade in Jaipur (15 Jan 2026).</li><li><strong>Pair 2 (Correct):</strong> EOS-N1 was the primary payload on PSLV-C62 (12 Jan 2026).</li><li><strong>Pair 3 (Correct):</strong> EU's GSP gives lower/zero customs duties to developing nations (suspended for India in 13 sectors for 2026–2028).</li><li><strong>Pair 4 (Incorrect):</strong> <strong>PostNord</strong> is the <strong>state postal service</strong> in Denmark (not an airline!) that ended letter delivery on 30 December 2025.</li></ul>", "elimination": "The word <em>'Post'</em> inside <strong>PostNord</strong> immediately exposes 'private airline' as fake! Eliminating Pair 4 rules out 'All four pairs', locking <strong>Only three pairs</strong>."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_04";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 04? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 04 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

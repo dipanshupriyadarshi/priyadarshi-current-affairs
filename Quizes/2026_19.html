@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 19 — Bihar Governor, Rajya Sabha Polls, Schemes &amp; Sinha Library Ruling (Mar 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 19 / 50</span>
+        <span>Bihar Governor, Rajya Sabha Polls, Schemes &amp; Sinha Library Ruling — March 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 19</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 19 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Bihar Governor, Rajya Sabha Polls, Schemes &amp; Sinha Library Ruling — March 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 19</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "BPSC Special: 43rd Governor of Bihar", "difficulty": "Tough", "stem": "<p>With reference to the appointment and oath of the <strong>43rd Governor of Bihar</strong> in March 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Lt Gen (Retd) Syed Ata Hasnain—former General Officer Commanding (GOC) of the Chinar Corps in Srinagar—succeeded Arif Mohammad Khan as the 43rd Governor of Bihar.</li>\n            <li>He took oath on 14 March 2026 at Lok Bhavan, Patna.</li>\n            <li>The oath of office was administered to him by Justice Sangam Kumar Sahoo, Chief Justice of the Patna High Court.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three high-yield BPSC facts are exact:<br>1. <strong>Lt Gen (Retd) Syed Ata Hasnain</strong> (former GOC, Chinar Corps, Srinagar) became Bihar's <strong>43rd Governor</strong>, succeeding Arif Mohammad Khan.<br>2. Sworn in on <strong>14 March 2026</strong> at <strong>Lok Bhavan, Patna</strong>.<br>3. Oath administered by Patna High Court Chief Justice <strong>Justice Sangam Kumar Sahoo</strong> (per Article 159).", "elimination": "Cross-check the constitutional rule (Article 159: Governor's oath is administered by the Chief Justice of the High Court) + Patna HC's 47th CJ Justice Sangam Kumar Sahoo (from Test 01!). All three hold → <strong>All three</strong>."}, {"id": 2, "type": "Statement-Based", "topic": "Bihar Polity: Rajya Sabha Elections (March 2026)", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Bihar Rajya Sabha elections held on 16 March 2026</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The National Democratic Alliance (NDA) won all 5 Rajya Sabha seats contested from Bihar in the 16 March 2026 poll.</li>\n            <li>Amarendra Dhari Singh of the Rashtriya Janata Dal (RJD)—the opposition's sole candidate—lost the election.</li>\n            <li>Under the Constitution, members of the Rajya Sabha from a State are directly elected by adult suffrage across parliamentary constituencies.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NDA swept all 5 Bihar seats on 16 March 2026; RJD's Amarendra Dhari Singh (the opposition's only candidate) lost.<br><strong>Statement 3 is incorrect:</strong> Under <strong>Article 80(4)</strong>, Rajya Sabha members are elected <em>indirectly</em> by the <strong>elected members of the State Legislative Assembly</strong> via proportional representation by single transferable vote—never by direct adult suffrage!", "elimination": "Basic Polity kills Statement 3 immediately (Rajya Sabha = indirect election by MLAs, NOT direct election!). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 3, "type": "Statement-Based", "topic": "Bihar Schemes: Mukhyamantri Divyangjan Udyami Yojana", "difficulty": "Tough", "stem": "<p>With reference to Bihar's <strong>Mukhyamantri Divyangjan Udyami Yojana</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It assists persons with disabilities (<em>divyangjan</em>) in establishing their own enterprises.</li>\n            <li>Financial assistance of up to ₹10 lakh per unit is provided as a combination of loan and grant.</li>\n            <li>To be eligible, an applicant must have a minimum benchmark disability of 40%.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three provisions of <strong>Mukhyamantri Divyangjan Udyami Yojana</strong> are exact:<br>1. Helps <em>divyangjan</em> start enterprises.<br>2. Aid up to <strong>₹10 lakh per unit</strong> (loan + grant).<br>3. Minimum disability threshold: <strong>40%</strong> (aligning with the Rights of Persons with Disabilities Act, 2016 benchmark disability norm).", "elimination": "Notice the standard legal alignment in Statement 3: India's statutory benchmark disability under the RPwD Act 2016 is always <strong>40%</strong>, and Bihar's Udyami Yojana family standard ceiling is <strong>₹10 lakh</strong> (loan + grant) → <strong>All three</strong>."}, {"id": 4, "type": "Assertion-Reason", "topic": "Bihar Women's Empowerment: Jeevika Bank (Nidhi) vs MMRY", "difficulty": "Tough", "stem": "<p>Consider the following statements comparing <strong>Jeevika Bank (Nidhi)</strong> and the <strong>Mukhyamantri Mahila Rozgar Yojana (MMRY)</strong> in Bihar:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Jeevika Bank (Nidhi) is distinct from the Mukhyamantri Mahila Rozgar Yojana because Jeevika Bank provides repayable loans (in slabs of ₹15,000, ₹75,000, and up to a maximum of ₹2 lakh) to Jeevika didis, whereas MMRY provides financial aid rather than a loan.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Under the Mukhyamantri Mahila Rozgar Yojana, one woman from every family in Bihar is eligible to receive support to start work of her choice.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (Jeevika Bank gives loans of ₹15,000 / ₹75,000 / ₹2 lakh max to Jeevika SHG women, distinct from MMRY's direct aid; MMRY targets one woman from every family in Bihar). However, Statement-II describes the beneficiary scope of MMRY rather than explaining <em>why</em> Jeevika Bank gives loans while MMRY gives aid.", "elimination": "Verify both key distinctions first (Loan vs Aid; 3 slabs ₹15k/₹75k/₹2L; 1 woman per family → eliminates C and D). Since beneficiary scope does not explain the loan-vs-aid structural difference, select (B)."}, {"id": 5, "type": "Statement-Based", "topic": "Bihar Education: Deshratna Dr. Rajendra Prasad Medha Chhatravritti", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Deshratna Dr. Rajendra Prasad Medha Chhatravritti</strong> (merit scholarship) of Bihar, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is a monthly merit scholarship awarded by the Bihar School Examination Board (BSEB) to toppers of its Matric (Class 10) and Intermediate (Class 12) examinations.</li>\n            <li>Matric toppers in the top 10 ranks receive ₹2,000 per month.</li>\n            <li>Intermediate toppers in the top 5 ranks of each stream receive ₹2,500 per month.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three provisions of BSEB's <strong>Deshratna Dr. Rajendra Prasad Medha Chhatravritti</strong> are exact:<br>1. Monthly BSEB merit scholarship for Matric &amp; Intermediate toppers.<br>2. Matric top 10 ranks: <strong>₹2,000/month</strong>.<br>3. Intermediate top 5 ranks of each stream: <strong>₹2,500/month</strong>.", "elimination": "Check the logical progression: higher exam level (Intermediate) gets a slightly higher monthly stipend (₹2,500 &gt; ₹2,000) and covers top 5 per stream (since there are 3 streams: Science, Arts, Commerce = 15 toppers vs top 10 in Matric) → <strong>All three</strong>."}, {"id": 6, "type": "Match the Following", "topic": "Bihar Education, AI & Sports Initiatives (March 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Bihar Initiative — March 2026)</strong> with <strong>List-II (Core Mandate / Partners)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Initiative)</th><th>List-II (Mandate / Partners)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Eklavya State Residential Sports Training Centres</td><td>1. 54 colleges/institutions developed under Saat Nischay-3, each specialising in one subject</td></tr>\n                <tr><td>B. Centres of Excellence in Bihar's Colleges</td><td>2. AI-based teaching in Bihar govt. schools with Microsoft &amp; Piramal Foundation</td></tr>\n                <tr><td>C. Elevate for Educators</td><td>3. Residential centres grooming grassroots sports talent into national &amp; international players</td></tr>\n                <tr><td>D. Jeevika Bank (Nidhi)</td><td>4. Enterprise loans of ₹15,000, ₹75,000 &amp; ₹2 lakh (max) for Jeevika SHG women</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Eklavya State Residential Sports Training Centres develop grassroots sporting talent.</li><li><strong>B–1:</strong> 54 colleges/institutions to become single-subject Centres of Excellence under Saat Nischay-3.</li><li><strong>C–2:</strong> <em>Elevate for Educators</em> uses AI to help Bihar govt. school teachers identify students weak in reading, writing, and comprehension (partners: <strong>Microsoft &amp; Piramal Foundation</strong>).</li><li><strong>D–4:</strong> Jeevika Bank (Nidhi) loans of ₹15k / ₹75k / ₹2L.</li></ul>", "elimination": "Title keywords solve every single pair: <em>Sports Training</em> (A–3, eliminates C), <em>Educators</em> (C–2, eliminates B & D), <em>Colleges</em> (B–1) → locks (A)!"}, {"id": 7, "type": "Statement-Based", "topic": "Supreme Court Ruling: Sinha Library Act, 2015 Struck Down", "difficulty": "Tough", "stem": "<p>With reference to the Supreme Court's landmark ruling of <strong>10 March 2026</strong> concerning Patna's historic Sinha Library, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The Supreme Court struck down Bihar's <em>Shrimati Radhika Sinha Institute and Sachchidananda Sinha Library (Requisition and Management) Act, 2015</em>.</li>\n            <li>The Court held the 2015 Act to be manifestly arbitrary and violative of Article 14 of the Constitution, restoring management of the Sinha Library to its Trust.</li>\n            <li>The Sinha Library in Patna was founded in 1924 by Dr Sachchidananda Sinha.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three constitutional &amp; Bihar-heritage facts are exact:<br>1. On <strong>10 March 2026</strong>, the SC struck down the 2015 Bihar requisition Act.<br>2. Ground: <strong>Manifest arbitrariness</strong> violating <strong>Article 14</strong>; management returned to its Trust.<br>3. Sinha Library, Patna was founded in <strong>1924</strong> by <strong>Dr Sachchidananda Sinha</strong> (architect of modern Bihar &amp; first interim President of the Constituent Assembly).", "elimination": "Manifest arbitrariness is an established Supreme Court doctrine under <strong>Article 14</strong> (from <em>Shayara Bano</em> onwards), and Sachchidananda Sinha founded the iconic Sinha Library in 1924 → <strong>All three</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "Bihar AI in Education: Elevate for Educators", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Bihar's <strong>Elevate for Educators</strong> initiative:</p>\n        <ol class=\"stmt-list\">\n            <li>It introduces Artificial Intelligence (AI) tools into teaching in Bihar's government schools.</li>\n            <li>It enables teachers to use AI to identify students who are weak in reading, writing, and understanding.</li>\n            <li>It is implemented in partnership with Microsoft and the Piramal Foundation.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements accurately describe Bihar's <strong>Elevate for Educators</strong> programme (AI-enabled foundational literacy/comprehension diagnostics in Bihar government schools, partnered with <strong>Microsoft</strong> and <strong>Piramal Foundation</strong>).", "elimination": "Piramal Foundation is a long-time Bihar foundational-education partner and Microsoft brings the AI stack—all three statements align seamlessly → (D)."}, {"id": 9, "type": "Statement-Based", "topic": "Saat Nischay-3: Higher Education Centres of Excellence", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Centres of Excellence in Bihar's Colleges</strong> initiative:</p>\n        <ol class=\"stmt-list\">\n            <li>Under Saat Nischay-3, 54 colleges and institutions across Bihar are being developed as Centres of Excellence.</li>\n            <li>Each designated college is planned to become an expert centre specialising in one subject.</li>\n            <li>This initiative is restricted exclusively to private engineering universities outside Bihar.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> 54 colleges/institutions in Bihar will be developed as single-subject Centres of Excellence under Saat Nischay-3.<br><strong>Statement 3 is incorrect:</strong> Obviously absurd—a Bihar State Saat Nischay-3 scheme develops Bihar's own 54 colleges, not private universities outside Bihar!", "elimination": "Extreme word 'exclusively' + geographical absurdity ('outside Bihar' for a Saat Nischay-3 State scheme) destroys Statement 3 immediately, knocking out (C) and (D)."}, {"id": 10, "type": "Analytical", "topic": "Jeevika Bank (Nidhi): Loan Slab Structure", "difficulty": "Moderate", "stem": "<p>Under Bihar's <strong>Jeevika Bank (Nidhi)</strong>, which provides enterprise credit to Jeevika self-help group women, what are the three specified loan sizes (including the maximum limit)?</p>", "options": ["₹10,000, ₹50,000, and ₹1 lakh (maximum)", "₹15,000, ₹75,000, and ₹2 lakh (maximum)", "₹25,000, ₹1 lakh, and ₹5 lakh (maximum)", "₹50,000, ₹2 lakh, and ₹10 lakh (maximum)"], "answer": 1, "explanation": "<strong>Option (B) is correct:</strong> Jeevika Bank (Nidhi) extends loans to Jeevika didis in three slabs: <strong>₹15,000, ₹75,000, and ₹2 lakh (maximum)</strong>. (Note: ₹10 lakh is the ceiling under Mukhyamantri Divyangjan Udyami Yojana, while ₹10,000 initial + up to ₹2 lakh aid belongs to MMRY.)", "elimination": "Eliminate (D) [₹10 lakh is Divyangjan Udyami Yojana] and (A) [₹10,000 is MMRY's initial non-loan aid!]. Remembering the clean 5× step (₹15,000 → ₹75,000 → ₹2 lakh max) locks (B)."}, {"id": 11, "type": "Pair-Based", "topic": "Bihar March 2026: Exact Numbers & Thresholds", "difficulty": "Tough", "stem": "<p>Consider the following pairs from Bihar Current Affairs (March 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Scheme / Appointment / Event</th><th>Exact Numerical Anchor</th></tr></thead>\n            <tbody>\n                <tr><td>1. Lt Gen (Retd) Syed Ata Hasnain</td><td>43rd Governor of Bihar</td></tr>\n                <tr><td>2. Mukhyamantri Divyangjan Udyami Yojana</td><td>Up to ₹10 lakh/unit; minimum 40% disability</td></tr>\n                <tr><td>3. Centres of Excellence in Bihar's colleges (Saat Nischay-3)</td><td>54 colleges and institutions</td></tr>\n                <tr><td>4. Deshratna Dr. Rajendra Prasad Medha Chhatravritti (Matric top 10)</td><td>₹5,000 per month</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 43rd Governor of Bihar.</li><li><strong>Pair 2 (Correct):</strong> Up to ₹10 lakh/unit; minimum 40% disability.</li><li><strong>Pair 3 (Correct):</strong> 54 colleges/institutions under Saat Nischay-3.</li><li><strong>Pair 4 (Incorrect):</strong> BSEB's Deshratna Dr. Rajendra Prasad Medha Chhatravritti pays <strong>₹2,000/month</strong> to Matric top 10 ranks (and ₹2,500/month to Intermediate top 5 of each stream)—not ₹5,000/month!</li></ul>", "elimination": "Spotting the inflated ₹5,000/month stipend in Pair 4 (actual: ₹2,000 for Matric, ₹2,500 for Inter) eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}, {"id": 12, "type": "Assertion-Reason", "topic": "Constitutional Law: Manifest Arbitrariness & Article 14", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the Supreme Court's <strong>10 March 2026 judgment</strong> on the Sinha Library Act, 2015:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The Supreme Court restored the management of Patna's historic Sinha Library (founded 1924) back to its Trust by striking down Bihar's 2015 requisition Act.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Under Indian constitutional jurisprudence, a plenary statute enacted by a State Legislature can be struck down under Article 14 if it is found to be manifestly arbitrary.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Applying the constitutional test of manifest arbitrariness under Article 14, the Supreme Court invalidated the 2015 Bihar statute taking over Sinha Library and restored management to its founding Trust.", "elimination": "Direct constitutional ratio: Why did the SC strike down a duly passed Bihar Assembly Act of 2015? Because manifest arbitrariness violates Article 14 (Statement-II) → (A)."}, {"id": 13, "type": "Statement-Based", "topic": "Constitutional Provisions: Governor's Oath & Office", "difficulty": "Tough", "stem": "<p>In the context of <strong>Lt Gen (Retd) Syed Ata Hasnain</strong> taking oath as Bihar's 43rd Governor on 14 March 2026 before Chief Justice Sangam Kumar Sahoo, consider the following constitutional statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Under Article 159 of the Constitution, the oath or affirmation of a State Governor is administered by the Chief Justice of the High Court exercising jurisdiction in relation to that State (or in their absence, the seniormost available Judge of that Court).</li>\n            <li>In his oath, a Governor swears to preserve, protect, and defend the Constitution and the law, and to devote himself to the service and well-being of the people of the State.</li>\n            <li>A retired Army Lieutenant General is constitutionally disqualified under Article 157 from being appointed Governor of a State.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Exact constitutional provisions of <strong>Article 159</strong>.<br><strong>Statement 3 is incorrect:</strong> Article 157 prescribes only two qualifications for Governor: (i) Citizen of India, and (ii) completed age of 35 years! Retired military officers (like Lt Gen Syed Ata Hasnain) are fully eligible!", "elimination": "Real-world fact kills Statement 3 right away: Lt Gen (Retd) Syed Ata Hasnain was <em>just sworn in</em> as Bihar's 43rd Governor! How could a retired Lt Gen be disqualified? Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 14, "type": "Statement-Based", "topic": "Bihar Historical Heritage: Dr Sachchidananda Sinha & Sinha Library", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Patna's historic <strong>Sinha Library</strong> (in Supreme Court news on 10 March 2026):</p>\n        <ol class=\"stmt-list\">\n            <li>The library was founded in 1924 by Dr Sachchidananda Sinha.</li>\n            <li>The Bihar legislation struck down by the Supreme Court was titled the <em>Shrimati Radhika Sinha Institute and Sachchidananda Sinha Library (Requisition and Management) Act, 2015</em>.</li>\n            <li>Following the Supreme Court's 10 March 2026 judgment, management of the library has been handed over to the Union Ministry of Culture.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Founded 1924 by Sachchidananda Sinha; 2015 Requisition and Management Act struck down on 10 March 2026.<br><strong>Statement 3 is incorrect:</strong> Striking down the State takeover restores management of Sinha Library back to <strong>its Trust</strong>—not the Union Ministry of Culture!", "elimination": "If a government requisition Act is struck down as unconstitutional, management reverts to the original <strong>Trust</strong> (not to another government ministry!). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 15, "type": "Pair-Based", "topic": "Bihar Dignitaries & Institutions (March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following pairs from Bihar Current Affairs (March 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Person / Venue</th><th>Exact Role / Significance</th></tr></thead>\n            <tbody>\n                <tr><td>1. Arif Mohammad Khan</td><td>Predecessor of Lt Gen (Retd) Syed Ata Hasnain as Governor of Bihar</td></tr>\n                <tr><td>2. Lok Bhavan, Patna</td><td>Venue where Bihar's 43rd Governor took oath on 14 March 2026</td></tr>\n                <tr><td>3. Amarendra Dhari Singh (RJD)</td><td>Opposition's sole candidate who lost in Bihar's 16 March 2026 Rajya Sabha poll</td></tr>\n                <tr><td>4. Chinar Corps, Srinagar</td><td>Former command held by Justice Sangam Kumar Sahoo</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Syed Ata Hasnain succeeded Arif Mohammad Khan as Governor of Bihar.</li><li><strong>Pair 2 (Correct):</strong> Oath took place at Lok Bhavan, Patna on 14 March 2026.</li><li><strong>Pair 3 (Correct):</strong> RJD's Amarendra Dhari Singh lost as NDA won all 5 Bihar seats on 16 March 2026.</li><li><strong>Pair 4 (Incorrect):</strong> Person swap! <strong>Lt Gen (Retd) Syed Ata Hasnain</strong>—not Chief Justice Sangam Kumar Sahoo—was the former General Officer Commanding (GOC) of the Chinar Corps in Srinagar!</li></ul>", "elimination": "A High Court Chief Justice obviously never commanded an Indian Army Corps (Chinar Corps, Srinagar = Lt Gen Syed Ata Hasnain)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 16, "type": "Analytical", "topic": "Comparison of Bihar's Flagship Financial Schemes (March 2026)", "difficulty": "Tough", "stem": "<p>Which of the following statements accurately distinguishes between Bihar's three financial support schemes—<strong>Mukhyamantri Divyangjan Udyami Yojana</strong>, <strong>Jeevika Bank (Nidhi)</strong>, and <strong>Mukhyamantri Mahila Rozgar Yojana</strong>?</p>", "options": ["All three schemes provide non-repayable cash grants strictly without any loan component.", "Mukhyamantri Divyangjan Udyami Yojana provides up to ₹10 lakh (loan + grant) for ≥40% disability; Jeevika Bank provides loans up to ₹2 lakh to Jeevika SHG women; Mukhyamantri Mahila Rozgar Yojana provides aid (not a loan) to one woman per family.", "Jeevika Bank provides up to ₹10 lakh interest-free grants to BSEB toppers, while MMRY provides ₹15,000 loans exclusively to urban men.", "Mukhyamantri Divyangjan Udyami Yojana requires 80% minimum disability and offers a maximum aid of ₹2 lakh."], "answer": 1, "explanation": "<strong>Option (B) is correct:</strong> It cleanly separates all three schemes:<br>• <strong>Divyangjan Udyami Yojana:</strong> Up to ₹10 lakh (loan + grant), min 40% disability.<br>• <strong>Jeevika Bank (Nidhi):</strong> Loans (₹15k / ₹75k / ₹2L max) to Jeevika didis.<br>• <strong>MMRY:</strong> Aid (not a loan) to one woman of every family in Bihar.", "elimination": "Option (A) fails because Jeevika Bank gives <em>loans</em>; Option (C) mixes up Jeevika Bank with BSEB scholarships and MMRY with men; Option (D) distorts 40% disability / ₹10L into 80% / ₹2L → locks (B)!"}, {"id": 17, "type": "Statement-Based", "topic": "BSEB Merit Scholarship: Stream & Rank Structure", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the <strong>Deshratna Dr. Rajendra Prasad Medha Chhatravritti</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>It is administered by the Bihar School Examination Board (BSEB) as a monthly scholarship rather than a one-time lump sum.</li>\n            <li>For the Intermediate exam, the scholarship covers the top 5 ranks of each stream at ₹2,500 per month.</li>\n            <li>For the Matric exam, the scholarship covers the top 10 ranks at ₹2,500 per month.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Monthly BSEB scholarship; Intermediate top 5 of each stream = ₹2,500/month.<br><strong>Statement 3 is incorrect:</strong> Matric top 10 ranks receive <strong>₹2,000 per month</strong> (not ₹2,500/month!).", "elimination": "Subtle amount swap! Matric top 10 = <strong>₹2,000/month</strong>; Intermediate top 5 per stream = <strong>₹2,500/month</strong>. Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 18, "type": "Statement-Based", "topic": "Bihar Sports & Education Infrastructure (March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding youth-centric initiatives in Bihar:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Eklavya State Residential Sports Training Centres</em> are residential facilities run by Bihar to train grassroots sports talent into national and international players.</li>\n            <li><em>Elevate for Educators</em> uses Artificial Intelligence in Bihar's government schools to help teachers spot students struggling in reading, writing, and understanding.</li>\n            <li>Under Saat Nischay-3, 54 colleges and institutions in Bihar are being developed as Centres of Excellence, each specialising in a single subject.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three youth/education/sports initiatives in Bihar are completely accurate: Eklavya State Residential Sports Training Centres (grassroots sports), Elevate for Educators (AI in govt schools with Microsoft &amp; Piramal Foundation), and 54 single-subject Centres of Excellence under Saat Nischay-3.", "elimination": "Note: do not confuse Bihar's <em>Eklavya State Residential Sports Training Centres</em> with the Central Ministry of Tribal Affairs' <em>Eklavya Model Residential Schools (EMRS)</em>—both exist, and Statement 1 accurately describes Bihar's sports centres! Hence <strong>All three</strong>."}, {"id": 19, "type": "Analytical", "topic": "BPSC Trap: Eklavya Sports Centres vs Eklavya Schools", "difficulty": "Moderate", "stem": "<p>In Bihar's current affairs (March 2026), what is the primary mandate of the <strong>Eklavya State Residential Sports Training Centres</strong>?</p>", "options": ["Providing free UPSC coaching exclusively to tribal graduates in Patna", "Training grassroots sports talent in residential centres to become national and international players", "Running AI diagnostic labs for government school teachers with Microsoft", "Managing rural self-help group micro-credit accounts under Jeevika"], "answer": 1, "explanation": "<strong>Option (B) is correct:</strong> <em>Eklavya State Residential Sports Training Centres</em> are Bihar's residential centres dedicated to grooming grassroots sporting talent into national and international athletes.", "elimination": "The words <em>'Residential Sports Training Centres'</em> directly specify (B), while (C) describes Elevate for Educators and (D) describes Jeevika Bank → (B)."}, {"id": 20, "type": "Statement-Based", "topic": "Chronology of Bihar Events (March 2026)", "difficulty": "Tough", "stem": "<p>Arrange the following March 2026 events in Bihar in <strong>correct chronological order</strong> (earliest to latest):</p>\n        <ol class=\"stmt-list\">\n            <li>Oath of Lt Gen (Retd) Syed Ata Hasnain as the 43rd Governor of Bihar at Lok Bhavan, Patna</li>\n            <li>Supreme Court judgment striking down Bihar's Sinha Library (Requisition and Management) Act, 2015</li>\n            <li>Bihar Rajya Sabha elections in which the NDA won all 5 seats</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct chronological sequence:</p>", "options": ["1 – 2 – 3", "2 – 1 – 3", "2 – 3 – 1", "3 – 2 – 1"], "answer": 1, "explanation": "<strong>Option (B) is correct (2 – 1 – 3):</strong><br>• <strong>10 March 2026 (2):</strong> Supreme Court struck down the Sinha Library Act, 2015.<br>• <strong>14 March 2026 (1):</strong> Lt Gen (Retd) Syed Ata Hasnain took oath as 43rd Governor.<br>• <strong>16 March 2026 (3):</strong> Bihar Rajya Sabha elections (NDA won all 5 seats).", "elimination": "Anchor the middle and last dates: 10 March (Sinha Library) → 14 March (Governor's oath) → 16 March (Rajya Sabha poll). That cleanly gives <strong>2 – 1 – 3</strong> → (B)."}, {"id": 21, "type": "Pair-Based", "topic": "Partners & Administering Bodies in Bihar (March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following pairs of Bihar initiatives/events and their associated partners/authorities:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Initiative / Event</th><th>Partner / Authority</th></tr></thead>\n            <tbody>\n                <tr><td>1. Elevate for Educators (AI in Bihar govt. schools)</td><td>Microsoft and Piramal Foundation</td></tr>\n                <tr><td>2. Deshratna Dr. Rajendra Prasad Medha Chhatravritti</td><td>Bihar School Examination Board (BSEB)</td></tr>\n                <tr><td>3. Oath of 43rd Governor of Bihar (14 March 2026)</td><td>Administered by Chief Justice Sangam Kumar Sahoo</td></tr>\n                <tr><td>4. 54 Centres of Excellence in Bihar's Colleges</td><td>Launched under Saat Nischay-1 (2015)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Microsoft &amp; Piramal Foundation partner on Elevate for Educators.</li><li><strong>Pair 2 (Correct):</strong> BSEB awards the Deshratna Dr. Rajendra Prasad Medha Chhatravritti.</li><li><strong>Pair 3 (Correct):</strong> CJ Sangam Kumar Sahoo administered the oath.</li><li><strong>Pair 4 (Incorrect):</strong> The 54 Centres of Excellence in Bihar's colleges are being developed under <strong>Saat Nischay-3</strong> (2025–2030), not Saat Nischay-1!</li></ul>", "elimination": "Version-swap trap (Saat Nischay-3 → Saat Nischay-1) in Pair 4! Catching that eliminates 'All four pairs', leaving <strong>Only three pairs</strong>."}, {"id": 22, "type": "Statement-Based", "topic": "Bihar Polity: Article 14 & Judicial Review", "difficulty": "Tough", "stem": "<p>With reference to the Supreme Court's striking down of the <strong>Sinha Library Act, 2015</strong> on 10 March 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The Supreme Court invalidated the Act on the ground that it was manifestly arbitrary and violated Article 14 of the Constitution.</li>\n            <li>The judgment applies to Patna's historic Sinha Library, originally founded in 1924 by Dr Sachchidananda Sinha.</li>\n            <li>The Supreme Court upheld the State government's permanent takeover of the library while modifying only the name of the Trust.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Struck down as manifestly arbitrary under Article 14; Sinha Library founded 1924 by Sachchidananda Sinha.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 1—the Court <em>struck down</em> the takeover Act and returned management to the library's Trust!", "elimination": "Statement 1 ('struck down') and Statement 3 ('upheld permanent takeover') are direct opposites! Knocking out Statement 3 leaves (B)."}, {"id": 23, "type": "Assertion-Reason", "topic": "Foundational Learning & AI in Bihar Schools", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Bihar's <strong>Elevate for Educators</strong> programme:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Bihar has partnered with Microsoft and the Piramal Foundation to introduce Artificial Intelligence into teaching across government schools under the 'Elevate for Educators' initiative.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The AI tools assist teachers in identifying children who are weak in foundational skills of reading, writing, and understanding.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Bringing AI into Bihar government school teaching via Microsoft and Piramal Foundation directly serves the pedagogical objective of spotting learning gaps in reading, writing, and comprehension early.", "elimination": "Direct means-to-objective link: why integrate AI into government school teaching under Elevate for Educators? To help teachers spot children weak in reading, writing, and understanding → (A)."}, {"id": 24, "type": "Statement-Based", "topic": "Bihar Rajya Sabha Elections & Representation", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>16 March 2026 Rajya Sabha election</strong> in Bihar:</p>\n        <ol class=\"stmt-list\">\n            <li>Five Rajya Sabha seats from Bihar were up for election, all five of which were won by candidates of the National Democratic Alliance (NDA).</li>\n            <li>The opposition fielded only one candidate—Amarendra Dhari Singh of the RJD—who was defeated.</li>\n            <li>All five seats were won unopposed by the opposition alliance.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NDA won all 5 Bihar seats in the contested poll of 16 March 2026; RJD's Amarendra Dhari Singh (sole opposition candidate) lost.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statements 1 and 2 (NDA won all 5 in a contested poll—not unopposed by the opposition!).", "elimination": "Self-contradiction between Statement 1/2 and Statement 3 eliminates (C) and (D) instantly, locking (B)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Bihar Revision (Test 19)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Bihar Scheme / Ruling / Appointment — March 2026)</strong> with <strong>List-II (Key Anchor)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Item)</th><th>List-II (Key Anchor)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Lt Gen (Retd) Syed Ata Hasnain</td><td>1. Violated Article 14 (manifest arbitrariness); management restored to Trust</td></tr>\n                <tr><td>B. Sinha Library Act, 2015</td><td>2. 43rd Governor of Bihar; former GOC, Chinar Corps (Srinagar)</td></tr>\n                <tr><td>C. Mukhyamantri Divyangjan Udyami Yojana</td><td>3. BSEB monthly scholarship (₹2,000 Matric top 10; ₹2,500 Inter top 5/stream)</td></tr>\n                <tr><td>D. Deshratna Dr. Rajendra Prasad Medha Chhatravritti</td><td>4. Up to ₹10 lakh/unit (loan + grant); minimum 40% disability</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-2, B-4, C-1, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> 43rd Governor of Bihar, former GOC Chinar Corps.</li><li><strong>B–1:</strong> Sinha Library Act, 2015 struck down under Article 14.</li><li><strong>C–4:</strong> Mukhyamantri Divyangjan Udyami Yojana: up to ₹10 lakh, ≥40% disability.</li><li><strong>D–3:</strong> Deshratna Dr. Rajendra Prasad Medha Chhatravritti: BSEB monthly merit scholarship.</li></ul>", "elimination": "Direct anchors lock all four cleanly: <em>Chhatravritti</em> = scholarship (D–3, eliminates D), <em>Divyangjan</em> = 40% disability (C–4, eliminates B), <em>Act</em> = Article 14 (B–1, eliminates C) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_19";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 19? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 19 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 28 — 106th &amp; 131st Bills, CAPF/SHANTI/Gaming Acts, Maritime Pool &amp; Polity (Apr 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 28 / 50</span>
+        <span>106th &amp; 131st Bills, CAPF/SHANTI/Gaming Acts, Maritime Pool &amp; NITI Aayog — April 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 28</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 28 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">106th &amp; 131st Bills, CAPF/SHANTI/Gaming Acts, Maritime Pool &amp; NITI Aayog — April 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 28</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Infrastructure & Energy Schemes: Maritime Pool, PMGSY-III & Small Hydro", "difficulty": "Tough", "stem": "<p>Consider the following Union Government schemes highlighted in <strong>April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Approved on 18 April 2026 with a sovereign guarantee of ₹12,980 crore to cut reliance on foreign insurers, the <em>Bharat Maritime Insurance Pool</em> covers 4 risks: hull &amp; machinery, cargo, Protection &amp; Indemnity (P&amp;I), and war risk.</li>\n            <li>On 18 April 2026, the Union Cabinet extended <em>PM Gram Sadak Yojana-III (PMGSY-III)</em> (Ministry of Rural Development) up to March 2028 with a revised outlay of ₹83,977 crore.</li>\n            <li>Under India's classification, hydro projects up to 25 MW are 'small hydro' under MNRE (with Bihar's small hydro potential estimated at 526.98 MW), while projects above 25 MW are 'large hydro' under the Ministry of Power.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three infrastructure &amp; energy schemes (plus Bihar's exact 526.98 MW small hydro potential!) are 100% accurate:<br>1. <strong>Bharat Maritime Insurance Pool:</strong> ₹12,980 cr sovereign guarantee; 4 exact risks.<br>2. <strong>PMGSY-III:</strong> Extended to March 2028; ₹83,977 cr revised outlay.<br>3. <strong>Small Hydro (≤25 MW = MNRE; &gt;25 MW = Ministry of Power):</strong> Bihar potential = <strong>526.98 MW</strong>.", "elimination": "Check the classic static UPSC/BPSC distinction in Statement 3: ≤25 MW = Small Hydro (MNRE), &gt;25 MW = Large Hydro (Ministry of Power)—100% exact! All three hold → <strong>All three</strong>."}, {"id": 2, "type": "Statement-Based", "topic": "Polity Blockbuster: 106th Amendment Act & Defeat of 131st Amendment Bill (April 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding women's reservation in Parliament and State Assemblies in <strong>April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The <em>Nari Shakti Vandan Adhiniyam, 2023</em> (Constitution 106th Amendment Act, 2023—providing 33% reservation for women) was brought into force on 16 April 2026, though under Article 334A reservation takes effect only after a Census and delimitation.</li>\n            <li>On 17 April 2026, the <em>Constitution (131st Amendment) Bill, 2026</em>—which sought to implement women's reservation via delimitation based on an already published Census and raise Lok Sabha's maximum strength from 550 to 850—was defeated in Lok Sabha (298 for, 230 against; short of the 352 two-thirds majority required under Article 368).</li>\n            <li>It marked the first major legislative defeat of the Union government in office since 2014.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three historic Indian Polity developments of 16–17 April 2026 are 100% exact:<br>1. <strong>106th CAA (2023)</strong> notified into force on <strong>16 April 2026</strong>; Article 334A links rollout to Census + delimitation.<br>2. <strong>131st Amendment Bill, 2026</strong> defeated on <strong>17 April 2026</strong> (298 ayes vs 230 noes out of 528 present &amp; voting; 2/3rd of 528 = <strong>352</strong>!). Proposed LS max strength: 550 → <strong>850</strong>.<br>3. First major legislative defeat of the Union government since 2014.", "elimination": "Do the quick Article 368 math right inside Statement 2: 298 + 230 = 528 present &amp; voting, and (2/3) × 528 = <strong>352</strong>! 298 &lt; 352 → Bill defeated! Everything checks out → <strong>All three</strong>."}, {"id": 3, "type": "Statement-Based", "topic": "Parliamentary Acts: CAPF Act 2026 & Andhra Pradesh Reorganisation Amendment Act 2026", "difficulty": "Tough", "stem": "<p>Consider the following two Acts passed by Parliament on <strong>2 April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The <em>Central Armed Police Forces (General Administration) Act, 2026</em> (President's assent 9 April) overrides the Supreme Court's 23 May 2025 order and statutorily fixes IPS deputation quotas in CAPFs at 50% of IG posts, at least 67% of ADG posts, and 100% of SDG and DG posts.</li>\n            <li>The <em>Andhra Pradesh Reorganisation (Amendment) Act, 2026</em> (President's assent 6 April) makes Amaravati the sole statutory capital of Andhra Pradesh with retrospective effect from 2 June 2024 (when Hyderabad's 10-year common capital status ended).</li>\n            <li>Under the Andhra Pradesh Reorganisation (Amendment) Act, 2026, Hyderabad remains the joint capital of Andhra Pradesh and Telangana till 2034.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> CAPF Act 2026 fixes IPS deputation (IG: 50%, ADG: ≥67%, SDG/DG: all posts); AP Reorganisation Amendment Act 2026 legally makes <strong>Amaravati</strong> the sole capital w.e.f. <strong>2 June 2024</strong>.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2—Hyderabad's 10-year common capital tenure (2014–2024) ended on 2 June 2024!", "elimination": "Statements 2 and 3 directly clash (Amaravati sole capital from 2 June 2024 vs Hyderabad joint capital till 2034)! Knocking out Statement 3 leaves (B)."}, {"id": 4, "type": "Statement-Based", "topic": "Nuclear Liability Law: SHANTI Act, 2025", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025</strong> (President's assent 20 December 2025), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It establishes a graded nuclear damage liability cap for plant operators ranging from ₹100 crore to ₹3,000 crore depending on the type of plant.</li>\n            <li>Above the operator's cap, the Government of India covers liability up to 300 million Special Drawing Rights (SDRs—the IMF's unit of account).</li>\n            <li>Beyond the 300 million SDR tier, supplementary compensation is drawn from the international pool under the Convention on Supplementary Compensation (CSC), to which India is a party.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three tiers of the <strong>SHANTI Act, 2025</strong> nuclear liability cascade are 100% accurate:<br>1. <strong>Tier 1 (Operator):</strong> Graded ₹100 cr – ₹3,000 cr by plant type.<br>2. <strong>Tier 2 (Government of India):</strong> Up to <strong>300 million SDR</strong> (IMF unit of account).<br>3. <strong>Tier 3 (International Pool):</strong> <strong>Convention on Supplementary Compensation (CSC)</strong>.", "elimination": "Check the classic international nuclear liability architecture: India ratified the <strong>CSC</strong> (300 million SDR national tier + international supplementary pool), and SHANTI Act 2025 introduced graded operator caps (₹100 cr–₹3,000 cr) → <strong>All three</strong>."}, {"id": 5, "type": "Statement-Based", "topic": "Social Justice Legislation: Transgender Persons Amendment Act, 2026", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Transgender Persons (Protection of Rights) Amendment Act, 2026</strong> (President's assent 30 March 2026), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It omits Section 4(2) of the 2019 Act, which had recognised the right to self-perceived gender identity.</li>\n            <li>A certificate of identity will now be issued by the District Magistrate after examining the recommendation of a medical board.</li>\n            <li>It creates a new offence of kidnapping and causing grievous hurt to force a person into a transgender identity, punishable with rigorous imprisonment of 10 years to life (and life imprisonment if the victim is a child).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three key amendments in the <strong>Transgender Persons (Protection of Rights) Amendment Act, 2026</strong> (Ministry of Social Justice &amp; Empowerment; passed 25 Mar, assent 30 Mar 2026) are exact: omits Section 4(2), mandates DM certificate after examining a medical board's recommendation, and introduces strict punishment (10 yrs–life; life if child) for forced transgender identity via kidnapping &amp; grievous hurt.", "elimination": "Every statutory section (Sec 4(2) of 2019 Act), authority (District Magistrate + medical board), and penal enhancement matches precisely → <strong>All three</strong>."}, {"id": 6, "type": "Statement-Based", "topic": "Digital Regulation: Promotion & Regulation of Online Gaming Rules, 2026", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Promotion and Regulation of Online Gaming Rules, 2026</strong> (notified 22 April 2026; effective 1 May 2026 under the 2025 Act), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>They establish the <em>Online Gaming Authority of India</em> as the sector's regulator, headquartered in the National Capital Territory of Delhi.</li>\n            <li>They provide a time-bound test to determine whether a game is a prohibited 'online money game' or a permitted e-sport / online social game.</li>\n            <li>They legalise unrestricted real-money gambling and abolish all regulatory oversight over online games.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Online Gaming Authority of India (HQ: NCT Delhi); time-bound test distinguishing banned online money games from permitted e-sports and online social games.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statements 1 &amp; 2 (online money games are <em>banned</em>, and a new national regulator is being <em>created</em>!).", "elimination": "Statement 3 contradicts both Statement 1 (regulator created) and Statement 2 (money games banned)! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 7, "type": "Match the Following", "topic": "State Bills, Acts & Ordinances (March–April 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (State Legislation — March/April 2026)</strong> with <strong>List-II (Core Provision)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (State Law / Bill)</th><th>List-II (Core Provision)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Telangana Employees Accountability &amp; Monitoring of Parental Support Bill, 2026</td><td>1. Khasi and Garo designated official languages alongside English</td></tr>\n                <tr><td>B. Jaagat Jot Sri Guru Granth Sahib Satkar (Amendment) Act, 2026 (Punjab)</td><td>2. Neglected parent can receive 15% of employee's gross monthly salary or ₹10,000, whichever is less</td></tr>\n                <tr><td>C. Meghalaya Official Languages Ordinance, 2026 (16 Apr)</td><td>3. Committee chaired by Justice Ranjana Prakash Desai to draft Uniform Civil Code</td></tr>\n                <tr><td>D. Madhya Pradesh &amp; Chhattisgarh UCC Committees (April 2026)</td><td>4. Up to life imprisonment &amp; fine up to ₹25 lakh for sacrilege (<em>beadbi</em>) in communal conspiracy</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-4, C-1, D-3", "A-2, B-1, C-4, D-3", "A-4, B-2, C-1, D-3", "A-2, B-4, C-3, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Telangana Bill (29 Mar 2026): neglected dependent parent gets 15% of gross monthly salary or ₹10,000, whichever is less.</li><li><strong>B–4:</strong> Punjab Act (passed unanimously 13 Apr, Governor assent 17 Apr): up to life imprisonment + ₹25L fine for sacrilege conspiracy.</li><li><strong>C–1:</strong> Meghalaya Ordinance (16 Apr): Khasi &amp; Garo made state official languages alongside English (long-standing demand for Eighth Schedule inclusion).</li><li><strong>D–3:</strong> MP &amp; Chhattisgarh UCC drafting panels — both chaired by Justice Ranjana Prakash Desai!</li></ul>", "elimination": "State &amp; cultural keywords lock every single pair: Khasi/Garo = Meghalaya (C–1, eliminates B & D), Guru Granth Sahib = Punjab sacrilege law (B–4, eliminates C) → locks (A)!"}, {"id": 8, "type": "Statement-Based", "topic": "Biodiversity Conservation Project: Tamil Nadu & Meghalaya (April 2026)", "difficulty": "Tough", "stem": "<p>With reference to the 5-year project <strong>'Strengthening Institutional Capacities for Securing Biodiversity Conservation Commitments'</strong> launched in April 2026 by MoEFCC and NBA (with a $4.88 million GEF–UNDP grant for 2025–2030), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It aims to integrate biodiversity conservation directly into Gram Panchayat Development Plans (GPDPs).</li>\n            <li>In Tamil Nadu, it focuses on the Sathyamangalam landscape covering Mudumalai and Sathyamangalam Tiger Reserves.</li>\n            <li>In Meghalaya, it focuses on the Garo Hills covering Nokrek Biosphere Reserve, Balpakram National Park, and Siju Wildlife Sanctuary.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three ecological &amp; protected-area mappings are 100% accurate:<br>1. Integrates biodiversity into GPDPs ($4.88 mn GEF–UNDP grant, 2025–30).<br>2. <strong>Tamil Nadu:</strong> Sathyamangalam landscape (Mudumalai TR + Sathyamangalam TR).<br>3. <strong>Meghalaya (Garo Hills):</strong> Nokrek Biosphere Reserve + Balpakram NP + Siju WLS.", "elimination": "Static Protected Area check: Mudumalai &amp; Sathyamangalam are adjoining TN Nilgiri-landscape Tiger Reserves, while Nokrek, Balpakram, and Siju are the exact Garo Hills trio of Meghalaya → <strong>All three</strong>."}, {"id": 9, "type": "Match the Following", "topic": "Operations, Missions & Awareness Campaigns (April 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Mission / Operation — April 2026)</strong> with <strong>List-II (Implementing Agency &amp; Objective)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Mission / Operation)</th><th>List-II (Agency &amp; Objective)</th></tr></thead>\n            <tbody>\n                <tr><td>A. SADHANA Saptah 2026 (2–10 Apr)</td><td>1. C-DAC Hyderabad (MeitY) &amp; Reliance Foundation — train 10 lakh rural women as Cyber Sakhis by 2029 (MP &amp; Odisha first)</td></tr>\n                <tr><td>B. e-SafeHER (13 Apr)</td><td>2. Mission Karmayogi (DoPT) — National Learning Week; tagline 'Ham Bane Karmayogi'</td></tr>\n                <tr><td>C. Operation Chakra-V</td><td>3. Narcotics Control Bureau (NCB) — extraditing fugitive drug traffickers (1st: Mohammad Salim Dola from Turkey)</td></tr>\n                <tr><td>D. Operation Global-Hunt</td><td>4. CBI nationwide drive against cyber crime &amp; fake SIM card suppliers (main supplier arrested at Guwahati)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> <em>SADHANA Saptah 2026</em> (Strengthening Adaptive Development and Humane Aptitude for National Advancement) under Mission Karmayogi (DoPT / iGOT Karmayogi / CBC).</li><li><strong>B–1:</strong> <em>e-SafeHER</em> (C-DAC Hyderabad + Reliance Foundation) trains 10 lakh rural women as <em>Cyber Sakhis</em> by 2029 (begins in MP &amp; Odisha).</li><li><strong>C–4:</strong> CBI's <em>Operation Chakra-V</em> targets cyber fraud &amp; fake SIM suppliers.</li><li><strong>D–3:</strong> NCB's <em>Operation Global-Hunt</em> brings back overseas drug traffickers (1st return: Mohammad Salim Dola from Turkey, 28 Apr 2026).</li></ul>", "elimination": "<em>SafeHER</em> → rural women Cyber Sakhis (B–1, eliminates B & D), CBI's famous cyber-drive series = <em>Operation Chakra</em> (C–4, eliminates C) → locks (A)!"}, {"id": 10, "type": "Match the Following", "topic": "AI Chatbots, Portals & Apps (March–April 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Digital Platform / Chatbot)</strong> with <strong>List-II (Owner / Developer &amp; Mandate)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Platform / App)</th><th>List-II (Agency &amp; Purpose)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Nyaya Setu (29 Mar 2026)</td><td>1. FSSAI (on FoSCoS) — public online tracking to pull unsafe food off market</td></tr>\n                <tr><td>B. Kar Saathi (20 Mar 2026)</td><td>2. Ministry of Social Justice &amp; Empowerment — real-time beggary survey (goal: Bhiksha Vritti Mukt Bharat)</td></tr>\n                <tr><td>C. Food Recall Portal (18 Mar 2026)</td><td>3. Dept of Justice (DISHA) built by Digital India BHASHINI Division — multilingual AI legal help chatbot</td></tr>\n                <tr><td>D. SMILE–Beggary Survey Mobile App</td><td>4. Income Tax Department — AI chatbot helping taxpayers plan tax &amp; file returns</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-4, B-3, C-1, D-2", "A-3, B-4, C-2, D-1", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <em>Nyaya Setu</em> (Dept of Justice under DISHA; built by Digital India BHASHINI Division) = voice/text AI legal aid chatbot.</li><li><strong>B–4:</strong> <em>Kar Saathi</em> (<em>Kar</em> = tax!) = Income Tax Department's AI chatbot.</li><li><strong>C–1:</strong> <em>Food Recall Portal</em> on FSSAI's FoSCoS licensing platform.</li><li><strong>D–2:</strong> <em>SMILE–Beggary Survey App</em> launched at Chandigarh Chintan Shivir (24–26 Apr 2026) under SMILE (launched 2022; 2 sub-schemes: transgender persons &amp; persons engaged in begging).</li></ul>", "elimination": "Hindi/English word roots decode every single pair: <em>Nyaya</em> = justice (A–3, eliminates B), <em>Kar</em> = tax (B–4, eliminates D), <em>Food</em> = FSSAI (C–1, eliminates C) → locks (A)!"}, {"id": 11, "type": "Statement-Based", "topic": "Constitution in Sindhi & Eighth Schedule History", "difficulty": "Tough", "stem": "<p>With reference to the updated <strong>Constitution of India in Sindhi</strong> released on 10 April 2026 (Sindhi Bhasha Diwas) by the Legislative Department, Ministry of Law and Justice, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was released in two scripts: Devanagari (1st edition—for the first time since Independence) and Persian (2nd edition).</li>\n            <li>Sindhi was added to the Eighth Schedule of the Constitution by the 21st Constitutional Amendment Act, 1967.</li>\n            <li>Sindhi was one of the original 14 languages included in the Eighth Schedule in 1950.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Released in both Devanagari (1st time since Independence!) and Persian (2nd edition) on 10 Apr 2026; Sindhi was the <strong>15th language</strong> added via the <strong>21st CAA, 1967</strong>.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2 (it was added in 1967, NOT an original 1950 language!).", "elimination": "Statements 2 and 3 are mutually exclusive (added by 21st CAA 1967 vs original 1950 language)! Every Polity student knows 21st CAA 1967 added Sindhi → eliminates Statement 3, locking (B)."}, {"id": 12, "type": "Statement-Based", "topic": "Key Appointments, Commissions & Voter Turnout (April 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following major polity developments of <strong>April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Former Chief Economic Adviser and 15th Finance Commission member Ashok Kumar Lahiri was appointed Vice Chairman of NITI Aayog on 24 April 2026, succeeding Suman K. Bery.</li>\n            <li>On 16 April 2026, the Union Government constituted the apex inter-ministerial <em>AI Governance and Economic Group (AIGEG)</em> chaired by Union Minister Ashwini Vaishnaw.</li>\n            <li>In the April 2026 Assembly elections, Tamil Nadu and West Bengal recorded their highest voter turnout since Independence (with West Bengal crossing 90% for the first time), while Assam and Puducherry also posted record turnouts.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three polity headlines of April 2026 are 100% accurate:<br>1. <strong>NITI Aayog Vice Chairman:</strong> <strong>Ashok Kumar Lahiri</strong> (succeeding Suman K. Bery, 24 Apr 2026).<br>2. <strong>AIGEG Chair:</strong> Union IT/Electronics Minister <strong>Ashwini Vaishnaw</strong> (16 Apr 2026).<br>3. <strong>April 2026 Assembly Turnout:</strong> Record turnout in TN, WB (&gt;90% for 1st time!), Assam, and Puducherry.", "elimination": "Every person–post pairing (Ashok Kumar Lahiri → NITI Aayog VC; Ashwini Vaishnaw → AIGEG) and electoral milestone is exact → <strong>All three</strong>."}, {"id": 13, "type": "Assertion-Reason", "topic": "Parliamentary Arithmetic: Defeat of 131st Amendment Bill, 2026", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the Lok Sabha vote of <strong>17 April 2026</strong> on the Constitution (131st Amendment) Bill, 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Despite winning more votes in favour (298) than against (230) out of 528 members present and voting, the Constitution (131st Amendment) Bill, 2026 was defeated in the Lok Sabha.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Under Article 368 of the Constitution, a Constitutional Amendment Bill requires a special majority—including a majority of not less than two-thirds of the members present and voting (which equalled 352 out of 528).</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Under Article 368, a simple majority (298 &gt; 230) is insufficient; because 298 fell 54 votes short of the mandatory two-thirds threshold of 352 (2/3 of 528), the Bill was defeated.", "elimination": "Direct Article 368 causation: why does 298–230 count as a defeat? Because 2/3 of 528 = 352 under Article 368 (Statement-II) → (A)."}, {"id": 14, "type": "Statement-Based", "topic": "Mission Karmayogi Institutional Architecture", "difficulty": "Moderate", "stem": "<p>In the context of <strong>SADHANA Saptah 2026</strong> (2–10 April 2026; National Learning Week), consider the following statements regarding <strong>Mission Karmayogi</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Launched in 2020 as the National Programme for Civil Services Capacity Building (NPCSCB), it is run by the Department of Personnel and Training (DoPT).</li>\n            <li>Its online learning platform is <em>iGOT Karmayogi</em>, and the <em>Capacity Building Commission (CBC)</em> assists ministries in planning staff training.</li>\n            <li>Its 2026 National Learning Week tagline was <em>'Ham Bane Karmayogi'</em>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Mission Karmayogi facts are exact: launched 2020 under DoPT, iGOT Karmayogi platform + Capacity Building Commission (CBC), and SADHANA Saptah tagline <em>'Ham Bane Karmayogi'</em>.", "elimination": "Mission Karmayogi (2020, DoPT, iGOT, CBC) is a core Governance topic—all three statements align seamlessly → <strong>All three</strong>."}, {"id": 15, "type": "Analytical", "topic": "Bharat Maritime Insurance Pool: Four Risk Categories", "difficulty": "Moderate", "stem": "<p>Approved by the Union Cabinet on 18 April 2026 with a ₹12,980 crore sovereign guarantee, the <strong>Bharat Maritime Insurance Pool</strong> covers four specific categories of maritime risk. Which of the following is <strong>NOT</strong> one of those four covered risks?</p>", "options": ["Hull and machinery (the ship itself)", "Cargo and War risk", "Protection and Indemnity (P&I — third-party liability)", "Domestic crop hailstorm insurance"], "answer": 3, "explanation": "<strong>Option (D) is NOT covered:</strong> The four maritime risks covered by the Bharat Maritime Insurance Pool are: (1) Hull &amp; Machinery, (2) Cargo, (3) Protection &amp; Indemnity (P&amp;I), and (4) War risk. Crop hailstorm insurance is covered under PMFBY, not a maritime shipping pool!", "elimination": "Options (A), (B), and (C) already cover all 4 maritime shipping risks (1+2+1 = 4), while 'crop hailstorm' is obviously terrestrial agriculture → (D)."}, {"id": 16, "type": "Statement-Based", "topic": "SEBI Mission Jagrook & SMILE Scheme (2022)", "difficulty": "Moderate", "stem": "<p>Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Mission Jagrook</em> is a nationwide investor awareness initiative launched by SEBI at its Foundation Day programme in Mumbai on 25 April 2026.</li>\n            <li>The <em>SMILE</em> scheme (Support for Marginalized Individuals for Livelihood and Enterprise), launched in 2022 by the Ministry of Social Justice &amp; Empowerment, comprises two sub-schemes: one for transgender persons and one for persons engaged in begging (aiming for <em>Bhiksha Vritti Mukt Bharat</em>).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> SEBI launched <em>Mission Jagrook</em> in Mumbai (25 Apr 2026), and MoSJE's 2022 SMILE scheme explicitly operates through those exact two sub-schemes (transgender persons + rehabilitation of persons engaged in begging).", "elimination": "Both institutions and mandates (SEBI = investor awareness in Mumbai; SMILE = transgender + beggary rehabilitation) are 100% accurate → (C)."}, {"id": 17, "type": "Pair-Based", "topic": "CAPF Act, 2026: Statutory IPS Deputation Shares", "difficulty": "Tough", "stem": "<p>Under the <strong>Central Armed Police Forces (General Administration) Act, 2026</strong>, consider the following pairs of senior CAPF ranks and their statutorily fixed IPS deputation shares:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>CAPF Senior Rank</th><th>Statutory IPS Deputation Share</th></tr></thead>\n            <tbody>\n                <tr><td>1. Inspector General (IG)</td><td>50%</td></tr>\n                <tr><td>2. Additional Director General (ADG)</td><td>At least 67%</td></tr>\n                <tr><td>3. Special Director General (SDG) &amp; Director General (DG)</td><td>All posts (100%)</td></tr>\n                <tr><td>4. Assistant Commandant (entry-level officer)</td><td>100% reserved for IPS</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> IG = 50%.</li><li><strong>Pair 2 (Correct):</strong> ADG = at least 67%.</li><li><strong>Pair 3 (Correct):</strong> SDG &amp; DG = all posts.</li><li><strong>Pair 4 (Incorrect):</strong> Entry-level Assistant Commandants in CAPFs are directly recruited via UPSC's <strong>CAPF (AC) Examination</strong>—NOT IPS deputation!</li></ul>", "elimination": "Every competitive exam aspirant knows Assistant Commandants are recruited via the UPSC CAPF (AC) exam, never filled 100% by IPS deputation! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 18, "type": "Statement-Based", "topic": "Lok Sabha Strength & Delimitation Freeze (Article 81 & 82)", "difficulty": "Tough", "stem": "<p>In the context of the defeated <strong>Constitution (131st Amendment) Bill, 2026</strong>, consider the following statements regarding Lok Sabha seat allocation:</p>\n        <ol class=\"stmt-list\">\n            <li>At present, the State-wise allocation of Lok Sabha seats remains frozen on the basis of the 1971 Census until the first Census taken after 2026.</li>\n            <li>The present constitutional maximum strength of the Lok Sabha is 550, which the defeated 131st Amendment Bill proposed to expand to 850.</li>\n            <li>Under the 106th Amendment Act (Article 334A), the one-third reservation for women takes immediate effect without waiting for any Census or delimitation.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Seat freeze rests on 1971 Census until the 1st Census after 2026 (per 84th CAA, 2001); Lok Sabha max strength is 550 (after 104th CAA removed 2 Anglo-Indian seats), proposed to become 850.<br><strong>Statement 3 is incorrect:</strong> Under <strong>Article 334A</strong>, the 33% reservation begins <em>only after</em> a Census and delimitation—which is precisely why the 131st Amendment Bill was attempted!", "elimination": "If Article 334A didn't require a Census + delimitation, there would have been no need for the 131st Amendment Bill in the first place! Eliminating Statement 3 leaves (B)."}, {"id": 19, "type": "Statement-Based", "topic": "Rural Women Cybersecurity: e-SafeHER", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>e-SafeHER</strong> programme launched on 13 April 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is a cybersecurity awareness training programme aiming to train 10 lakh rural women as <em>Cyber Sakhis</em> by 2029.</li>\n            <li>It is implemented by C-DAC Hyderabad (under MeitY) in partnership with Reliance Foundation, commencing initially in Madhya Pradesh and Odisha.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Launched 13 April 2026, <em>e-SafeHER</em> (C-DAC Hyderabad + Reliance Foundation) begins in MP &amp; Odisha and targets training 10 lakh rural women as <em>Cyber Sakhis</em> by 2029.", "elimination": "Both target (10 lakh Cyber Sakhis by 2029) and institutional/state rollout (C-DAC Hyderabad + Reliance Foundation; MP &amp; Odisha) are exact → (C)."}, {"id": 20, "type": "Statement-Based", "topic": "Justice Ranjana Prakash Desai & State UCC Panels", "difficulty": "Moderate", "stem": "<p>Which retired Supreme Court Judge was appointed in <strong>April 2026</strong> to chair both the <strong>Madhya Pradesh</strong> and <strong>Chhattisgarh</strong> State committees formed to draft a Uniform Civil Code (having earlier headed similar UCC panels for Uttarakhand and Gujarat)?</p>", "options": ["Justice Indu Malhotra", "Justice Ranjana Prakash Desai", "Justice Hima Kohli", "Justice B.V. Nagarathna"], "answer": 1, "explanation": "<strong>Option (B) is correct:</strong> Retired Supreme Court Judge <strong>Justice Ranjana Prakash Desai</strong> chairs the UCC drafting committees of Madhya Pradesh and Chhattisgarh (following her earlier chairmanships of the Uttarakhand and Gujarat UCC panels).", "elimination": "Justice B.V. Nagarathna is a sitting SC judge (eliminating D); Justice Ranjana Prakash Desai is India's unmistakable UCC-panel chairperson across Uttarakhand, Gujarat, MP, and Chhattisgarh → (B)."}, {"id": 21, "type": "Pair-Based", "topic": "Official Names & Expansions (Test 28)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of acronyms from April 2026 Acts/Schemes and their exact expansions:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Acronym</th><th>Expansion</th></tr></thead>\n            <tbody>\n                <tr><td>1. SHANTI Act, 2025</td><td>Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India</td></tr>\n                <tr><td>2. SADHANA (Saptah 2026)</td><td>Strengthening Adaptive Development and Humane Aptitude for National Advancement</td></tr>\n                <tr><td>3. SMILE (scheme, 2022)</td><td>Support for Marginalized Individuals for Livelihood and Enterprise</td></tr>\n                <tr><td>4. AIGEG (constituted 16 April 2026)</td><td>All-India Green Energy Grid</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> SHANTI = Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India.</li><li><strong>Pair 2 (Correct):</strong> SADHANA = Strengthening Adaptive Development and Humane Aptitude for National Advancement.</li><li><strong>Pair 3 (Correct):</strong> SMILE = Support for Marginalized Individuals for Livelihood and Enterprise.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>AIGEG</strong> (chaired by Ashwini Vaishnaw) stands for <strong>AI Governance and Economic Group</strong>—not 'All-India Green Energy Grid'!</li></ul>", "elimination": "Remember Union IT Minister Ashwini Vaishnaw chairs AIGEG—connecting 'AI' directly to <strong>AI Governance and Economic Group</strong>! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 22, "type": "Statement-Based", "topic": "Food Safety Digitalisation: FSSAI Food Recall Portal", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding FSSAI's <strong>Food Recall Portal</strong> (operational from 18 March 2026):</p>\n        <ol class=\"stmt-list\">\n            <li>It digitises food recalls and their monitoring to remove unsafe food products from the market via FSSAI's licensing system <em>FoSCoS</em> (Food Safety Compliance System).</li>\n            <li>Recall details published on the portal are open to the public for transparency and consumer safety.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Integrated into FSSAI's FoSCoS platform, the Food Recall Portal makes unsafe-food recall details publicly accessible.", "elimination": "A public food-recall portal serves zero consumer-safety purpose unless details are open to the public—and FoSCoS is FSSAI's exact compliance backbone → (C)."}, {"id": 23, "type": "Assertion-Reason", "topic": "Rural Connectivity: PMGSY-III Extension up to March 2028", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding <strong>PM Gram Sadak Yojana-III (PMGSY-III)</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> On 18 April 2026, the Union Cabinet approved the continuation of PMGSY-III up to March 2028 with a revised outlay of ₹83,977 crore.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Rather than solely building first-time connectivity to unconnected habitations, PMGSY-III specifically consolidates and upgrades existing 'through routes' and 'major rural links' connecting villages to Gramin Agricultural Markets (GrAMs), higher secondary schools, and hospitals.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (PMGSY-III extended to March 2028 with ₹83,977 cr revised outlay; PMGSY-III upgrades through routes &amp; major rural links to GrAMs, schools &amp; hospitals). Statement-II describes the core objective of PMGSY-III rather than specifically explaining why its deadline was extended to March 2028.", "elimination": "Both statements are verified (eliminating C and D). Test causation: the scheme's original mandate (GrAMs/schools/hospitals) doesn't explain the specific 2028 extension date → (B)."}, {"id": 24, "type": "Statement-Based", "topic": "Meghalaya Languages & Eighth Schedule Demand", "difficulty": "Moderate", "stem": "<p>Through the <strong>Meghalaya Official Languages Ordinance, 2026</strong> approved by the Meghalaya Cabinet on 16 April 2026, which two indigenous languages are designated official languages of Meghalaya alongside English?</p>", "options": ["Khasi and Garo", "Bodo and Karbi", "Mizo and Kokborok", "Ao and Angami"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Khasi and Garo</strong> are Meghalaya's principal indigenous languages (with a long-standing demand for inclusion in the Constitution's Eighth Schedule), made official languages of Meghalaya beside English.", "elimination": "Basic Northeast Geography: Garo, Khasi, and Jaintia Hills are the three iconic hill ranges of <strong>Meghalaya</strong>! (Bodo/Karbi = Assam; Kokborok = Tripura; Ao/Angami = Nagaland) → (A)."}, {"id": 25, "type": "Pair-Based", "topic": "High-Yield Polity & Law Dates (Test 28)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of landmark April 2026 dates and events:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Date (April 2026)</th><th>Landmark Event</th></tr></thead>\n            <tbody>\n                <tr><td>1. 10 April 2026 (Sindhi Bhasha Diwas)</td><td>Updated Constitution of India in Sindhi released in Devanagari &amp; Persian scripts</td></tr>\n                <tr><td>2. 16 April 2026</td><td>Nari Shakti Vandan Adhiniyam (106th Amendment Act, 2023) brought into force</td></tr>\n                <tr><td>3. 17 April 2026</td><td>Constitution (131st Amendment) Bill, 2026 defeated in Lok Sabha (298–230)</td></tr>\n                <tr><td>4. 24 April 2026</td><td>Suman K. Bery appointed as the new Vice Chairman of NITI Aayog</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Sindhi Constitution released on 10 April 2026.</li><li><strong>Pair 2 (Correct):</strong> 106th Amendment Act brought into force on 16 April 2026.</li><li><strong>Pair 3 (Correct):</strong> 131st Amendment Bill defeated in Lok Sabha on 17 April 2026.</li><li><strong>Pair 4 (Incorrect):</strong> Predecessor/successor swap! On 24 April 2026, <strong>Ashok Kumar Lahiri</strong> was appointed Vice Chairman of NITI Aayog, <em>succeeding</em> Suman K. Bery!</li></ul>", "elimination": "Spotting the outgoing vs incoming VC swap in Pair 4 (<strong>Ashok Kumar Lahiri</strong> replaced Suman K. Bery!) eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_28";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 28? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 28 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

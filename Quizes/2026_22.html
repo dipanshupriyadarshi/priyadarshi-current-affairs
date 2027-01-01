@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 22 — State Bills, Supreme Court Rulings, NDC, WTO MC14 &amp; Global Visits (Mar 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 22 / 50</span>
+        <span>State Bills, Supreme Court Rulings, NDC, WTO MC14 &amp; Global Visits — March 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 22</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 22 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">State Bills, Supreme Court Rulings, NDC, WTO MC14 &amp; Global Visits — March 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 22</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Polity & Elections (March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following political and electoral milestones of <strong>March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>On 15 March 2026, the Election Commission announced the 2026 Assembly election schedule (polling between 9 and 29 April 2026) for five States/UTs: West Bengal, Tamil Nadu, Keralam, Assam, and Puducherry.</li>\n            <li>On 22 March 2026, PM Narendra Modi became the longest-serving head of a government in India (8,931 combined days as CM of Gujarat and PM), surpassing former Sikkim CM Pawan Kumar Chamling's record of 8,930 days.</li>\n            <li>Former Union Minister of State Sadhvi Niranjan Jyoti assumed charge as Chairperson of the National Commission for Backward Classes (NCBC) in March 2026.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three March 2026 political &amp; electoral milestones are exact:<br>1. 2026 Assembly elections (9–29 Apr 2026): <strong>West Bengal, Tamil Nadu, Keralam, Assam, Puducherry</strong>.<br>2. Longest-serving head of a government: PM Modi (<strong>8,931 days</strong> on 22 Mar 2026) &gt; Pawan Kumar Chamling (8,930 days).<br>3. NCBC Chairperson: <strong>Sadhvi Niranjan Jyoti</strong>.", "elimination": "Check the classic 5-year Assembly election cycle (2021 → 2026: WB, TN, Kerala, Assam, Puducherry) and Pawan Kumar Chamling's 24+ year Sikkim record (8,930 days) → <strong>All three</strong>."}, {"id": 2, "type": "Statement-Based", "topic": "State Legislation: Gujarat UCC, Chhattisgarh & Rajasthan Bills (March 2026)", "difficulty": "Tough", "stem": "<p>Consider the following State Assembly Bills passed in <strong>March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Passed by the Gujarat Assembly on 24 March 2026 (based on the report of a committee headed by retired SC judge Justice Ranjana Prakash Desai), the <em>Gujarat Uniform Civil Code (UCC) Bill, 2026</em> makes registration compulsory for both marriages and live-in relationships, making Gujarat the second State after Uttarakhand to pass a UCC Bill.</li>\n            <li>Passed on 19 March 2026 replacing the 1968 Act, the <em>Chhattisgarh Freedom of Religion Bill, 2026</em> prescribes imprisonment of 10 years to life along with a minimum fine of ₹25 lakh for mass conversion.</li>\n            <li>Through the Rajasthan Panchayati Raj (Amendment) Bill, 2026 (9 March) and Rajasthan Municipalities (Amendment) Bill, 2026 (10 March), Rajasthan ended the two-child norm barring candidates with more than two children from contesting local body polls.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three major State legislative developments of March 2026 are 100% accurate:<br>1. <strong>Gujarat UCC Bill 2026</strong> (Justice Ranjana Prakash Desai panel; compulsory marriage &amp; live-in registration; 2nd State after Uttarakhand).<br>2. <strong>Chhattisgarh Dharm Swatantraya Vidheyak 2026</strong> (replaces 1968 Act; mass conversion = 10 yrs to life + ≥₹25 lakh fine).<br>3. <strong>Rajasthan</strong> abolished the 2-child disqualification for both Panchayats (9 Mar) and Municipalities (10 Mar).", "elimination": "Remember Justice Ranjana Prakash Desai also chaired Uttarakhand's UCC panel before Gujarat's! Every date, penalty, and state matches cleanly → <strong>All three</strong>."}, {"id": 3, "type": "Statement-Based", "topic": "Supreme Court Landmark: Harish Rana Case (Passive Euthanasia)", "difficulty": "Tough", "stem": "<p>With reference to the Supreme Court's landmark order of <strong>11 March 2026 in the Harish Rana case</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Allowing withdrawal of life support for Harish Rana (who was in a permanent vegetative state), it marked India's first court-approved execution of passive euthanasia.</li>\n            <li>Passive euthanasia had earlier been legalised with conditions under Article 21 ('right to die with dignity') in <em>Common Cause v. Union of India</em> (2018).</li>\n            <li>Following the Harish Rana ruling, active euthanasia via lethal injection has also been legalised across India.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Harish Rana (11 Mar 2026) is India's first court approval to withdraw life support (passive euthanasia), building on <em>Common Cause v. Union of India</em> (2018) under Article 21.<br><strong>Statement 3 is incorrect:</strong> <strong>Active euthanasia</strong> (directly causing death, e.g., lethal injection) remains strictly <strong>illegal</strong> in India!", "elimination": "Core Indian Constitutional Law: <strong>Passive euthanasia</strong> (withdrawing life support) is permitted under strict safeguards (<em>Common Cause 2018</em> → <em>Harish Rana 2026</em>), while <strong>Active euthanasia</strong> remains strictly illegal! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 4, "type": "Statement-Based", "topic": "Supreme Court Rulings: OBC Creamy Layer & SC Conversion (March 2026)", "difficulty": "Tough", "stem": "<p>Consider the following Supreme Court rulings delivered in <strong>March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>On 11 March 2026, the Supreme Court held that the OBC 'creamy layer' (concept originated in <em>Indra Sawhney</em>, 1992; current income limit ₹8 lakh/year) cannot be determined by parents' income alone.</li>\n            <li>In the <em>Chinthada Anand</em> case (24 March 2026), the Supreme Court held that conversion to a religion other than Hinduism, Sikhism, or Buddhism immediately ends Scheduled Caste (SC) status.</li>\n            <li>Under the Constitution (Scheduled Castes) Order, 1950, Sikhs were included in 1956 and Buddhists in 1990, whereas Scheduled Tribe (ST) status is not lost by religious conversion alone.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three landmark constitutional rulings &amp; historical anchors are 100% accurate:<br>1. <strong>OBC Creamy Layer (11 Mar 2026):</strong> Cannot be fixed on parents' income alone (<em>Indra Sawhney</em> 1992; ₹8 lakh/yr threshold).<br>2. <strong>Chinthada Anand case (24 Mar 2026):</strong> Conversion outside Hindu/Sikh/Buddhist ends SC status immediately.<br>3. <strong>1950 SC Order amendments:</strong> Sikhs added in <strong>1956</strong>, Buddhists in <strong>1990</strong>; <strong>ST status is religion-neutral</strong> (not lost by conversion alone).", "elimination": "Every static Polity anchor checks out: <em>Indra Sawhney</em> = 1992, OBC creamy layer income ceiling = ₹8 lakh, SC Order amendments = 1956 (Sikhs) &amp; 1990 (Buddhists), ST = religion-neutral → <strong>All three</strong>."}, {"id": 5, "type": "Match the Following", "topic": "Supreme Court Judgments (March 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Supreme Court Case / Ruling — March 2026)</strong> with <strong>List-II (Core Legal Holding)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Case / Ruling)</th><th>List-II (Core Legal Holding)</th></tr></thead>\n            <tbody>\n                <tr><td>A. <em>Harish Rana</em> case (11 Mar 2026)</td><td>1. Struck down Sec 60(4) of Code on Social Security, 2020; adoptive mothers of child of any age get 12 weeks maternity leave</td></tr>\n                <tr><td>B. <em>Chinthada Anand</em> case (24 Mar 2026)</td><td>2. Used Article 142 to grant full pension to SSC women officers unfairly denied permanent commission</td></tr>\n                <tr><td>C. <em>Hamsaanandini Nanduri v. Union of India</em> (17 Mar 2026)</td><td>3. First court approval of passive euthanasia (withdrawing life support) under Article 21</td></tr>\n                <tr><td>D. SSC Women Officers Pension Ruling (24 Mar 2026)</td><td>4. Conversion outside Hinduism, Sikhism, or Buddhism ends Scheduled Caste status immediately</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-3, B-1, C-4, D-2", "A-4, B-3, C-1, D-2", "A-3, B-4, C-2, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <em>Harish Rana</em> = passive euthanasia under Article 21.</li><li><strong>B–4:</strong> <em>Chinthada Anand</em> = SC status upon religious conversion.</li><li><strong>C–1:</strong> <em>Hamsaanandini Nanduri</em> = 12 weeks maternity leave for adoptive mothers regardless of child's age (struck down the 'below 3 months' cap in Sec 60(4) of Code on Social Security, 2020).</li><li><strong>D–2:</strong> SSC women officers pension under Article 142.</li></ul>", "elimination": "Direct title clues lock D–2 (SSC women officers → pension, eliminates D) and A–3 (Harish Rana → passive euthanasia, eliminates C). Matching <em>Hamsaanandini Nanduri</em> to adoptive maternity leave (C–1) eliminates (B) and confirms (A)."}, {"id": 6, "type": "Statement-Based", "topic": "Statutory Regulators: National Dental Commission (NDC) & NBA Committee", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding institutional bodies operationalised in <strong>March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Effective 19 March 2026, the <em>National Dental Commission (NDC)</em> (first Chairperson: Dr Sanjay Tewari) replaced the dissolved Dental Council of India, repealing the Dentists Act, 1948.</li>\n            <li>The National Dental Commission comprises three autonomous boards: Undergraduate and Postgraduate Dental Education Board, Dental Assessment and Rating Board, and Ethics and Dental Registration Board.</li>\n            <li>On the direction of the National Green Tribunal (NGT), the National Biodiversity Authority (NBA) constituted an Expert Committee on Invasive Alien Species chaired by Dhananjai Mohan (former head of Uttarakhand's forest force).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three regulatory developments of March 2026 are completely accurate:<br>1. <strong>National Dental Commission (19 Mar 2026):</strong> Repealed Dentists Act 1948, dissolved DCI; 1st Chair = <strong>Dr Sanjay Tewari</strong>.<br>2. <strong>3 Autonomous Boards:</strong> UG &amp; PG Dental Education, Dental Assessment &amp; Rating, Ethics &amp; Dental Registration.<br>3. <strong>NBA Expert Committee on Invasive Alien Species</strong> (per NGT direction): Chair = <strong>Dhananjai Mohan</strong>.", "elimination": "Notice NDC's 3-board architecture mirrors NMC's statutory model (note: UG &amp; PG are combined into one board for NDC = 3 boards total!). All three statements are exact → <strong>All three</strong>."}, {"id": 7, "type": "Statement-Based", "topic": "Global Trade & Multilateralism: WTO MC14 & UNGA Resolution", "difficulty": "Tough", "stem": "<p>Consider the following international multilateral developments of <strong>March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The 14th Ministerial Conference (MC14) of the World Trade Organization (WTO) was held in Yaounde, capital of Cameroon, from 26 to 30 March 2026.</li>\n            <li>At WTO MC14 in Yaounde, member nations reached a unanimous permanent consensus to extend the WTO e-commerce moratorium indefinitely.</li>\n            <li>The UN General Assembly adopted a resolution declaring the transatlantic African slave trade 'the gravest crime against humanity'.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> WTO MC14 took place in Yaounde, Cameroon (26–30 March 2026).<br><strong>Statement 2 is incorrect:</strong> At MC14, there was <strong>NO consensus</strong> on extending the e-commerce moratorium (ban on customs duties on electronic transmissions)!<br><strong>Statement 3 is correct:</strong> UNGA declared the transatlantic African slave trade 'the gravest crime against humanity'.", "elimination": "India and South Africa have long resisted permanent renewal of the WTO e-commerce customs-duty moratorium—so 'unanimous permanent consensus' in Statement 2 is a huge red flag! Eliminating Statement 2 knocks out (C) and (D), confirming (B)."}, {"id": 8, "type": "Statement-Based", "topic": "India–Canada Relations: PM Mark Carney's Visit (Feb–Mar 2026)", "difficulty": "Tough", "stem": "<p>With reference to Canadian Prime Minister <strong>Mark Carney's official visit to India (27 February – 2 March 2026)</strong>, consider the following outcomes:</p>\n        <ol class=\"stmt-list\">\n            <li>Terms of Reference (ToR) were finalised for an India–Canada Comprehensive Economic Partnership Agreement (CEPA), alongside a bilateral trade target of $50 billion by 2030.</li>\n            <li>The Department of Atomic Energy (DAE) signed a long-term uranium supply contract with Canadian firm Cameco, and both nations signed an MoU on Critical Minerals Cooperation.</li>\n            <li>Canada announced its decision to join both the International Solar Alliance (ISA) and the Global Biofuels Alliance (GBA).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three landmark India–Canada reset outcomes from PM Mark Carney's visit (27 Feb – 2 Mar 2026) are exact:<br>1. <strong>CEPA ToR</strong> finalised; bilateral trade target <strong>$50 billion by 2030</strong>.<br>2. <strong>DAE–Cameco</strong> long-term uranium contract + Critical Minerals MoU.<br>3. Canada joining both <strong>ISA</strong> and <strong>Global Biofuels Alliance (GBA)</strong>.", "elimination": "Cameco (Saskatchewan, Canada) is one of the world's largest uranium suppliers—a textbook static+current fit with India's DAE! All three outcomes hold cleanly → <strong>All three</strong>."}, {"id": 9, "type": "Pair-Based", "topic": "Bilateral Visits, Heritage Return & Global Politics (March 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs from March 2026 International Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Country / Event</th><th>Exact Detail</th></tr></thead>\n            <tbody>\n                <tr><td>1. Finland President Alexander Stubb's State Visit (4–7 Mar 2026)</td><td>Ties elevated to Strategic Partnership in Digitalisation &amp; Sustainability; MoUs on Migration &amp; Mobility and Statistics</td></tr>\n                <tr><td>2. Smithsonian's National Museum of Asian Art (USA)</td><td>Signed pact to return 3 illegally exported idols to India, including a Chola-period bronze Shiva Nataraja (~990 CE)</td></tr>\n                <tr><td>3. Operation Ghazab lil Haq ('Righteous Fury', 26 Feb 2026)</td><td>Pakistan's military operation against the Afghan Taliban</td></tr>\n                <tr><td>4. UK House of Lords Bill (passed 10 Mar 2026)</td><td>Doubled the number of hereditary peers in the House of Lords</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> India–Finland Strategic Partnership in Digitalisation &amp; Sustainability + MoUs on Migration &amp; Mobility and Statistics.</li><li><strong>Pair 2 (Correct):</strong> Smithsonian returning 3 idols including a ~990 CE Chola bronze Shiva Nataraja.</li><li><strong>Pair 3 (Correct):</strong> Pakistan's <em>Operation Ghazab lil Haq</em> ('Righteous Fury') against Afghan Taliban.</li><li><strong>Pair 4 (Incorrect):</strong> Exact opposite! The UK Bill passed by the House of Lords on 10 March 2026 <strong>removes ALL remaining hereditary peers</strong> from the House of Lords—not doubles them!</li></ul>", "elimination": "Modern UK parliamentary reform moves toward abolishing hereditary seats (removing all hereditary peers), NEVER doubling them! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 10, "type": "Statement-Based", "topic": "World Events: Nepal & Philippines (March 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding decisions taken by foreign governments in March 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 28 March 2026, the government of Nepal led by Prime Minister Balendra Shah (Balen Shah) issued an order banning student politics.</li>\n            <li>In March 2026, Philippines President Ferdinand Marcos Jr. declared a national energy emergency via executive order due to fuel-supply threats arising from the West Asia war.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Nepal's government under PM Balendra Shah (Balen Shah) banned student politics on 28 March 2026, and Philippines President Marcos Jr. declared a national energy emergency over West Asia war fuel-supply risks.", "elimination": "Both leader–country pairings (Balen Shah = Nepal; Marcos Jr. = Philippines) and policy contexts (West Asia fuel shock) are completely accurate → (C)."}, {"id": 11, "type": "Statement-Based", "topic": "Defence: Exercise LAMITIYE-2026 & IONS IMEX TTX 2026", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two maritime/military exercises involving India in <strong>March 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The 11th edition of India–Seychelles joint military exercise <em>LAMITIYE-2026</em> (meaning 'friendship' in Creole) was held at Seychelles Defence Academy (9–20 March 2026) and was the first edition featuring all three services of the Indian Armed Forces.</li>\n            <li>On 27 March 2026, the Indian Navy hosted the <em>IONS Maritime Exercise (IMEX) Table-Top Exercise (TTX) 2026</em> at the Maritime Warfare Centre, Southern Naval Command, Kochi (Keralam).</li>\n            <li>India holds the Chairship of the Indian Ocean Naval Symposium (IONS) for the 2026–28 term, having assumed it in February 2026.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three defence exercise milestones are exact:<br>1. <strong>11th LAMITIYE-2026:</strong> Seychelles Defence Academy; 1st tri-service Indian participation (<em>Lamitiye</em> = friendship in Creole).<br>2. <strong>IONS IMEX TTX 2026 (27 Mar 2026):</strong> Simulated table-top drill (no ships at sea) at Southern Naval Command, Kochi.<br>3. <strong>IONS Chair:</strong> Indian Navy for <strong>2026–28</strong> (assumed Feb 2026).", "elimination": "Check the Naval Command geography: Kochi is indeed the HQ of the <strong>Southern Naval Command</strong>, and a TTX (Table-Top Exercise) is a simulated drill. All three statements hold → <strong>All three</strong>."}, {"id": 12, "type": "Statement-Based", "topic": "Maritime Heritage: INSV Kaundinya & Ajanta Caves", "difficulty": "Tough", "stem": "<p>With reference to the Indian Navy's <strong>INSV Kaundinya</strong>, which returned to Mumbai on 2 March 2026 from its maiden overseas voyage to Muscat (Oman), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Its wooden planks are stitched together using coir rope (coconut fibre) without metal nails, following the ancient Indian stitched-shipbuilding method.</li>\n            <li>Its design is inspired by a 5th-century CE ship depiction found in the Ajanta Caves.</li>\n            <li>It is powered by twin nuclear reactors installed at Cochin Shipyard.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Coir-rope stitched wooden planks; inspired by a <strong>5th-century CE painting in the Ajanta Caves</strong>; returned to Mumbai on 2 March 2026 from Muscat.<br><strong>Statement 3 is incorrect:</strong> A wooden sail-powered stitched replica obviously does NOT have twin nuclear reactors!", "elimination": "Wooden sailing vessel stitched with coconut coir rope vs 'twin nuclear reactors' is an instant contradiction! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 13, "type": "Assertion-Reason", "topic": "Labour Law & Equality: Hamsaanandini Nanduri Ruling (17 Mar 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the Supreme Court's <strong>17 March 2026 ruling in <em>Hamsaanandini Nanduri v. Union of India</em></strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The Supreme Court ruled that a woman who adopts a child of any age is entitled to 12 weeks of maternity leave.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The Court struck down Section 60(4) of the Code on Social Security, 2020, which had restricted the 12-week maternity leave benefit only to mothers adopting a child below 3 months of age.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> By striking down the discriminatory age cutoff ('below 3 months') in Section 60(4) of the Code on Social Security, 2020, the Supreme Court extended the 12-week maternity leave right to women adopting a child of <em>any</em> age.", "elimination": "Direct legal cause-and-effect: striking down the 'below 3 months' statutory bar in Section 60(4) is precisely how the Court established the age-neutral 12-week adoptive maternity leave right → (A)."}, {"id": 14, "type": "Analytical", "topic": "Constitutional Law: SC Status vs ST Status Upon Religious Conversion", "difficulty": "Tough", "stem": "<p>Based on the Supreme Court's <strong>24 March 2026 ruling in the <em>Chinthada Anand</em> case</strong> and the Constitution (Scheduled Castes) Order, 1950, which of the following statements is <strong>NOT</strong> correct?</p>", "options": ["Conversion by a Scheduled Caste person to a religion other than Hinduism, Sikhism, or Buddhism ends Scheduled Caste status immediately.", "Under the Constitution (Scheduled Castes) Order, 1950, Sikhs were included in 1956 and Buddhists in 1990.", "Scheduled Tribe (ST) status is not lost merely by religious conversion.", "Scheduled Caste status automatically continues even after conversion to any religion worldwide without restriction."], "answer": 3, "explanation": "<strong>Option (D) is NOT correct:</strong> It directly contradicts the 1950 Presidential Order (Paragraph 3) and the Supreme Court's 24 March 2026 <em>Chinthada Anand</em> ruling—SC status is legally restricted to persons professing <strong>Hinduism, Sikhism (added 1956), or Buddhism (added 1990)</strong>, whereas ST status is independent of religion.", "elimination": "Options (A) and (D) are exact logical opposites! Since Paragraph 3 of the 1950 SC Order explicitly limits SC status to Hindu/Sikh/Buddhist faiths, (D) is false."}, {"id": 15, "type": "Statement-Based", "topic": "Constitutional Powers: Article 142 & Armed Forces Gender Justice", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the Supreme Court's <strong>24 March 2026 order on Short Service Commission (SSC) women officers</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The Supreme Court directed that women officers on Short Service Commission who were unfairly denied Permanent Commission shall receive full pension.</li>\n            <li>To grant this relief, the Supreme Court invoked Article 142 of the Constitution (its extraordinary power to pass orders necessary for doing 'complete justice').</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> On 24 March 2026, invoking <strong>Article 142</strong> ('complete justice'), the Supreme Court granted full pension to SSC women officers who had been unfairly denied Permanent Commission.", "elimination": "Article 142 is consistently invoked by the Supreme Court to fashion equitable remedies (like pension eligibility) where institutional unfairness occurred → (C)."}, {"id": 16, "type": "Statement-Based", "topic": "Gujarat UCC Bill 2026 & Article 44", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Gujarat Uniform Civil Code (UCC) Bill, 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Passed by the Gujarat Legislative Assembly on 24 March 2026, it makes Gujarat the next State after Uttarakhand to pass a Uniform Civil Code Bill.</li>\n            <li>It was drafted on the basis of a committee chaired by retired Supreme Court Judge Justice Ranjana Prakash Desai and mandates compulsory registration of both marriages and live-in relationships.</li>\n            <li>In the Constitution of India, the Directive Principle to secure a Uniform Civil Code for citizens is enshrined in Article 44.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three current &amp; static constitutional facts are exact: Gujarat is the 2nd State after Uttarakhand to pass a UCC Bill (24 Mar 2026; Justice Ranjana Prakash Desai committee; mandatory marriage &amp; live-in registration), linked to DPSP <strong>Article 44</strong>.", "elimination": "Remember the easy visual mnemonic: <strong>Article 44</strong> has two uniform digits (4 and 4) = <strong>Uniform Civil Code</strong>! Combined with Gujarat following Uttarakhand under Justice Desai's report → <strong>All three</strong>."}, {"id": 17, "type": "Statement-Based", "topic": "Local Body Elections: Rajasthan Ends Two-Child Norm", "difficulty": "Moderate", "stem": "<p>With reference to electoral reforms passed by the <strong>Rajasthan Legislative Assembly in March 2026</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Rajasthan repealed the disqualification barring candidates with more than two children from contesting local body elections.</li>\n            <li>The reform was enacted through two separate Bills: the <em>Rajasthan Panchayati Raj (Amendment) Bill, 2026</em> (passed 9 March) and the <em>Rajasthan Municipalities (Amendment) Bill, 2026</em> (passed 10 March).</li>\n            <li>The amendment applies only to rural Gram Panchayats and retains the two-child bar for urban Municipal Corporations.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Rajasthan ended the 2-child bar for BOTH rural Panchayats (9 Mar) and urban Municipalities (10 Mar).<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2 (which explicitly mentions the Municipalities Amendment Bill passed on 10 March)!", "elimination": "Self-contradiction between Statements 2 and 3 (Municipalities Bill passed on 10 March vs 'applies only to rural Gram Panchayats') knocks out Statement 3 → (B)."}, {"id": 18, "type": "Analytical", "topic": "National Dental Commission: Three Autonomous Boards", "difficulty": "Tough", "stem": "<p>Which of the following is <strong>NOT</strong> one of the three autonomous boards constituted under the <strong>National Dental Commission (NDC)</strong> that came into force on 19 March 2026?</p>", "options": ["Undergraduate and Postgraduate Dental Education Board", "Dental Assessment and Rating Board", "Ethics and Dental Registration Board", "National Dental Pharmaceutical Pricing Board"], "answer": 3, "explanation": "<strong>Option (D) is NOT a board of NDC:</strong> The three autonomous boards under the NDC (Chair: Dr Sanjay Tewari) are: (1) Undergraduate and Postgraduate Dental Education Board, (2) Dental Assessment and Rating Board, and (3) Ethics and Dental Registration Board. Drug pricing is handled by NPPA, not NDC.", "elimination": "Options (A), (B), and (C) already make up all 3 autonomous boards, and pharmaceutical pricing falls under NPPA (Ministry of Chemicals &amp; Fertilizers), not a dental education regulator → (D)."}, {"id": 19, "type": "Statement-Based", "topic": "India–Finland & India–Canada Strategic Ties (March 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding high-level visits to India in late February – March 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>During Finnish President Alexander Stubb's State Visit (4–7 March 2026), India and Finland elevated ties to a 'Strategic Partnership in Digitalisation and Sustainability' and signed MoUs on Migration &amp; Mobility Partnership and Statistics.</li>\n            <li>During Canadian PM Mark Carney's official visit (27 February – 2 March 2026), Canada agreed to join the International Solar Alliance and the Global Biofuels Alliance, while DAE signed a long-term uranium supply contract with Cameco.</li>\n            <li>Both Canada and Finland withdrew from all trade talks with India during these visits.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Finland elevated ties to Strategic Partnership in Digitalisation &amp; Sustainability; Canada finalised CEPA ToR ($50B by 2030), Cameco uranium supply, ISA &amp; GBA.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts the visits' actual outcomes (Canada finalised CEPA ToR and Finland upgraded its strategic partnership!).", "elimination": "Statement 3 directly contradicts the positive diplomatic upgrades described in Statements 1 &amp; 2 → eliminates (C) and (D), locking (B)."}, {"id": 20, "type": "Pair-Based", "topic": "Statutory & Historical Years (Test 22)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of Acts/Orders/Rulings featured in March 2026 news and their exact years:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Act / Order / Ruling</th><th>Year</th></tr></thead>\n            <tbody>\n                <tr><td>1. Dentists Act (repealed when NDC came into force on 19 Mar 2026)</td><td>1948</td></tr>\n                <tr><td>2. <em>Indra Sawhney</em> Supreme Court ruling (OBC creamy layer)</td><td>1992</td></tr>\n                <tr><td>3. <em>Common Cause v. Union of India</em> (passive euthanasia legalised)</td><td>2018</td></tr>\n                <tr><td>4. Inclusion of Buddhists in the Constitution (Scheduled Castes) Order, 1950</td><td>1956</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Dentists Act, 1948 repealed by the National Dental Commission Act.</li><li><strong>Pair 2 (Correct):</strong> <em>Indra Sawhney</em> (Mandal judgment) = 1992.</li><li><strong>Pair 3 (Correct):</strong> <em>Common Cause</em> (passive euthanasia) = 2018.</li><li><strong>Pair 4 (Incorrect):</strong> Year swap! <strong>Sikhs</strong> were added to the 1950 SC Order in <strong>1956</strong>, whereas <strong>Buddhists</strong> were added in <strong>1990</strong>!</li></ul>", "elimination": "Remember the exact amendment timeline of the 1950 SC Order: 1950 (Hindus) → <strong>1956 (Sikhs)</strong> → <strong>1990 (Buddhists)</strong>! Catching the 1956/1990 swap in Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 21, "type": "Statement-Based", "topic": "Cultural Diplomacy: Chola Bronze Shiva Nataraja (Smithsonian)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the repatriation of Indian antiquities announced in March 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The Smithsonian's National Museum of Asian Art (USA) signed a pact to return three illegally exported idols to India.</li>\n            <li>One of the three repatriated antiquities is a Chola-period bronze idol of Shiva Nataraja dating to around 990 CE.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> The Smithsonian's National Museum of Asian Art agreed to return 3 illegally exported Indian idols, headlined by a ~990 CE Chola bronze Shiva Nataraja (crafted via the classic lost-wax / <em>cire perdue</em> technique of the Imperial Cholas).", "elimination": "Imperial Chola rule peaked in the late 10th–11th century CE (~990 CE falls right under Rajaraja Chola I's reign, 985–1014 CE!), confirming the dating cleanly → (C)."}, {"id": 22, "type": "Statement-Based", "topic": "Environment: Invasive Alien Species Expert Committee", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Expert Committee on Invasive Alien Species</strong> constituted in March 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was constituted by the National Biodiversity Authority (NBA) following directions from the National Green Tribunal (NGT).</li>\n            <li>It is chaired by Dhananjai Mohan, former head of Uttarakhand's forest force, and tasked with compiling India's inventory of invasive alien species and framing control guidelines.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Set up by the statutory <strong>NBA</strong> (under the Biological Diversity Act, 2002) on NGT's direction and chaired by Dhananjai Mohan, the panel will list India's invasive alien species and draft national control guidelines.", "elimination": "NBA (statutory biodiversity regulator) acting on NGT's order to address invasive alien species aligns perfectly → (C)."}, {"id": 23, "type": "Statement-Based", "topic": "Record Tenure & Five-State Assembly Polls (2026)", "difficulty": "Moderate", "stem": "<p>Which of the following five States/Union Territories were included in the Election Commission's <strong>15 March 2026 schedule</strong> for Assembly elections (polling 9–29 April 2026)?</p>", "options": ["West Bengal, Tamil Nadu, Keralam, Assam, and Puducherry", "Uttar Pradesh, Punjab, Uttarakhand, Goa, and Manipur", "Bihar, Jharkhand, Maharashtra, Haryana, and Delhi", "Madhya Pradesh, Rajasthan, Chhattisgarh, Telangana, and Mizoram"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The five States/UTs whose 5-year Assembly terms concluded in May 2026 (previously polled in March–April 2021) are <strong>West Bengal, Tamil Nadu, Keralam, Assam, and Puducherry</strong>.", "elimination": "Indian election cycles make this instant: (B) is the 2022/2027 cycle; (D) is the 2023/2028 cycle; (C) was 2024/2025; only (A) is the <strong>2021/2026</strong> cycle!"}, {"id": 24, "type": "Pair-Based", "topic": "Persons & Positions (Test 22)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of personalities in March 2026 news and their exact roles:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Personality</th><th>Role / Position</th></tr></thead>\n            <tbody>\n                <tr><td>1. Sadhvi Niranjan Jyoti</td><td>Chairperson, National Commission for Backward Classes (NCBC)</td></tr>\n                <tr><td>2. Dr Sanjay Tewari</td><td>First Chairperson, National Dental Commission (NDC)</td></tr>\n                <tr><td>3. Mark Carney</td><td>Prime Minister of Canada</td></tr>\n                <tr><td>4. Alexander Stubb</td><td>Prime Minister of Cameroon</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Sadhvi Niranjan Jyoti = Chairperson, NCBC.</li><li><strong>Pair 2 (Correct):</strong> Dr Sanjay Tewari = 1st Chair, National Dental Commission.</li><li><strong>Pair 3 (Correct):</strong> Mark Carney = PM of Canada.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Alexander Stubb</strong> is the <strong>President of Finland</strong> (who visited India 4–7 Mar 2026)—NOT Prime Minister of Cameroon!</li></ul>", "elimination": "European name cue + March 2026 State Visit: <strong>Alexander Stubb = President of Finland</strong> (Cameroon was only in news as WTO MC14 host at Yaounde!). Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 25, "type": "Assertion-Reason", "topic": "WTO MC14 (Yaounde): E-Commerce Moratorium", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the <strong>14th Ministerial Conference (MC14) of the WTO</strong> (26–30 March 2026):</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Held in Yaounde (Cameroon), WTO MC14 ended without consensus on extending the WTO e-commerce moratorium.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The WTO e-commerce moratorium is a multilateral commitment under which member countries refrain from imposing customs duties on electronic transmissions.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (MC14 in Yaounde saw no consensus on extending the e-commerce moratorium; Statement-II accurately defines the moratorium as zero customs duties on electronic transmissions). Since defining the moratorium does not explain <em>why</em> WTO members failed to reach consensus at Yaounde, (B) is the precise choice.", "elimination": "Both statements are verified (eliminating C and D). Apply the 'because' test: a definition of the e-commerce moratorium does not explain the deadlock at Yaounde → (B)."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_22";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 22? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 22 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

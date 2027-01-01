@@ -1,0 +1,17 @@
+{
+  "name": "Priyadarshi Edutech Current Affairs Portal",
+  "short_name": "PE Current Affairs",
+  "description": "UPSC & BPSC Current Affairs Quizzes, Built-in Annotated PDF Reader, Split-Screen Study & Flashcards.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

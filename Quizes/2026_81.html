@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 81 — Bihar on the Map Key — Complete Spatial &amp; Current Affairs Revision (September 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 81 / 98</span>
+        <span>Bihar on the Map (September 2026 — 8 Pins): Hathua (Kamlesh Mishra), Motihari (Bapudham), Patna (Women's Univ/Victim Rights), Darbhanga (Sanjay Mishra), Begusarai (Dinkar Univ/ABDM), Bihta (BioNEST), Gayaji (Vishnupad) &amp; Sonnagar (EDFC)</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 81</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 81 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Bihar on the Map (September 2026 — 8 Pins): Hathua (Kamlesh Mishra), Motihari (Bapudham), Patna (Women's Univ/Victim Rights), Darbhanga (Sanjay Mishra), Begusarai (Dinkar Univ/ABDM), Bihta (BioNEST), Gayaji (Vishnupad) &amp; Sonnagar (EDFC)</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 81</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Match the Following", "topic": "Bihar on the Map (September 2026): North Bihar Cultural, Cinema & University Pins", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Bihar Map Pin — September 2026)</strong> with <strong>List-II (Exact Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Hathua (Gopalganj)</td><td>1. <em>Bapudham Mahotsav</em> — 3-day festival celebrating Gandhi's 1917 Champaran Satyagraha arrival</td></tr>\n                <tr><td>B. Motihari (East Champaran)</td><td>2. Kamlesh K. Mishra — Rajat Kamal (Best Biographical/Historical Film) for <em>Kakori</em>, 72nd National Film Awards</td></tr>\n                <tr><td>C. Narayanpur (Darbhanga)</td><td>3. Ramdhari Singh Dinkar University &amp; Best Performing Model District under ABDM</td></tr>\n                <tr><td>D. Begusarai</td><td>4. Sanjay Mishra — Best Supporting Actor for Hindi film <em>Bhakshak</em>, 72nd National Film Awards</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Hathua (Gopalganj) = Kamlesh K. Mishra (<em>Kakori</em>, Rajat Kamal).</li><li><strong>B–1:</strong> Motihari (East Champaran) = <em>Bapudham Mahotsav</em>.</li><li><strong>C–4:</strong> Narayanpur (Darbhanga) = Sanjay Mishra (<em>Bhakshak</em>).</li><li><strong>D–3:</strong> Begusarai = Ramdhari Singh Dinkar University &amp; ABDM Model District Award.</li></ul>", "elimination": "Motihari = Bapudham (B–1, eliminates B & D), Begusarai = Dinkar's home district (D–3, eliminates C) → locks (A)!"}, {"id": 2, "type": "Match the Following", "topic": "Bihar on the Map (September 2026): Patna, Gayaji & Aurangabad Mega Pins", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Central/South Bihar Pin — September 2026)</strong> with <strong>List-II (Exact Project / Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Location)</th><th>List-II (Project / Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Patna (Buddha Marg &amp; Phulwari Sharif)</td><td>1. <em>BioNEST</em> at IIT Patna — Bihar's first dedicated centre for biotech &amp; deep-tech life-science startups</td></tr>\n                <tr><td>B. Bihta (Patna)</td><td>2. <em>Mata Sita Mahila Vishwavidyalaya</em>, India's 1st Victim Rights Centre, &amp; <em>Pratham Annaprashan Yojana</em></td></tr>\n                <tr><td>C. Gayaji</td><td>3. Terminus of the 1,337-km Eastern Dedicated Freight Corridor (from Ludhiana, Punjab)</td></tr>\n                <tr><td>D. Sonnagar (Aurangabad)</td><td>4. <em>Vishnupad Temple Complex Development Project</em> (₹2,520 cr, Kashi Vishwanath model) &amp; <em>Pitrapaksha Mela 2026</em></td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Patna = Mata Sita Mahila Vishwavidyalaya, India's 1st Victim Rights Centre (Buddha Marg), Pratham Annaprashan (Phulwari Sharif).</li><li><strong>B–1:</strong> Bihta = IIT Patna BioNEST.</li><li><strong>C–4:</strong> Gayaji = Vishnupad Corridor (₹2,520 cr) &amp; Pitrapaksha Mela (25 Sep).</li><li><strong>D–3:</strong> Sonnagar (Aurangabad) = Eastern DFC terminus (1,337 km).</li></ul>", "elimination": "IIT Patna sits at Bihta (B–1, eliminates B & D), Sonnagar = Eastern DFC terminus (D–3, eliminates C) → locks (A)!"}, {"id": 3, "type": "Analytical", "topic": "Bihar Spatial Geography: West-to-East Ordering of September 2026 North Bihar Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>North Bihar pins</strong> from the September 2026 Bihar Map strictly from <strong>WEST to EAST</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Hathua (Gopalganj)</li>\n            <li>Motihari (East Champaran)</li>\n            <li>Narayanpur (Darbhanga)</li>\n            <li>Begusarai</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct West-to-East sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "2 – 1 – 3 – 4", "1 – 3 – 2 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact longitudes moving West → East across North Bihar:<br>1. <strong>Hathua, Gopalganj</strong> (~84.3°E) →<br>2. <strong>Motihari, East Champaran</strong> (~84.9°E) →<br>3. <strong>Darbhanga</strong> (~85.9°E) →<br>4. <strong>Begusarai</strong> (~86.1°E).", "elimination": "Gopalganj (1) touches UP in western Bihar, East Champaran (2) sits immediately east across the Gandak, followed by Darbhanga (3) and Begusarai (4) → locks <strong>1–2–3–4</strong> (A)!"}, {"id": 4, "type": "Analytical", "topic": "Bihar Spatial Geography: North-to-South Ordering of September 2026 Map Pins", "difficulty": "Tough", "stem": "<p>Arrange the following four <strong>September 2026 Bihar Map pins</strong> strictly from <strong>NORTH to SOUTH</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Motihari (East Champaran)</li>\n            <li>Bihta (Patna)</li>\n            <li>Sonnagar (Aurangabad)</li>\n            <li>Gayaji (Vishnupad Temple)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct North-to-South sequence using the code given below:</p>", "options": ["1 – 2 – 3 – 4", "4 – 3 – 2 – 1", "1 – 3 – 2 – 4", "2 – 1 – 3 – 4"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact latitudes moving North → South:<br>1. <strong>Motihari</strong> (~26.65°N — Tirhut/Nepal-border district) →<br>2. <strong>Bihta, Patna</strong> (~25.56°N — south bank of Ganga) →<br>3. <strong>Sonnagar, Aurangabad</strong> (~24.87°N — Sone east bank) →<br>4. <strong>Gayaji</strong> (~24.78°N — slightly south of Sonnagar).", "elimination": "Motihari (North Bihar, 1) → Patna (central Ganga, 2) → South Bihar Aurangabad/Gayaji (3–4) → locks <strong>1–2–3–4</strong> (A)!"}, {"id": 5, "type": "Statement-Based", "topic": "Pin #3 (Patna) — Three Separate Landmark Events Bundled on the September 2026 Map", "difficulty": "Tough", "stem": "<p>Pin #3 (<strong>Patna</strong>) on the September 2026 Bihar Map bundles three historic institutional firsts. Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Mata Sita Mahila Vishwavidyalaya</em>—Bihar's first women's university—was approved to be established in <strong>Patna</strong>.</li>\n            <li><em>India's first Victim Rights Centre</em> (Peedit Adhikar Kendra) was established at <strong>Buddha Marg, Patna</strong>.</li>\n            <li><em>Pratham Annaprashan Yojana</em> was launched on 29 September 2026 from <strong>Phulwari Sharif, Patna</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three exact Patna micro-locations and milestones match Pin #3 verbatim (Mata Sita Women's University = Patna; India's 1st Victim Rights Centre = Buddha Marg; Pratham Annaprashan = Phulwari Sharif, 29 Sep 2026)!", "elimination": "Every single micro-location inside Patna (Buddha Marg, Phulwari Sharif) matches September 2026 records → <strong>All three</strong>."}, {"id": 6, "type": "Statement-Based", "topic": "Pin #5 (Begusarai) — Dual Distinction on the September 2026 Bihar Map", "difficulty": "Moderate", "stem": "<p>Which exact pair of honours/institutions earned <strong>Begusarai</strong> Pin #5 on the September 2026 Bihar Map?</p>", "options": ["Approval of Ramdhari Singh Dinkar University (under Bihar Vishisht Vishwavidyalaya Adhiniyam, 2026) AND national Best Performing Model District Award under ABDM", "Bihar's first Fish Brood Bank AND Jamui Solar Power Project", "India's first Victim Rights Centre AND BioNEST IIT", "Eastern DFC terminus AND Vishnupad Temple Corridor"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Begusarai won national acclaim under ABDM (pop. &gt;5 lakh) at Arogya Manthan 2026 AND secured approval for <strong>Ramdhari Singh Dinkar University</strong>!", "elimination": "Eliminate Sitamarhi/Jamui (B), Patna/Bihta (C), and Sonnagar/Gayaji (D) → locks (A)!"}, {"id": 7, "type": "Statement-Based", "topic": "Pin #8 (Sonnagar, Aurangabad) — Eastern DFC & Total Completed DFC Network", "difficulty": "Moderate", "stem": "<p>With Pin #8 (<strong>Sonnagar, Aurangabad</strong>) marking the eastern terminus of the newly completed <strong>Eastern Dedicated Freight Corridor</strong> from Ludhiana (Punjab), what are the exact lengths of the <strong>Eastern DFC</strong> and India's <strong>entire completed DFC network</strong> (Eastern + Western)?</p>", "options": ["Eastern DFC: 1,337 km | Complete DFC network: 2,843 km", "Eastern DFC: 336 km | Complete DFC network: 500 km", "Eastern DFC: 82.578 km | Complete DFC network: 100 km", "Eastern DFC: 5,000 km | Complete DFC network: 10,000 km"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> EDFC (Ludhiana → Sonnagar, Aurangabad) = <strong>1,337 km</strong> + WDFC (JNPT → Dadri) = 1,506 km → Total completed DFC network = <strong>2,843 km exact!</strong>", "elimination": "336 km = Buxar–Bhagalpur Expy, 82.578 km = NH-22 Muzaffarpur–Sonbarsa! Instant elimination locks <strong>1,337 km / 2,843 km</strong> (A)!"}, {"id": 8, "type": "Statement-Based", "topic": "Two Bihar Winners at the 72nd National Film Awards Pinned on the September 2026 Map", "difficulty": "Moderate", "stem": "<p>Which exact pair of Bihar villages/towns and film winners appears as Pins #1 and #4 on the September 2026 Bihar Map for the <strong>72nd National Film Awards</strong>?</p>", "options": ["Hathua (Gopalganj): Kamlesh K. Mishra for 'Kakori' | Narayanpur (Darbhanga): Sanjay Mishra for 'Bhakshak'", "Bihta (Patna): Vaibhav Suryavanshi | Sonnagar (Aurangabad): Soman Rana", "Motihari: Pushpa Prasad | Begusarai: Khushboo Kumari", "Gayaji: Prem Raj | Sitamarhi: Ramphal Mandal"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Kamlesh K. Mishra</strong> (Hathua, Gopalganj — Rajat Kamal for <em>Kakori</em>) and veteran actor <strong>Sanjay Mishra</strong> (Narayanpur, Darbhanga — Best Supporting Actor for <em>Bhakshak</em>) brought dual National Film Award glory to Bihar!", "elimination": "Only Option (A) names National Film Award winners and films (<em>Kakori</em> &amp; <em>Bhakshak</em>) → locks (A) in 1 second!"}, {"id": 9, "type": "Statement-Based", "topic": "Pin #7 (Gayaji) — Dual Spiritual & Infrastructure Milestones in September 2026", "difficulty": "Moderate", "stem": "<p>Consider the following two <strong>Gayaji</strong> landmarks bundled under Pin #7 of the September 2026 Bihar Map:</p>\n        <ol class=\"stmt-list\">\n            <li><strong>₹2,520 crore</strong> approved for the <em>Vishnupad Temple Complex Development Project</em> modelled on Varanasi's Kashi Vishwanath Corridor.</li>\n            <li><em>Pitrapaksha Mela Mahasangam 2026</em> opened on <strong>25 September 2026</strong> along the sacred ghats of the <strong>Falgu River</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Both the ₹2,520 crore Vishnupad Corridor and Pitrapaksha Mela on the Falgu ghats anchor Gayaji's global spiritual tourism!", "elimination": "Vishnupad Temple sits directly on the Falgu River in Gayaji → (C)."}, {"id": 10, "type": "Statement-Based", "topic": "Pin #2 (Motihari, East Champaran): Why Motihari Is Celebrated as 'Bapudham'", "difficulty": "Moderate", "stem": "<p>Hosting the 3-day <strong>Bapudham Mahotsav</strong> (Pin #2, September 2026 Bihar Map), why is <strong>Motihari (East Champaran)</strong> revered across India as <em>Bapudham</em>?</p>", "options": ["Mahatma Gandhi arrived here in April 1917 to launch the historic Champaran Satyagraha—his first civil disobedience movement in India against forced indigo cultivation (tinkathia)", "It was the birthplace of Dr Rajendra Prasad", "It was the capital of the Gupta Empire", "It is where the 1922 Gaya Congress Session was held"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Mahatma Gandhi reached <strong>Motihari in April 1917</strong> at Raj Kumar Shukla's persuasion, defying British externment orders in Motihari court during the <strong>Champaran Satyagraha</strong>! (Dr Rajendra Prasad's birthplace = Ziradei, Siwan; 1922 Congress = Gaya!)", "elimination": "Classic Modern History eliminates Ziradei/Siwan (B), Pataliputra (C), and Gaya (D) → locks (A)!"}, {"id": 11, "type": "Pair-Based", "topic": "September 2026 Bihar Map — Statutory Act & Launch Date Audit", "difficulty": "Tough", "stem": "<p>Consider the following four pairs from the <strong>September 2026 Bihar Map Key</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Bihar Pin / Initiative</th><th>Exact Detail</th></tr></thead>\n            <tbody>\n                <tr><td>1. <em>Ramdhari Singh Dinkar University</em> (Begusarai)</td><td>Approved under <em>Bihar Vishisht Vishwavidyalaya Adhiniyam, 2026</em></td></tr>\n                <tr><td>2. <em>Pratham Annaprashan Yojana</em></td><td>Launched at Phulwari Sharif (Patna) on 29 September 2026</td></tr>\n                <tr><td>3. <em>Pitrapaksha Mela Mahasangam 2026</em></td><td>Opened at Falgu ghats (Gayaji) on 25 September 2026</td></tr>\n                <tr><td>4. <em>BioNEST</em> (Bihar's 1st biotech startup centre)</td><td>Established at Motihari (East Champaran)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Ramdhari Singh Dinkar University = <em>Bihar Vishisht Vishwavidyalaya Adhiniyam, 2026</em>.</li><li><strong>Pair 2 (Correct):</strong> Pratham Annaprashan = Phulwari Sharif, 29 Sep 2026.</li><li><strong>Pair 3 (Correct):</strong> Pitrapaksha Mela = Falgu ghats, 25 Sep 2026.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>BioNEST</strong> is located at <strong>IIT Patna, Bihta (Patna)</strong> (Pin #6)—NOT Motihari!</li></ul>", "elimination": "BioNEST is at IIT Patna (Bihta, Pin #6), not Motihari! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 12, "type": "Analytical", "topic": "North Bihar vs South Bihar Classification of September 2026 Map Pins", "difficulty": "Moderate", "stem": "<p>Of the 8 pins on the <strong>September 2026 Bihar Map</strong>, which exact set of <strong>four pins lies strictly SOUTH of the Ganga River</strong>?</p>", "options": ["Patna (#3), Bihta (#6), Gayaji (#7), and Sonnagar–Aurangabad (#8)", "Hathua (#1), Motihari (#2), Darbhanga (#4), and Begusarai (#5)", "Begusarai (#5), Darbhanga (#4), Motihari (#2), and Patna (#3)", "All 8 pins lie north of the Ganga"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Exact 4–4 river split of the 8 September 2026 pins:<br>• <strong>North of Ganga (4):</strong> Hathua (Gopalganj), Motihari (East Champaran), Narayanpur (Darbhanga), Begusarai.<br>• <strong>South of Ganga (4):</strong> Patna, Bihta (Patna), Gayaji, Sonnagar (Aurangabad)!", "elimination": "Gopalganj, East Champaran, Darbhanga, and Begusarai are all classic North Bihar districts (eliminating B, C, D) → locks (A)!"}, {"id": 13, "type": "Statement-Based", "topic": "Two Consecutive Months Featuring Gopalganj on Bihar's Map (Aug & Sep 2026)", "difficulty": "Moderate", "stem": "<p>Connecting Bihar's August and September 2026 maps, which two distinct blocks of <strong>Gopalganj district</strong> were pinned for national honours in consecutive months?</p>", "options": ["Kuchaikote (Pushpa Prasad — National Teachers' Award 2026, Aug) and Hathua (Kamlesh K. Mishra — 72nd National Film Award Rajat Kamal for 'Kakori', Sep)", "Bihta and Mokama", "Bakhri and Sonbarsa", "Mahishi and Balua Bazar"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Gopalganj scored back-to-back national awards—<strong>Kuchaikote</strong> (Pushpa Prasad, National Teachers' Award) in August and <strong>Hathua</strong> (Kamlesh K. Mishra, Rajat Kamal for <em>Kakori</em>) in September!", "elimination": "Bihta/Mokama = Patna (B), Bakhri/Sonbarsa = Sitamarhi (C), Mahishi/Balua Bazar = Saharsa/Supaul (D) → locks <strong>Kuchaikote &amp; Hathua</strong> (A)!"}, {"id": 14, "type": "Statement-Based", "topic": "Historical Subject of Bihar Director Kamlesh K. Mishra's Award-Winning Film 'Kakori'", "difficulty": "Moderate", "stem": "<p>Winning the <strong>Rajat Kamal</strong> (Best Biographical / Historical Reconstruction / Compilation Film) at the 72nd National Film Awards for Hathua (Gopalganj) director <strong>Kamlesh K. Mishra</strong>, the non-feature film <strong><em>Kakori</em></strong> commemorates which iconic event of India's freedom struggle?</p>", "options": ["The 1925 Kakori Train Action carried out by revolutionaries of the Hindustan Republican Association (HRA)", "The 1857 Battle of Ara led by Babu Kunwar Singh", "The 1942 Quit India movement in Sitamarhi", "The 1930 Dandi Salt March"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> On <strong>9 August 1925</strong> (centenary in 2025!), HRA revolutionaries Ram Prasad Bismil, Ashfaqulla Khan, Rajendra Lahiri, Roshan Singh, and Chandrashekhar Azad executed the <strong>Kakori Train Action</strong> near Lucknow!", "elimination": "<em>Kakori</em> directly refers to the famous <strong>1925 Kakori Train Action</strong> (HRA) → locks (A) in 1 second!"}, {"id": 15, "type": "Statement-Based", "topic": "River & Corridor Geometry at Pin #8 (Sonnagar, Aurangabad)", "difficulty": "Moderate", "stem": "<p>Situated in <strong>Aurangabad district</strong> where the 1,337-km Eastern Dedicated Freight Corridor terminates, near the banks of which major southern tributary of the Ganga is <strong>Sonnagar</strong> located?</p>", "options": ["Sone River (just across from Dehri-on-Sone, Rohtas)", "Kosi River", "Mahananda River", "Bagmati River"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Son</strong>nagar literally derives its name from the <strong>Sone River</strong> (sitting on the east bank opposite Dehri-on-Sone in Rohtas!).", "elimination": "Kosi, Mahananda, and Bagmati are North Bihar rivers, whereas <strong>Son</strong>nagar sits on the <strong>Sone</strong> River → locks (A)!"}, {"id": 16, "type": "Assertion-Reason", "topic": "Why Bihta (Patna) Appears Repeatedly on Both the August and September 2026 Bihar Maps", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding <strong>Bihta (Patna district)</strong> in August–September 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Bihta was featured on the August 2026 map for Bihar's first sea-route export packhouse of GI Mithila Makhana to Australia and on the September 2026 map for Bihar's first biotechnology deep-tech incubator (BioNEST) at IIT Patna.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> With IIT Patna, ESI Medical College, industrial/logistics parks, and an upcoming civil enclave airport, Bihta has emerged as Greater Patna's premier western knowledge, startup, and agri-export satellite hub.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Bihta's academic-industrial ecosystem naturally attracts deep-tech incubation (BioNEST) and export logistics!", "elimination": "Urban-economic geography of Greater Patna directly explains Bihta's repeated map appearances → (A)."}, {"id": 17, "type": "Statement-Based", "topic": "Pin #3 (Patna) — India's First Victim Rights Centre Exact Street Address", "difficulty": "Moderate", "stem": "<p>Pinned at #3 on the September 2026 Bihar Map as <strong>India's first Victim Rights Centre (Peedit Adhikar Kendra)</strong> established by BSLSA, on which well-known Patna thoroughfare is it located?</p>", "options": ["Buddha Marg, Patna", "Phulwari Sharif", "Bihta", "Mokama"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Keep Patna's three September 2026 addresses crisp: Victim Rights Centre = <strong>Buddha Marg</strong>; Pratham Annaprashan launch = <strong>Phulwari Sharif</strong>; BioNEST = <strong>IIT Patna, Bihta</strong>!", "elimination": "Distinguishing the three Patna sub-sites locks <strong>Buddha Marg</strong> (A)."}, {"id": 18, "type": "Statement-Based", "topic": "Administrative Divisions of All Four South Bihar Pins (September 2026 Map)", "difficulty": "Tough", "stem": "<p>Which exact pair of Bihar administrative divisions contains all four <strong>South Bihar pins</strong> of the September 2026 Bihar Map—namely <strong>Patna (#3), Bihta (#6), Gayaji (#7), and Sonnagar–Aurangabad (#8)</strong>?</p>", "options": ["Patna Division (Patna & Bihta) and Magadh Division (Gayaji & Aurangabad)", "Bhagalpur Division and Munger Division", "Tirhut Division and Darbhanga Division", "Purnia Division and Kosi Division"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Patna &amp; Bihta sit in <strong>Patna Division</strong>, while Gayaji &amp; Aurangabad (alongside Jehanabad, Arwal, Nawada) sit in <strong>Magadh Division</strong>!", "elimination": "Tirhut/Darbhanga/Purnia/Kosi are North Bihar divisions (killing C &amp; D), and Gaya/Aurangabad = <strong>Magadh Division</strong> (killing B) → locks (A)!"}, {"id": 19, "type": "Statement-Based", "topic": "Bihar's Two Newly Approved Specialised Universities (2026 Act) on the Map", "difficulty": "Moderate", "stem": "<p>Approved by the Bihar State Cabinet under the <strong>Bihar Vishisht Vishwavidyalaya Adhiniyam, 2026</strong> and pinned at #3 and #5 on the September 2026 Bihar Map, which exact city-to-university pairing is correct?</p>", "options": ["Patna: Mata Sita Mahila Vishwavidyalaya | Begusarai: Ramdhari Singh Dinkar University", "Sitamarhi: Mata Sita Mahila Vishwavidyalaya | Patna: Ramdhari Singh Dinkar University", "Gayaji: Mata Sita Mahila Vishwavidyalaya | Darbhanga: Ramdhari Singh Dinkar University", "Motihari: Mata Sita Mahila Vishwavidyalaya | Aurangabad: Ramdhari Singh Dinkar University"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Don't fall for the Sitamarhi decoy! <strong>Mata Sita Mahila Vishwavidyalaya</strong> is in <strong>Patna</strong>, and <strong>Ramdhari Singh Dinkar University</strong> is in <strong>Begusarai</strong>!", "elimination": "Dinkar's birthplace is Simaria, <strong>Begusarai</strong>—only Option (A) places Dinkar University in Begusarai!"}, {"id": 20, "type": "Statement-Based", "topic": "Sanjay Mishra's Award-Winning Film 'Bhakshak' (Pin #4, Narayanpur, Darbhanga)", "difficulty": "Moderate", "stem": "<p>Pinned at #4 (<strong>Narayanpur, Darbhanga</strong>) on the September 2026 Bihar Map, for which Hindi film did acclaimed actor <strong>Sanjay Mishra</strong> win <strong>Best Actor in a Supporting Role</strong> at the 72nd National Film Awards?</p>", "options": ["Bhakshak", "Kakori", "Gondhal", "Angh"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Sanjay Mishra</strong> won Best Supporting Actor for <strong><em>Bhakshak</em></strong>! (<em>Kakori</em> = Kamlesh K. Mishra; <em>Gondhal</em> = Marathi Oscar entry; <em>Angh</em> = Nagaland TIFF winner!)", "elimination": "Eliminating <em>Kakori</em> (B), <em>Gondhal</em> (C), and <em>Angh</em> (D) leaves <strong><em>Bhakshak</em></strong> (A)!"}, {"id": 21, "type": "Pair-Based", "topic": "September 2026 Bihar Map — Pin-by-Pin District Accuracy Check", "difficulty": "Moderate", "stem": "<p>Consider the following four locality-to-district pairs from the September 2026 Bihar Map:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Town / Village on Map</th><th>District in Bihar</th></tr></thead>\n            <tbody>\n                <tr><td>1. Hathua</td><td>Gopalganj</td></tr>\n                <tr><td>2. Narayanpur (Sanjay Mishra's hometown)</td><td>Darbhanga</td></tr>\n                <tr><td>3. Sonnagar (EDFC terminus)</td><td>Aurangabad</td></tr>\n                <tr><td>4. Motihari (Bapudham)</td><td>West Champaran</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Hathua = Gopalganj.</li><li><strong>Pair 2 (Correct):</strong> Narayanpur = Darbhanga.</li><li><strong>Pair 3 (Correct):</strong> Sonnagar = Aurangabad.</li><li><strong>Pair 4 (Incorrect):</strong> Classic Champaran HQ trap! <strong>Motihari</strong> is the district headquarters of <strong>East Champaran</strong>—while <strong>Bettiah</strong> is the headquarters of West Champaran!</li></ul>", "elimination": "Motihari = <strong>East Champaran</strong> (Bettiah = West Champaran)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 22, "type": "Statement-Based", "topic": "Two Darbhanga Division Districts Pinned on the September 2026 Bihar Map?", "difficulty": "Tough", "stem": "<p>Which pin on the September 2026 Bihar Map belongs to Bihar's <strong>Munger Administrative Division</strong> (comprising Munger, Jamui, Khagaria, Lakhisarai, Sheikhpura, and Begusarai)?</p>", "options": ["Begusarai (Pin #5 — Ramdhari Singh Dinkar University & ABDM Award)", "Narayanpur, Darbhanga (Pin #4)", "Motihari, East Champaran (Pin #2)", "Hathua, Gopalganj (Pin #1)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Classic BPSC geography favourite: <strong>Begusarai</strong> lies north of the Ganga yet administratively belongs to <strong>Munger Division</strong> (alongside Khagaria across the Ganga!).", "elimination": "Darbhanga = Darbhanga Div (B), East Champaran = Tirhut Div (C), Gopalganj = Saran Div (D) → locks <strong>Begusarai</strong> (A)!"}, {"id": 23, "type": "Analytical", "topic": "Clockwise Mapping Sequence of September 2026 Bihar Map Pins", "difficulty": "Moderate", "stem": "<p>The September 2026 Bihar Map numbers its 8 pins clockwise starting from top-left (Hathua #1 → Motihari #2 → Patna #3 → Darbhanga #4 → Begusarai #5 → Bihta #6 → Gayaji #7 → Sonnagar #8). Which two pins lie closest to the <strong>Bihar–Uttar Pradesh / Bihar–Jharkhand western-southwestern corridors</strong>?</p>", "options": ["Hathua, Gopalganj (#1 — near UP border) and Sonnagar, Aurangabad (#8 — near Jharkhand/Sone corridor)", "Begusarai (#5) and Darbhanga (#4)", "Motihari (#2) and Begusarai (#5)", "Patna (#3) and Bihta (#6)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Pin #1 (<strong>Hathua, Gopalganj</strong>) sits at Bihar's northwest UP border while Pin #8 (<strong>Sonnagar, Aurangabad</strong>) sits in southwest Bihar along the Sone–Grand Chord–Jharkhand flank!", "elimination": "Gopalganj borders UP in the west and Aurangabad borders Jharkhand in the southwest → locks (A)."}, {"id": 24, "type": "Statement-Based", "topic": "Vishnupad Temple Complex Development Project (Pin #7): Architectural Inspiration", "difficulty": "Moderate", "stem": "<p>Pinned at #7 (<strong>Gayaji</strong>) with an approved outlay of <strong>₹2,520 crore</strong>, the <strong>Vishnupad Temple Complex Development Project</strong> is being developed on the lines of which iconic Indian temple corridor?</p>", "options": ["Kashi Vishwanath Corridor (Varanasi)", "Konark Sun Temple", "Meenakshi Amman Corridor", "Brihadeeswarar Temple Complex"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Announced in Union Budget 2024-25 and now approved with ₹2,520 crore, both Vishnupad (Gayaji) and Mahabodhi (Bodh Gaya) corridors draw inspiration from Varanasi's <strong>Kashi Vishwanath Corridor</strong>!", "elimination": "Classic Budget &amp; Bihar Tourism anchor: Vishnupad Corridor = <strong>Kashi Vishwanath Corridor model</strong> → (A)."}, {"id": 25, "type": "Match the Following", "topic": "September 2026 Bihar Map — Complete Numerical & Year Recap (Test 81)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (September 2026 Bihar Map Milestone)</strong> with <strong>List-II (Exact Numerical / Date Anchor)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Milestone)</th><th>List-II (Exact Anchor)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Vishnupad Temple Complex Development Project</td><td>1. 1,337 km (Ludhiana to Sonnagar, Aurangabad; part of 2,843-km DFC)</td></tr>\n                <tr><td>B. Eastern Dedicated Freight Corridor (EDFC)</td><td>2. ₹2,520 crore (Gayaji)</td></tr>\n                <tr><td>C. Gandhi's arrival in Motihari (Bapudham)</td><td>3. 29 September 2026 (at Phulwari Sharif, Patna)</td></tr>\n                <tr><td>D. Launch of <em>Pratham Annaprashan Yojana</em></td><td>4. 1917 (Champaran Satyagraha)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Vishnupad Corridor = ₹2,520 cr.</li><li><strong>B–1:</strong> Eastern DFC = 1,337 km.</li><li><strong>C–4:</strong> Motihari Champaran Satyagraha = 1917.</li><li><strong>D–3:</strong> Pratham Annaprashan Yojana = 29 September 2026.</li></ul>", "elimination": "1917 → Gandhi Motihari (C–4, eliminates C & D), ₹2,520 cr → Vishnupad (A–2, eliminates B) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_81";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 81? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 81 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

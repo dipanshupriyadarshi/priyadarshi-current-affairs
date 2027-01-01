@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 46 — TUS 2024, SDG NIF 2026, ECLGS 5.0, PARIVARTAN, RISA, VB-G RAM G &amp; Jan Vishwas (June 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 46 / 50</span>
+        <span>Floating Solar, Ship Recycling, TUS 2024, SDG NIF 2026, ECLGS 5.0, VB-G RAM G &amp; Jan Vishwas — June 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 46</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 46 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Floating Solar, Ship Recycling, TUS 2024, SDG NIF 2026, ECLGS 5.0, VB-G RAM G &amp; Jan Vishwas — June 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 46</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Clean Energy & Maritime Firsts: Floating Solar & Ship Recycling (June 2026)", "difficulty": "Tough", "stem": "<p>Consider the following two national assessments/rankings reported in <strong>June 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>According to MNRE's <em>Report on Floating Solar PV Potential Assessment of India</em>, India's floating solar potential on water bodies exceeds <strong>102 GWp</strong>, out of India's total assessed solar potential of <strong>3,445 GWp</strong>.</li>\n            <li>According to UNCTAD, India became the <strong>world's top ship recycling nation in 2025</strong> (share rising from 30.1% in 2024 to <strong>35.4% in 2025</strong>)—achieving the Maritime India Vision 2030 target ahead of schedule—with Gujarat's Alang Ship Recycling Yard set to expand to nearly double recycling capacity.</li>\n            <li>Alang Ship Recycling Yard is located on the Bay of Bengal coast of Odisha.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> MNRE floating solar potential &gt;102 GWp (total solar 3,445 GWp); UNCTAD ranked India #1 global ship recycler in 2025 (35.4% share).<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2—<strong>Alang</strong> is in Bhavnagar district of <strong>Gujarat</strong> on the Gulf of Khambhat (Arabian Sea), NOT Odisha!", "elimination": "Statement 2 literally says 'Gujarat's Alang Ship Recycling Yard', instantly refuting Statement 3 ('Odisha') → locks (B)."}, {"id": 2, "type": "Statement-Based", "topic": "MoSPI Time Use Survey (TUS) 2024 & SDG NIF Progress Report 2026", "difficulty": "Tough", "stem": "<p>Consider the following findings from two major MoSPI releases reported in <strong>June 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>According to the 2nd all-India <em>Time Use Survey (TUS) 2024</em> (1st was in 2019), women aged 15–59 participating in employment-related activities rose from 21.8% (2019) to 25% (2024) (men: 70.9%→75%), while women still spent ~7 hours a day on unpaid housework (81.5% participation, 289 min/day) and caregiving (34.0%, 137 min/day).</li>\n            <li>Released on the 20th Statistics Day (29 June, P.C. Mahalanobis's birth anniversary; 2026 theme: <em>'Unlocking the Potential of Administrative Data'</em>), the <em>SDG–National Indicator Framework (NIF) Progress Report 2026</em> tracks 277 national indicators across all 17 SDGs.</li>\n            <li>According to the SDG NIF 2026 report, India's population under social protection jumped from 22% (2016) to <strong>65.3% (2026)</strong>, MMR fell from 122 (2015–17) to <strong>87 (2022–24)</strong>, Under-5 mortality fell from 43 to 28, and PLFS unemployment dropped from 6.1% (2017–18) to <strong>3.1% (2025)</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three blockbuster MoSPI social-economy &amp; SDG milestones are 100% accurate:<br>• <strong>TUS 2024:</strong> 2nd survey (after 2019); unpaid care burden ~7 hrs/day for women.<br>• <strong>20th Statistics Day (29 June — P.C. Mahalanobis):</strong> 277 indicators / 17 SDGs.<br>• <strong>SDG NIF 2026 highlights:</strong> Social protection 22%→65.3%; MMR 122→87; U5MR 43→28; Neonatal MR 25→18; Institutional births 78.9%→90.6%; Sex ratio at birth 896→918; Unemployment 6.1%→3.1%; Ramsar share of wetlands 4.15%→8.66%.", "elimination": "Check the static date: <strong>29 June = National Statistics Day</strong> (Prof. P.C. Mahalanobis's birthday), and every SDG indicator shows exact 2015–2026 progress → <strong>All three</strong>."}, {"id": 3, "type": "Statement-Based", "topic": "Crisis Financing & Infra: ECLGS 5.0, NIIF Expansion & ATF Price Stabilization Fund", "difficulty": "Tough", "stem": "<p>Consider the following major Ministry of Finance / Cabinet economic support packages approved in <strong>May–June 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>For the <em>National Investment and Infrastructure Fund (NIIF)</em> (set up 2015; GoI stake 49%), the Union Cabinet approved an additional ₹30,000 crore commitment, raising the Government of India's total commitment to ₹60,000 crore.</li>\n            <li><em>ECLGS 5.0</em> (run by NCGTC at nil guarantee fee to cushion firms hit by the West Asia crisis) covers ₹2.55 lakh crore in extra working-capital credit (incl. ₹5,000 cr for airlines), offering 100% guarantee for MSMEs (up to ₹100 cr, 5-yr tenure) and 90% guarantee for non-MSMEs and scheduled passenger airlines (up to ₹1,500 cr, 7-yr tenure with 2-yr moratorium).</li>\n            <li>To shield Scheduled Indian Airlines from jet-fuel spikes during the West Asia crisis, the Centre launched a <em>Price Stabilization Fund for ATF</em> providing up to ₹10,000 crore as a one-time interest-free advance to OMCs (recovered and returned to the Consolidated Fund of India once prices ease).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three crisis-response &amp; infrastructure-finance packages are 100% accurate:<br>1. <strong>NIIF (2015, 49% GoI):</strong> Additional ₹30,000 cr → total GoI commitment ₹60,000 cr.<br>2. <strong>ECLGS 5.0 (NCGTC, nil fee):</strong> ₹2.55 lakh cr extra credit (MSMEs 100% cover; Non-MSMEs &amp; Airlines 90% cover).<br>3. <strong>ATF Price Stabilization Fund:</strong> Up to ₹10,000 cr interest-free advance to OMCs via MoPNG.", "elimination": "Notice the cohesive macroeconomic backdrop linking Statements 2 &amp; 3: the 2026 West Asia / Strait of Hormuz crisis hit aviation fuel and working capital simultaneously! All three hold → <strong>All three</strong>."}, {"id": 4, "type": "Statement-Based", "topic": "Historic Rural Jobs Overhaul: VB-G RAM G Act, 2025 (Replaces MGNREGA from 1 July 2026)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act, 2025</strong> (assent 20 Dec 2025, Act 36 of 2025; replaces MGNREGA from <strong>1 July 2026</strong>; national launch from Andhra Pradesh), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It increases the statutory annual guarantee of unskilled rural wage employment per household from 100 days (under MGNREGA 2005) to <strong>125 days</strong>, covering four work domains: water security, core rural infrastructure, rural livelihoods, and extreme-weather mitigation.</li>\n            <li>Funding is shared 60:40 between the Centre and States (90:10 for NE/Himalayan states &amp; J&amp;K; 100% Centre for UTs without a legislature), with the Centre fixing each State's yearly normative allocation ceiling (spending beyond it borne by the State) and allowing States to notify up to 60 no-work days during peak sowing/harvesting seasons.</li>\n            <li>If work is not provided within 15 days of demand, an unemployment allowance is payable by the State, and works planned under Viksit Gram Panchayat Plans are linked to the PM Gati Shakti National Master Plan.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three landmark provisions of the <strong>VB-G RAM G Act, 2025</strong> (replacing MGNREGA from 1 July 2026!) are 100% exact:<br>• <strong>100 → 125 guaranteed days</strong>.<br>• <strong>60:40</strong> (90:10 NE/Himalayan/J&amp;K) + normative allocation cap + up to <strong>60 peak-season no-work days</strong>.<br>• <strong>15-day unemployment allowance</strong> (by State) + weekly/fortnightly wages + PM Gati Shakti integration.", "elimination": "Notice every major MGNREGA-to-VB-G RAM G shift (100→125 days, 60:40 sharing, 60-day agricultural peak pause, 15-day unemployment allowance) is crisp and consistent → <strong>All three</strong>."}, {"id": 5, "type": "Statement-Based", "topic": "Biodiversity World First: India's VCS-I-ABS Certification Scheme", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Voluntary Certification Scheme for Incentivization of Access and Benefit Sharing (VCS-I-ABS)</strong> launched under the Biological Diversity Act, 2002, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Operated by the National Biodiversity Authority (NBA) under MoEFCC, it awards a logo and certificate to businesses complying with Access and Benefit Sharing (ABS) rules—sharing benefits from bio-resources with local communities.</li>\n            <li>India became the <strong>first among all 196 Parties</strong> to the Convention on Biological Diversity (CBD) to run a dedicated ABS certification scheme.</li>\n            <li>The scheme is administered internationally by the World Trade Organization (WTO) in Geneva.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NBA (under MoEFCC &amp; Biological Diversity Act, 2002) runs VCS-I-ABS, making India the 1st of all 196 CBD Parties to launch a dedicated ABS certification scheme.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 1—it is a domestic scheme run by India's <strong>National Biodiversity Authority (NBA)</strong> (headquartered in Chennai!), NOT the WTO!", "elimination": "Statements 1 and 3 directly clash on the administering agency (NBA/MoEFCC vs WTO)! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 6, "type": "Match the Following", "topic": "Flagship Central Schemes Announced in June 2026", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Central Scheme — June 2026)</strong> with <strong>List-II (Ministry &amp; Core Mandate)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Scheme)</th><th>List-II (Ministry &amp; Core Mandate)</th></tr></thead>\n            <tbody>\n                <tr><td>A. PARIVARTAN (₹9,585 cr over 2 yrs)</td><td>1. MoCI — develop 100 industrial parks (1st phase 50) via NICDC–State 51:49 partnership</td></tr>\n                <tr><td>B. Bharat Audyogik Vikas Yojana (BHAVYA)</td><td>2. MoHUA — replace BS-IV &amp; older trucks/buses in Delhi-NCR (Delhi, HR, RJ, UP) with BS-VI/EVs</td></tr>\n                <tr><td>C. Small Hydro Power (SHP) Development Scheme</td><td>3. MoE (Higher Ed) — attract global Indian-origin researchers (Young/Senior Fellows &amp; Research Chairs)</td></tr>\n                <tr><td>D. PM Research Chair (PMRC) Scheme 2026</td><td>4. MNRE via SECI (₹2,584.60 cr) — ~1,500 MW new small hydro (2026–31; India potential ~21 GW)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> <em>PARIVARTAN</em> (MoHUA, ₹9,585 cr) = Delhi-NCR BS-IV/older truck &amp; bus replacement to cut air pollution.</li><li><strong>B–1:</strong> <em>BHAVYA</em> (<em>Audyogik</em> = industrial!) = 100 industrial parks via NICDC–State 51:49 model.</li><li><strong>C–4:</strong> <em>SHP Development Scheme</em> (MNRE via SECI, ₹2,584.60 cr) = ~1,500 MW new small hydro capacity.</li><li><strong>D–3:</strong> <em>PMRC 2026</em> (Ministry of Education) = attracting top Indian-origin researchers from abroad.</li></ul>", "elimination": "<em>Audyogik</em> = industrial parks (B–1, eliminates B & D), <em>Small Hydro</em> → MNRE/SECI (C–4, eliminates C) → locks (A)!"}, {"id": 7, "type": "Match the Following", "topic": "RISA – Timeless Tribal (TRIFED): Seven Heritage Tribal Traditions", "difficulty": "Tough", "stem": "<p>Launched by TRIFED (Ministry of Tribal Affairs; 1st exclusive store at Connaught Place, New Delhi), <strong>RISA – Timeless Tribal</strong> covers 7 tribal textile &amp; embroidery traditions in Phase 1. Match <strong>List-I (Tribal Textile / Craft)</strong> with <strong>List-II (State / UT)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Tribal Tradition)</th><th>List-II (State / UT)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Changpa Pashmina</td><td>1. Tamil Nadu (Nilgiris)</td></tr>\n                <tr><td>B. Kotpad Cotton &amp; Dongria Embroidery</td><td>2. Jharkhand</td></tr>\n                <tr><td>C. Santal Cotton</td><td>3. Ladakh</td></tr>\n                <tr><td>D. Toda Embroidery</td><td>4. Odisha</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-2, D-1", "A-3, B-2, C-4, D-1", "A-4, B-3, C-2, D-1", "A-3, B-4, C-1, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <strong>Changpa Pashmina</strong> = Ladakh (Changthang nomadic herders!).</li><li><strong>B–4:</strong> <strong>Kotpad Cotton</strong> (Koraput) &amp; <strong>Dongria Kondh Embroidery</strong> (Niyamgiri) = Odisha.</li><li><strong>C–2:</strong> <strong>Santal Cotton</strong> = Jharkhand.</li><li><strong>D–1:</strong> <strong>Toda Embroidery</strong> = Tamil Nadu (Nilgiri pastoral tribe!). (Plus #1 &amp; #2: <strong>Eri silk &amp; Muga silk</strong> = Assam!)</li></ul>", "elimination": "Evergreen UPSC Tribal Art &amp; Culture knowledge solves all four in 3 seconds: Changpa = Ladakh (A–3, eliminates C), Toda = Tamil Nadu (D–1, eliminates D), Dongria Kondh/Kotpad = Odisha (B–4, eliminates B) → locks (A)!"}, {"id": 8, "type": "Statement-Based", "topic": "Ease of Doing Business: Jan Vishwas (Amendment of Provisions) Act, 2026", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Jan Vishwas (Amendment of Provisions) Act, 2026</strong> (Act 8 of 2026; President's assent 7 April 2026), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It decriminalises minor and technical statutory violations by replacing criminal proceedings with administrative monetary penalties across <strong>79 Central Acts of 23 ministries (784 provisions)</strong>—building on the 2023 Jan Vishwas Act (which amended 42 Acts).</li>\n            <li>Fines and penalties under the Act automatically increase by <strong>10% of the minimum amount every 3 years</strong>.</li>\n            <li>It abolishes the Indian Penal Code / Bharatiya Nyaya Sanhita for violent criminal offences.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Jan Vishwas Act, 2026 amends <strong>79 Central Acts / 23 ministries / 784 provisions</strong> (following 42 Acts in 2023), with automatic <strong>10% penalty escalation every 3 years</strong>.<br><strong>Statement 3 is incorrect:</strong> Jan Vishwas decriminalises only <em>minor, technical regulatory violations</em>—never violent criminal law (BNS)!", "elimination": "Absurd claim in Statement 3 ('abolishes BNS for violent crimes') gets eliminated immediately, knocking out (C) and (D)."}, {"id": 9, "type": "Statement-Based", "topic": "Access to Justice & Maternal-Child Health: DISHA 2.0, SSBSK & SUMAN 2030", "difficulty": "Tough", "stem": "<p>Consider the following three legal-aid and maternal/child health initiatives of <strong>June 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>DISHA 2.0 (2026–31)</em> (Central Sector Scheme, ₹255 cr, Dept of Justice under Articles 14, 21 &amp; 39A) comprises four components: Tele-Law, Nyaya Bandhu (pro bono), Legal Literacy &amp; Awareness, and newly added <strong>VIDHI Sanjeevani</strong> featuring the AI-powered <strong>Nyaya Setu</strong> chatbot.</li>\n            <li><em>Samagra Shishu Bal Swasthya Karyakram (SSBSK)</em> (MoHFW; vision <em>'Pehle Teen Saal Sampoorn Dekhbhal'</em>) merges Home-Based Newborn Care (HBNC) and Home-Based Care for Young Child (HBYC) for every child from birth to 36 months.</li>\n            <li><em>SUMAN Roadmap 2030</em> (MoHFW) targets reducing India's MMR below <strong>70 per 1,00,000 live births by 2030</strong> (SDG target), focusing on 130 districts across 13 high-focus states including <strong>Bihar</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three welfare &amp; legal-access programmes are 100% accurate:<br>1. <strong>DISHA 2.0:</strong> Articles 14, 21, <strong>39A</strong> (free legal aid!); ₹255 cr; adds <em>VIDHI Sanjeevani + Nyaya Setu AI</em>.<br>2. <strong>SSBSK (0–36 months):</strong> Merges HBNC + HBYC (<em>Pehle Teen Saal</em> = first 3 years = 36 months!).<br>3. <strong>SUMAN Roadmap 2030:</strong> SDG target MMR &lt;70 by 2030; 130 districts in 13 high-focus states (incl. Bihar).", "elimination": "Check the classic static anchors: Article <strong>39A</strong> = Free Legal Aid; SDG 3.1 target = <strong>MMR &lt;70 by 2030</strong>; <em>Pehle Teen Saal</em> = 36 months! All three hold → <strong>All three</strong>."}, {"id": 10, "type": "Statement-Based", "topic": "Youth & Grassroots Innovation: Vande Mataram Camps & Navachar Mantra", "difficulty": "Moderate", "stem": "<p>Consider the following two youth and entrepreneurship initiatives launched in <strong>2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Vande Mataram Camps</em> (Ministry of Youth Affairs &amp; Sports via MY Bharat) organise 20 seven-day residential camps (150 youth aged 15–29 each), with the first camp held at <strong>Kolkata</strong> on the birth anniversary of <strong>Bankim Chandra Chatterjee</strong>.</li>\n            <li><em>Navachar Mantra</em> (Ministry of Skill Development &amp; Entrepreneurship, implemented by NIESBUD) identifies and nurtures grassroots innovators and early-stage entrepreneurs in Tier-2/Tier-3 cities and aspirational districts.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Bankim Chandra Chatterjee (author of <em>Vande Mataram</em> in <em>Anandamath</em>!) anchors the inaugural Kolkata camp, while NIESBUD executes MSDE's <em>Navachar Mantra</em>.", "elimination": "Both historical (Bankim Chandra Chatterjee = <em>Vande Mataram</em>) and institutional (MSDE + NIESBUD) links match cleanly → (C)."}, {"id": 11, "type": "Pair-Based", "topic": "SDG–NIF Progress Report 2026: Exact Indicator Check", "difficulty": "Tough", "stem": "<p>Consider the following pairs of indicators from MoSPI's <strong>SDG–National Indicator Framework Progress Report, 2026</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>SDG Indicator</th><th>Earlier → Latest</th></tr></thead>\n            <tbody>\n                <tr><td>1. Multidimensional poverty (% of population)</td><td>24.85% (2015–16) → 14.96% (2019–21)</td></tr>\n                <tr><td>2. Renewable share of installed power capacity</td><td>16.02% (2015–16) → 25.97% (2025–26)</td></tr>\n                <tr><td>3. Forest cover (% of geographical area)</td><td>21.34% (2015) → 21.76% (2023)</td></tr>\n                <tr><td>4. Anaemia in women aged 15–49</td><td>Improved sharply from 57.0% (2015–16) down to 25.0% (2019–21)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Multidimensional poverty fell 24.85% → 14.96%.</li><li><strong>Pair 2 (Correct):</strong> Renewable share of installed capacity rose 16.02% → 25.97%.</li><li><strong>Pair 3 (Correct):</strong> Forest cover edged up 21.34% → 21.76%.</li><li><strong>Pair 4 (Incorrect):</strong> Famous NFHS-4 → NFHS-5 public health concern! Anaemia in women (15–49) actually <strong>increased from 53.1% (2015–16) to 57% (2019–21)</strong>—it did NOT fall to 25%!</li></ul>", "elimination": "Every UPSC aspirant remembers that anaemia in women (15–49) worsened from <strong>53.1% to 57%</strong> between NFHS-4 and NFHS-5! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 12, "type": "Analytical", "topic": "VB-G RAM G Act, 2025 vs MGNREGA, 2005: Key Differences", "difficulty": "Tough", "stem": "<p>Which of the following is a <strong>KEY NEW FEATURE</strong> introduced by the <strong>VB-G RAM G Act, 2025</strong> (effective 1 July 2026) that differs from the earlier MGNREGA, 2005?</p>", "options": ["Increasing guaranteed wage employment from 100 to 125 days/year, introducing a 60:40 Centre–State funding split with yearly normative allocations, and permitting up to 60 no-work days during peak sowing/harvesting", "Reducing guaranteed wage employment from 100 days to 50 days per household", "Eliminating the 15-day unemployment allowance entirely", "Restricting eligibility strictly to urban municipal corporations"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> VB-G RAM G expands the statutory guarantee from <strong>100 to 125 days</strong>, shifts to a <strong>60:40</strong> (90:10 NE/Himalayan/J&amp;K) funding split with normative ceilings, and lets States pause works up to <strong>60 days/year</strong> during peak agricultural sowing/harvesting so farmers don't face labour shortages.", "elimination": "Eliminate (D) ['Gramin' = rural!], (C) [15-day unemployment allowance is retained!], and (B) [days increased 100→125, not cut!] → locks (A)."}, {"id": 13, "type": "Statement-Based", "topic": "Time Use Survey (TUS) 2024: Gender Gap in Unpaid Care Work", "difficulty": "Moderate", "stem": "<p>According to MoSPI's <strong>Time Use Survey (TUS) 2024</strong> (for age 6 and above), consider the following comparative participation patterns:</p>\n        <ol class=\"stmt-list\">\n            <li>Women's participation in unpaid domestic services (81.5%, averaging 289 minutes/day) far exceeds men's participation (27.1%, averaging 88 minutes/day).</li>\n            <li>Women's participation in unpaid caregiving for household members (34.0%, 137 minutes/day) is nearly double men's participation (17.9%, 75 minutes/day).</li>\n            <li>In employment and related activities (age 6+), men's participation (60.8%, 473 minutes/day) exceeds women's (20.7%, 341 minutes/day).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three key gender time-use ratios from MoSPI's TUS 2024 are 100% accurate (total unpaid domestic + care work averages ~7 hours/day for Indian women).", "elimination": "Notice 289 + 137 = 426 minutes ≈ <strong>7.1 hours/day</strong> (~7 hours/day unpaid work)! All three ratios are exact → <strong>All three</strong>."}, {"id": 14, "type": "Assertion-Reason", "topic": "PARIVARTAN Scheme (MoHUA): Targeting NCR Heavy Vehicles", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>PARIVARTAN</strong> scheme (₹9,585 crore over 2 years) launched by the Ministry of Housing and Urban Affairs:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Covering Delhi, Haryana, Rajasthan, and Uttar Pradesh (the NCR states), PARIVARTAN incentivises replacing BS-IV and older trucks and buses with cleaner BS-VI or electric vehicles.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Older diesel commercial trucks and buses contribute disproportionately to particulate matter (PM2.5/PM10) and NOx emissions across the National Capital Region's airshed.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Targeting pre-BS-VI heavy commercial vehicles across the entire 4-state NCR airshed (Delhi, Haryana, Rajasthan, UP) directly cuts severe urban transport air pollution.", "elimination": "Note NCR literally spans exactly 4 jurisdictions: Delhi, Haryana, Rajasthan, and UP—and replacing old heavy diesel trucks/buses directly tackles NCR air pollution → (A)."}, {"id": 15, "type": "Statement-Based", "topic": "ECLGS 5.0 Borrower Categories & Guarantee Structure", "difficulty": "Tough", "stem": "<p>Under <strong>ECLGS 5.0</strong> (accounts standard on 31 March 2026; loans sanctioned up to 31 March 2027), consider the following borrower terms:</p>\n        <ol class=\"stmt-list\">\n            <li>MSMEs receive <strong>100% guarantee cover</strong> on extra credit up to 20% of Jan–Mar 2026 peak working capital (cap ₹100 crore; 5-year tenure with 1-year moratorium).</li>\n            <li>Non-MSMEs receive <strong>90% guarantee cover</strong> on extra credit up to 20% of peak working capital (cap ₹100 crore; 5-year tenure with 1-year moratorium).</li>\n            <li>Scheduled passenger airlines receive <strong>90% guarantee cover</strong> on up to 100% extra credit (cap ₹1,500 crore; 7-year tenure with 2-year moratorium).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three ECLGS 5.0 credit-guarantee tiers (administered by NCGTC at nil guarantee fee) are 100% exact.", "elimination": "Notice the logical risk-and-scale progression: MSMEs (100% cover, ₹100 cr, 5 yr) → Non-MSMEs (90% cover, ₹100 cr, 5 yr) → Capital-intensive Airlines (90% cover, ₹1,500 cr, 7 yr) → <strong>All three</strong>."}, {"id": 16, "type": "Statement-Based", "topic": "PM Research Chair (PMRC) Scheme 2026", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Prime Minister Research Chair (PMRC) Scheme 2026</strong> (Department of Higher Education, Ministry of Education), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It aims to attract accomplished Indian-origin researchers from global institutions to Indian government higher education institutions, national laboratories, and research centres.</li>\n            <li>It operates across three categories: Young Research Fellows, Senior Research Fellows, and Research Chairs.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> PMRC 2026 targets reversing brain drain by recruiting accomplished Indian-origin global scientists across 3 fellowship/chair tiers.", "elimination": "Both purpose (attracting diaspora researchers to public HEIs/labs) and 3-tier structure are exact → (C)."}, {"id": 17, "type": "Statement-Based", "topic": "Small Hydro Power (SHP) & BHAVYA Industrial Parks", "difficulty": "Moderate", "stem": "<p>Consider the following two infrastructure schemes announced in June 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Under MNRE's <em>Small Hydro Power (SHP) Development Scheme</em> (outlay ₹2,584.60 cr; 2026–31; ~1,500 MW target), Solar Energy Corporation of India (SECI) acts as the National Programme Implementing Agency.</li>\n            <li>Under MoCI's <em>Bharat Audyogik Vikas Yojana (BHAVYA)</em> (target 100 industrial parks; 1st phase 50), infrastructure is developed through NICDC in a <strong>51:49 partnership</strong> with States.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> SECI serves as MNRE's implementing agency for the ₹2,584.60 cr SHP scheme (India total SHP potential ~21 GW), while NICDC partners with States 51:49 under BHAVYA.", "elimination": "Both agencies (SECI under MNRE; NICDC under MoCI) match their exact parent ministries cleanly → (C)."}, {"id": 18, "type": "Pair-Based", "topic": "Nodal Ministries & Implementing Agencies Check (Test 46)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of June 2026 schemes and their implementing bodies:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Scheme / Initiative</th><th>Implementing Agency / Ministry</th></tr></thead>\n            <tbody>\n                <tr><td>1. VCS-I-ABS (Access &amp; Benefit Sharing Certification)</td><td>National Biodiversity Authority (NBA), MoEFCC</td></tr>\n                <tr><td>2. RISA – Timeless Tribal (7 tribal craft traditions)</td><td>TRIFED, Ministry of Tribal Affairs</td></tr>\n                <tr><td>3. Navachar Mantra (Tier-2/3 &amp; aspirational district innovators)</td><td>NIESBUD, Ministry of Skill Development &amp; Entrepreneurship</td></tr>\n                <tr><td>4. DISHA 2.0 (Tele-Law, Nyaya Bandhu, VIDHI Sanjeevani)</td><td>Ministry of Home Affairs</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> VCS-I-ABS = NBA, MoEFCC.</li><li><strong>Pair 2 (Correct):</strong> RISA = TRIFED, Ministry of Tribal Affairs.</li><li><strong>Pair 3 (Correct):</strong> Navachar Mantra = NIESBUD, MSDE.</li><li><strong>Pair 4 (Incorrect):</strong> Ministry swap! <strong>DISHA 2.0</strong> (Tele-Law, Nyaya Bandhu, VIDHI Sanjeevani) is run by the <strong>Department of Justice, Ministry of Law and Justice</strong>—NOT the Ministry of Home Affairs!</li></ul>", "elimination": "Tele-Law &amp; Nyaya Bandhu obviously belong to the <strong>Ministry of Law and Justice</strong> (Dept of Justice), not MHA! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 19, "type": "Analytical", "topic": "SUMAN Roadmap 2030: Institutional Ecosystem & High-Focus States", "difficulty": "Moderate", "stem": "<p>Under MoHFW's <strong>SUMAN Roadmap 2030</strong> (targeting MMR &lt;70 per 1,00,000 live births across 130 districts in 13 high-focus states including Bihar), which of the following is <strong>NOT</strong> one of the four named operational components of the roadmap?</p>", "options": ["Centres of Excellence and SUMAN Call Centre (for grievances)", "SUMAN Panchayats", "JANANI Portal (for digital monitoring)", "Maritime Ship Recycling Yards"], "answer": 3, "explanation": "<strong>Option (D) is NOT a component:</strong> SUMAN's four components are Centres of Excellence, SUMAN Call Centre, SUMAN Panchayats, and the JANANI Portal.", "elimination": "Options (A), (B), and (C) all tie directly to maternal healthcare (<em>Surakshit Matritva Aashwasan</em>), while ship recycling is obviously maritime → (D)."}, {"id": 20, "type": "Statement-Based", "topic": "National Investment and Infrastructure Fund (NIIF): Structure & Scale", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>National Investment and Infrastructure Fund (NIIF)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Established in 2015 as India's sovereign-linked infrastructure investment platform, the Government of India holds a 49% stake in NIIF.</li>\n            <li>With the Union Cabinet's additional ₹30,000 crore commitment, the Government of India's total commitment to NIIF rose to ₹60,000 crore (NIIF's first ₹16,000 crore fund is India's largest domestic infrastructure fund).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> GoI holds 49% (with global/domestic institutional investors holding 51%) in NIIF (2015), and the fresh ₹30,000 cr infusion doubles GoI's total commitment to ₹60,000 cr.", "elimination": "Static UPSC Economy fact: GoI's stake in NIIF is capped at <strong>49%</strong> (so it stays commercially managed and non-PSU!) → (C)."}, {"id": 21, "type": "Statement-Based", "topic": "India's Ship Recycling Leadership: Maritime India Vision 2030", "difficulty": "Moderate", "stem": "<p>With reference to UNCTAD's report naming India the <strong>world's top ship recycling nation in 2025</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India's global share of ship recycling increased from 30.1% in 2024 to 35.4% in 2025, meeting the Maritime India Vision 2030 target ahead of schedule.</li>\n            <li>The Alang Ship Recycling Yard in Gujarat is being expanded to nearly double India's ship-recycling capacity.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> India overtook rivals to command 35.4% of global ship recycling in 2025, anchored by Gujarat's world-famous Alang yard.", "elimination": "Alang (Gujarat) is globally iconic for ship recycling, and both UNCTAD figures match cleanly → (C)."}, {"id": 22, "type": "Statement-Based", "topic": "DISHA 2.0: Constitutional Articles & AI Integration", "difficulty": "Moderate", "stem": "<p>Which newly added 4th component of the Department of Justice's <strong>DISHA 2.0 (2026–31)</strong> scheme introduces the AI-powered <strong>Nyaya Setu</strong> chatbot alongside Tele-Law, Nyaya Bandhu, and Legal Literacy?</p>", "options": ["VIDHI Sanjeevani", "PortGPT", "ABHAY Helpbot", "NIVIDA Engine"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>VIDHI Sanjeevani</strong> (<em>Vidhi</em> = Law!) is the new 4th component of DISHA 2.0 featuring the AI-powered <em>Nyaya Setu</em> chatbot. (PortGPT = VOC Port; ABHAY = CBI; NIVIDA = JNPA.)", "elimination": "Sanskrit/Hindi word <em>Vidhi</em> = Law instantly locks <strong>VIDHI Sanjeevani</strong> and eliminates PortGPT (B), ABHAY (C), and NIVIDA (D)!"}, {"id": 23, "type": "Statement-Based", "topic": "Floating Solar PV Potential in India (MNRE Assessment)", "difficulty": "Moderate", "stem": "<p>According to MNRE's <strong>Report on Floating Solar PV Potential Assessment of India</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India's floating solar photovoltaic potential on reservoirs and water bodies is assessed at over <strong>102 GWp</strong>.</li>\n            <li>India's total assessed solar power potential across all modalities stands at <strong>3,445 GWp</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Floating solar avoids land-acquisition conflicts, curbs reservoir evaporation, and stays cooler (higher PV efficiency!), adding over 102 GWp within India's 3,445 GWp total solar potential.", "elimination": "Both MNRE headline capacity figures (&gt;102 GWp floating; 3,445 GWp total solar) are exact → (C)."}, {"id": 24, "type": "Statement-Based", "topic": "20th National Statistics Day (29 June 2026)", "difficulty": "Moderate", "stem": "<p>Celebrated every year on <strong>29 June</strong> to mark the birth anniversary of Prof. P.C. Mahalanobis, what was the official theme of the <strong>20th Statistics Day (2026)</strong>?</p>", "options": ["Unlocking the Potential of Administrative Data", "Data for Sustainable Agriculture Only", "Digital Censuses for the 21st Century", "Global GDP Convergence 2030"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The theme of the 20th Statistics Day (29 June 2026)—on which MoSPI released the SDG NIF Progress Report 2026—was <strong><em>'Unlocking the Potential of Administrative Data'</em></strong>.", "elimination": "Extreme word 'Only' disqualifies (B), and MoSPI's exact 2026 theme was <strong>Unlocking the Potential of Administrative Data</strong> → (A)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Scheme Outlays & Targets Recap (Test 46)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Scheme / Act — June 2026)</strong> with <strong>List-II (Exact Numerical Target / Outlay)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Scheme / Act)</th><th>List-II (Exact Figure)</th></tr></thead>\n            <tbody>\n                <tr><td>A. VB-G RAM G Act, 2025 (from 1 July 2026)</td><td>1. ₹9,585 crore over 2 years (Delhi-NCR BS-IV trucks/buses)</td></tr>\n                <tr><td>B. PARIVARTAN (MoHUA)</td><td>2. 125 days/year guaranteed rural wage employment (up from 100)</td></tr>\n                <tr><td>C. Jan Vishwas (Amendment of Provisions) Act, 2026</td><td>3. Up to ₹10,000 crore interest-free advance to OMCs</td></tr>\n                <tr><td>D. Price Stabilization Fund for ATF</td><td>4. Amends 79 Central Acts (23 ministries, 784 provisions)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> VB-G RAM G = 125 guaranteed days/year.</li><li><strong>B–1:</strong> PARIVARTAN = ₹9,585 cr over 2 years.</li><li><strong>C–4:</strong> Jan Vishwas Act 2026 = 79 Central Acts / 784 provisions.</li><li><strong>D–3:</strong> ATF Price Stabilization Fund = up to ₹10,000 cr interest-free advance to OMCs.</li></ul>", "elimination": "Jan Vishwas Act → amends 79 Central Acts (C–4, eliminates C), VB-G RAM G → 125 days rural jobs (A–2, eliminates B), PARIVARTAN → NCR trucks/buses (B–1, eliminates D) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_46";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 46? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 46 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

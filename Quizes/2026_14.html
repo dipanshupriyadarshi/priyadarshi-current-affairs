@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 14 — India's Global Visits, US Tariff Ruling, GCC FTA &amp; New START (Feb 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 14 / 50</span>
+        <span>India's Global Visits, US Tariff Ruling, GCC FTA &amp; New START — February 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 14</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 14 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">India's Global Visits, US Tariff Ruling, GCC FTA &amp; New START — February 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 14</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "India–Israel Relations (PM Modi's State Visit, Feb 2026)", "difficulty": "Tough", "stem": "<p>With reference to Prime Minister Narendra Modi's State visit to <strong>Israel (25–26 February 2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>He became the first Indian Prime Minister to address the <em>Knesset</em> (Israel's Parliament) at Jerusalem on 25 February 2026, and was conferred the <em>Speaker of the Knesset Medal</em> by Speaker Amir Ohana.</li>\n            <li>Bilateral ties were upgraded from the 2017 Strategic Partnership to a 'Special Strategic Partnership for Peace, Innovation and Prosperity', with Israel agreeing to take up to 50,000 more Indian workers over 5 years.</li>\n            <li>An MoU for academic and faculty/student exchange was signed between Nalanda University (Bihar) and the Hebrew University of Jerusalem.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three landmark outcomes of PM Modi's State visit to Israel (25–26 Feb 2026; he had earlier been the 1st Indian PM to visit Israel in 2017) are exact:<br>1. First Indian PM to address the Knesset; received the <strong>Speaker of the Knesset Medal</strong> (Speaker Amir Ohana).<br>2. Upgraded to <strong>Special Strategic Partnership for Peace, Innovation and Prosperity</strong>; up to <strong>50,000 more Indian workers</strong> over 5 years.<br>3. <strong>Nalanda University – Hebrew University of Jerusalem</strong> MoU (high-yield for BPSC!).", "elimination": "Every detail—Knesset address, 2017 baseline Strategic Partnership, 50,000 workers, and the Nalanda–Hebrew University academic pact—is crisp and exact → <strong>All three</strong>."}, {"id": 2, "type": "Match the Following", "topic": "India–Israel Agreements (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (India–Israel Pact signed in Feb 2026)</strong> with <strong>List-II (Core Domain / Institution)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Pact)</th><th>List-II (Domain / Institution)</th></tr></thead>\n            <tbody>\n                <tr><td>A. NPCI International (NIPL) – MASAV MoU</td><td>1. Joint centre at ICAR for new farm technologies</td></tr>\n                <tr><td>B. India–Israel Innovation Centre for Agriculture (IINCA)</td><td>2. UPI cross-border remittances between India and Israel</td></tr>\n                <tr><td>C. National Maritime Heritage Complex (NMHC) MoU</td><td>3. Teacher and student exchange with Hebrew University of Jerusalem</td></tr>\n                <tr><td>D. Nalanda University MoU</td><td>4. Shared maritime heritage exhibitions &amp; research at Lothal (Gujarat)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-2, B-4, C-1, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> NIPL + Israel's MASAV signed an MoU to link UPI for cross-border remittances.</li><li><strong>B–1:</strong> IINCA (at ICAR) focuses on new agricultural technologies.</li><li><strong>C–4:</strong> NMHC at Lothal (Gujarat) covers shared maritime heritage exhibitions and research.</li><li><strong>D–3:</strong> Nalanda University + Hebrew University of Jerusalem exchange MoU.</li></ul>", "elimination": "Institutional keywords lock all four in 3 seconds: NPCI = UPI (A–2, eliminates C), Agriculture = ICAR (B–1, eliminates B), Maritime = Lothal (C–4, eliminates D) → locks (A)!"}, {"id": 3, "type": "Statement-Based", "topic": "India–Malaysia Relations (PM Modi's Visit, Feb 2026)", "difficulty": "Tough", "stem": "<p>With reference to PM Modi's official visit to <strong>Kuala Lumpur, Malaysia (7–8 February 2026)</strong> at the invitation of PM Anwar Ibrahim, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Malaysia completed all procedures to join the India-headquartered International Big Cat Alliance (IBCA), and NPCI International (NIPL) signed a pact with Malaysia's <em>PayNet</em> to link UPI for cross-border payments.</li>\n            <li>India announced opening a Consulate General in Malaysia and establishing a <em>Thiruvalluvar Centre</em> at Universiti Malaya, Kuala Lumpur, guided by the acronym <em>IMPACT</em> (India–Malaysia Partnership for Advancing Collective Transformation).</li>\n            <li>Malaysia hosts the world's largest Indian-origin community, ahead of the United States.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Malaysia joined IBCA; NIPL–PayNet UPI linkage; new Consulate General; Thiruvalluvar Centre at Universiti Malaya; guiding acronym <em>IMPACT</em>.<br><strong>Statement 3 is incorrect:</strong> Malaysia has the world's <strong>2nd largest</strong> Indian-origin community (~30 lakh people), <em>not</em> the largest!", "elimination": "Superlative trap ('world's largest' instead of <strong>2nd largest</strong>, ~30 lakh people)! Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 4, "type": "Statement-Based", "topic": "India–Brazil Relations (President Lula's State Visit, Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding Brazilian President <strong>Luiz Inacio Lula da Silva's State visit to India (18–22 February 2026)</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Brazil is India's largest trading partner in Latin America, and both nations set a bilateral trade target exceeding $20 billion over the next 5 years.</li>\n            <li>Both countries signed an agreement on critical minerals and rare earths to secure supply chains for high-technology industries.</li>\n            <li>Brazil's patent office (INPI) signed a Traditional Knowledge Digital Library (TKDL) Access Agreement with CSIR to help prevent erroneous patents based on India's traditional knowledge.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three outcomes of President Lula's State visit (18–22 Feb 2026) are completely accurate:<br>1. Brazil = India's largest Latin American trade partner; target &gt;<strong>$20 billion</strong> in 5 years.<br>2. Agreement on <strong>critical minerals and rare earths</strong>.<br>3. <strong>CSIR – INPI (Brazil) TKDL Access Agreement</strong> to block biopiracy/wrong patents.", "elimination": "Brazil holds massive rare earth/niobium reserves (fits Statement 2) and is a global biodiversity peer partnering on CSIR's TKDL (fits Statement 3). All three are exact → <strong>All three</strong>."}, {"id": 5, "type": "Statement-Based", "topic": "Indian Ocean Diplomacy: Seychelles & Colombo Security Conclave", "difficulty": "Tough", "stem": "<p>With reference to Seychelles President <strong>Dr Patrick Herminie's State visit to India (5–10 February 2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India announced a Special Economic Package of $175 million for Seychelles and issued the Joint Vision titled <em>SESEL</em> (Sustainability, Economic Growth and Security through Enhanced Linkages).</li>\n            <li>Seychelles decided to become a full member of the Colombo Security Conclave (CSC).</li>\n            <li>Prior to Seychelles' decision, the five full members of the Colombo Security Conclave were India, Sri Lanka, Maldives, Mauritius, and Myanmar.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> $175 million Special Economic Package; Joint Vision <em>SESEL</em>; Seychelles becoming a full member of CSC.<br><strong>Statement 3 is incorrect:</strong> Member-swap trap! The 5 existing CSC members were <strong>India, Sri Lanka, Maldives, Mauritius, and Bangladesh</strong>—<em>not</em> Myanmar!", "elimination": "Remember Bangladesh joined as the 5th member of the Colombo Security Conclave (not Myanmar, which is a BIMSTEC member)! Catching that eliminates Statement 3 and knocks out (C) and (D)."}, {"id": 6, "type": "Match the Following", "topic": "India's Bilateral Visions & Visits (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Visiting Leader / Country — Feb 2026)</strong> with <strong>List-II (Signature Initiative / Grouping Joined)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Country / Leader)</th><th>List-II (Initiative / Grouping)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Malaysia (PM Anwar Ibrahim)</td><td>1. Joined Indo-Pacific Oceans Initiative (IPOI); 2026 Dual Year of Culture, Tourism &amp; AI</td></tr>\n                <tr><td>B. Seychelles (President Dr Patrick Herminie)</td><td>2. Guiding framework 'IMPACT'; joined International Big Cat Alliance (IBCA)</td></tr>\n                <tr><td>C. Spain (Pedro Sanchez)</td><td>3. Joint Vision 'SESEL'; full member of Colombo Security Conclave</td></tr>\n                <tr><td>D. Greece (Defence Ministers' talks, 9 Feb 2026)</td><td>4. Liaison officer at Indian Navy's IFC-IOR (Gurugram); 5-year defence industry roadmap</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-3, C-1, D-4", "A-2, B-1, C-3, D-4", "A-3, B-2, C-1, D-4", "A-2, B-3, C-4, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Malaysia — <em>IMPACT</em> + IBCA membership.</li><li><strong>B–3:</strong> Seychelles — <em>SESEL</em> (Creole name of Seychelles!) + Colombo Security Conclave.</li><li><strong>C–1:</strong> Spain (Pedro Sanchez, visited 18–19 Feb 2026) — joined <strong>IPOI</strong> (announced by India in 2019) + 2026 India–Spain Dual Year of Culture, Tourism &amp; AI.</li><li><strong>D–4:</strong> Greece — Joint Declaration of Intent on Defence Industrial Cooperation (9 Feb 2026) + liaison officer at IFC-IOR, Gurugram.</li></ul>", "elimination": "<em>SESEL</em> literally sounds like Seychelles (<strong>B–3</strong>, eliminates B & C), and Greece's 9 Feb Defence Ministers' talks match IFC-IOR/defence industry (<strong>D–4</strong>, eliminates D) → locks (A)!"}, {"id": 7, "type": "Statement-Based", "topic": "India–USA Interim Trade Agreement (Feb 2026)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>India–USA Interim Trade Agreement</strong> framework announced on 7 February 2026 (first tranche of the India–USA Bilateral Trade Agreement), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Under the 7 February framework, the USA agreed to cut its tariff on Indian goods from 50% to an 18% reciprocal tariff, removing an extra 25% duty earlier linked to India's purchases of Russian oil.</li>\n            <li>India agreed to eliminate or reduce tariffs on all US industrial goods and many US farm products, while expressing intent to purchase $500 billion worth of US goods over 5 years.</li>\n            <li>However, after the US Supreme Court struck down reciprocal tariffs on 20 February 2026, Indian goods shifted to the new US global tariff (10%, announced to rise to 15%) in place of the 18% rate.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three chronologically linked developments of February 2026 US–India trade are exact:<br>1. 7 Feb framework: US tariff on Indian goods reduced <strong>50% → 18%</strong> (removing the extra 25% Russian-oil penalty).<br>2. India: cut/remove duties on all US industrial goods &amp; many farm goods; intent to buy <strong>$500 bn</strong> of US goods over 5 years.<br>3. Post-20 Feb US SC ruling: 18% reciprocal tariff replaced by the new <strong>10% (announced rise to 15%) global tariff</strong>.", "elimination": "Notice the crisp policy sequence (7 Feb bilateral deal 50%→18% followed by 20 Feb US Supreme Court invalidation shifting India to the 10%/15% global tariff). All three align cleanly → <strong>All three</strong>."}, {"id": 8, "type": "Assertion-Reason", "topic": "US Supreme Court Tariff Ruling (20 Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the <strong>US Supreme Court ruling of 20 February 2026</strong> on US trade tariffs:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> On 20 February 2026, the Supreme Court of the United States struck down President Donald Trump's country-wise reciprocal tariffs, prompting him to impose a 10% global tariff for 150 days (announced to rise to 15% on 21 February) under Section 122 of the US Trade Act of 1974.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The US Supreme Court held that the International Emergency Economic Powers Act (IEEPA) does not authorise the US President to impose tariffs.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Because the US Supreme Court ruled that <strong>IEEPA</strong> does not grant presidential tariff authority, the reciprocal tariffs were struck down—forcing the White House to switch statutory authority to <strong>Section 122 of the Trade Act of 1974</strong> (150-day global tariff).", "elimination": "Direct legal cause-and-effect: Why did the SC strike down the IEEPA reciprocal tariffs, leading Trump to pivot to Section 122 of the Trade Act of 1974? Because IEEPA does not allow the President to levy tariffs (Statement-II) → (A)."}, {"id": 9, "type": "Statement-Based", "topic": "India–GCC Free Trade Agreement Negotiations (Feb 2026)", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>India–Gulf Cooperation Council (GCC) Free Trade Agreement (FTA)</strong> negotiations launched in February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Following the signing of Terms of Reference (ToR) on 5 February 2026, India and the GCC signed a Joint Statement in New Delhi on 24 February 2026 formally launching FTA negotiations.</li>\n            <li>The GCC is India's largest trading partner bloc, with bilateral trade reaching $178.56 billion in 2024-25.</li>\n            <li>The six member countries of the GCC are Saudi Arabia, UAE, Qatar, Kuwait, Oman, and Yemen.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> ToR signed 5 Feb 2026; FTA talks formally launched 24 Feb 2026 in New Delhi; GCC is India's largest trading partner bloc ($178.56 bn in 2024-25).<br><strong>Statement 3 is incorrect:</strong> Classic West Asia geography trap! The 6 GCC members are Saudi Arabia, UAE, Qatar, Kuwait, Oman, and <strong>Bahrain</strong>—<em>not</em> Yemen!", "elimination": "Every UPSC aspirant knows <strong>Yemen is NOT a member of the GCC</strong> (the 6th Gulf monarchy is <strong>Bahrain</strong>)! Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 10, "type": "Match the Following", "topic": "Bilateral & Multilateral MoUs (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (MoU / Taskforce — February 2026)</strong> with <strong>List-II (Core Mandate / Detail)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (MoU / Body)</th><th>List-II (Mandate / Detail)</th></tr></thead>\n            <tbody>\n                <tr><td>A. India–Nepal MoU (25 Feb 2026, New Delhi)</td><td>1. Supply 2,00,000 tonnes of rice for global hunger relief (HQ: Rome, Italy)</td></tr>\n                <tr><td>B. FCI – World Food Programme (WFP) MoU (18 Feb 2026)</td><td>2. Guide India's offshore wind power sector (zones off Gujarat &amp; Tamil Nadu)</td></tr>\n                <tr><td>C. India–UK Offshore Wind Taskforce (18 Feb 2026)</td><td>3. Restore wildlife corridors for transboundary conservation landscapes</td></tr>\n                <tr><td>D. India–Greece Defence JDI (9 Feb 2026)</td><td>4. 5-year defence industrial roadmap &amp; Greek liaison officer at IFC-IOR, Gurugram</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> India–Nepal MoU on Forests, Wildlife &amp; Climate Change (25 Feb 2026) restores transboundary wildlife corridors.</li><li><strong>B–1:</strong> FCI–WFP MoU (18 Feb 2026) supplies 2,00,000 tonnes of rice to Rome-headquartered WFP.</li><li><strong>C–2:</strong> India–UK Offshore Wind Taskforce (18 Feb 2026); India's offshore wind zones lie off <strong>Gujarat and Tamil Nadu</strong>.</li><li><strong>D–4:</strong> India–Greece Defence JDI (9 Feb 2026).</li></ul>", "elimination": "Direct domain links: FCI/WFP = rice/hunger (<strong>B–1</strong>, eliminates B & C) and Offshore Wind = Gujarat/TN coasts (<strong>C–2</strong>, eliminates D) → locks (A)!"}, {"id": 11, "type": "Match the Following", "topic": "World Elections & New Leaders (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Leader elected / sworn in — February 2026)</strong> with <strong>List-II (Country &amp; Office)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Leader)</th><th>List-II (Country &amp; Office)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Antonio Jose Seguro</td><td>1. Prime Minister of Bangladesh (BNP chief; oath 17 Feb 2026)</td></tr>\n                <tr><td>B. Sanae Takaichi</td><td>2. Youngest Prime Minister of the Netherlands (oath 23 Feb 2026)</td></tr>\n                <tr><td>C. Tarique Rahman</td><td>3. President of Portugal (elected 8 Feb 2026)</td></tr>\n                <tr><td>D. Rob Jetten</td><td>4. Prime Minister of Japan (LDP won two-thirds majority in House of Representatives, 8 Feb 2026)</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-3, B-1, C-4, D-2", "A-2, B-4, C-1, D-3", "A-3, B-4, C-2, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Antonio Jose Seguro elected President of Portugal (8 Feb 2026).</li><li><strong>B–4:</strong> PM Sanae Takaichi's Liberal Democratic Party (LDP) won a two-thirds majority on its own in Japan's House of Representatives (8 Feb 2026).</li><li><strong>C–1:</strong> Tarique Rahman (BNP chief, son of late PM Khaleda Zia) took oath as PM of Bangladesh on 17 Feb 2026 after BNP's 12 Feb win; Lok Sabha Speaker Om Birla represented India in Dhaka.</li><li><strong>D–2:</strong> Rob Jetten became the youngest PM of the Netherlands on 23 Feb 2026, succeeding Dick Schoof.</li></ul>", "elimination": "Knowing Tarique Rahman → Bangladesh (<strong>C–1</strong>, eliminates B & D) and Sanae Takaichi → Japan LDP (<strong>B–4</strong>, confirms A over C after checking Antonio Jose Seguro → Portugal) locks (A)!"}, {"id": 12, "type": "Statement-Based", "topic": "Nuclear Arms Control: Expiration of New START (Feb 2026)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>New Strategic Arms Reduction Treaty (New START)</strong>, which expired on 5 February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was a bilateral nuclear arms treaty between the USA and Russia, signed at Prague (Czech Republic) on 8 April 2010 by Presidents Barack Obama and Dmitry Medvedev.</li>\n            <li>In force from 5 February 2011, it capped deployed strategic nuclear warheads at 1,550 for each side and was the last remaining treaty capping the nuclear arsenals of the two countries.</li>\n            <li>India and China were associate observer signatories to New START under UN Security Council supervision.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Signed at Prague (8 April 2010, Obama–Medvedev), entered into force 5 Feb 2011, capped deployed strategic warheads at <strong>1,550 each</strong>, expired <strong>5 February 2026</strong>.<br><strong>Statement 3 is incorrect:</strong> New START was a strictly <strong>bilateral USA–Russia treaty</strong>—neither India nor China was a signatory or observer.", "elimination": "New START is famously a strictly bilateral US–Russia strategic arms treaty (China explicitly declined joining trilateral extensions). Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 13, "type": "Statement-Based", "topic": "Culture & Heritage Diplomacy: Holy Devnimori Relics", "difficulty": "Tough", "stem": "<p>With reference to the exposition of the <strong>Holy Devnimori Relics of Lord Buddha</strong> in February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The exposition was inaugurated on 4 February 2026 at Gangaramaya Temple in Colombo by Sri Lankan President Anura Kumara Dissanayake.</li>\n            <li>Devnimori is an ancient Buddhist archaeological site located near Shamlaji in Aravalli district of Gujarat.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> The Holy Devnimori Relics of Lord Buddha (from the Buddhist monastic complex at Devnimori near Shamlaji, Aravalli district, Gujarat) were exhibited at Gangaramaya Temple, Colombo from 4 Feb 2026, opened by Sri Lankan President Anura Kumara Dissanayake.", "elimination": "In Art &amp; Culture, Devnimori (famous for its terracotta Buddhist sculptures and relic casket in Gujarat's Aravalli district) is a well-known site, and Anura Kumara Dissanayake is Sri Lanka's President → (C)."}, {"id": 14, "type": "Pair-Based", "topic": "Global News & Bilateral Milestones (Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs from February 2026 World Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Development / Event</th><th>Exact Detail</th></tr></thead>\n            <tbody>\n                <tr><td>1. Russia blocks WhatsApp (Feb 2026)</td><td>Kremlin urged users to switch to <em>Max</em>, a state-backed Russian messaging app</td></tr>\n                <tr><td>2. Andrew Mountbatten-Windsor (former Prince Andrew)</td><td>Arrested in Britain on 19 Feb 2026 in a case linked to Jeffrey Epstein</td></tr>\n                <tr><td>3. Bangladesh PM Tarique Rahman's oath (17 Feb 2026)</td><td>External Affairs Minister S. Jaishankar represented India in Dhaka</td></tr>\n                <tr><td>4. India–UK Offshore Wind Taskforce</td><td>Focuses on offshore wind zones off Gujarat and Tamil Nadu</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Russia blocked WhatsApp and promoted its state-backed messaging app <em>Max</em>.</li><li><strong>Pair 2 (Correct):</strong> Former Prince Andrew (younger brother of King Charles III) was arrested in Britain on 19 Feb 2026 in an Epstein-linked case.</li><li><strong>Pair 3 (Incorrect):</strong> Dignitary-swap trap! While EAM S. Jaishankar attended Khaleda Zia's funeral (Dec 2025), <strong>Lok Sabha Speaker Om Birla</strong> represented India at Tarique Rahman's swearing-in ceremony in Dhaka on 17 Feb 2026!</li><li><strong>Pair 4 (Correct):</strong> India's offshore wind zones are off Gujarat and Tamil Nadu.</li></ul>", "elimination": "Classic dignitary-swap trap between two Dhaka visits! Khaleda Zia's funeral (Dec 2025) = S. Jaishankar; Tarique Rahman's oath (17 Feb 2026) = <strong>Lok Sabha Speaker Om Birla</strong>! Eliminating Pair 3 leaves <strong>Only three pairs</strong>."}, {"id": 15, "type": "Analytical", "topic": "India–Israel & India–Malaysia: Cross-Border UPI Linkages", "difficulty": "Moderate", "stem": "<p>In February 2026, NPCI International Payments Limited (NIPL) signed separate agreements to link India's <strong>UPI</strong> for cross-border payments/remittances with payment entities of two countries. Which of the following pairs correctly matches each country with its partner payment entity?</p>", "options": ["Israel – MASAV; Malaysia – PayNet", "Israel – PayNet; Malaysia – MASAV", "Israel – SWIFT-IL; Malaysia – DuitNow-Central", "Israel – Bank Leumi; Malaysia – Maybank"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> NIPL partnered with <strong>MASAV</strong> of Israel (during PM Modi's 25–26 Feb visit) and <strong>PayNet</strong> of Malaysia (during PM Modi's 7–8 Feb visit) to enable UPI-based cross-border transfers.", "elimination": "<em>MASAV</em> is Israel's interbank clearing house (Hebrew acronym), while <em>PayNet</em> is Malaysia's national payments network → (A) cleanly beats the swapped option (B)."}, {"id": 16, "type": "Statement-Based", "topic": "India–Spain & Indo-Pacific Oceans Initiative (IPOI)", "difficulty": "Moderate", "stem": "<p>With reference to Spanish President of the Government <strong>Pedro Sanchez's visit to India (18–19 February 2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>He visited India to participate in the India AI Impact Summit 2026.</li>\n            <li>The year 2026 is celebrated as the <em>India–Spain Dual Year of Culture, Tourism and Artificial Intelligence</em>.</li>\n            <li>During the visit, Spain decided to join the Indo-Pacific Oceans Initiative (IPOI), originally announced by India in 2019.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three India–Spain facts are exact:<br>1. Pedro Sanchez visited India (18–19 Feb 2026) for the AI Impact Summit.<br>2. 2026 = <strong>India–Spain Dual Year of Culture, Tourism and AI</strong>.<br>3. Spain joined India's <strong>IPOI</strong> (launched by PM Modi at the 2019 East Asia Summit).", "elimination": "IPOI's launch year (2019) is an evergreen UPSC IR static fact! Paired with Pedro Sanchez's AI Impact Summit attendance and the 2026 Dual Year, <strong>All three</strong> are correct."}, {"id": 17, "type": "Statement-Based", "topic": "India–Greece & IFC-IOR Maritime Security", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding <strong>India–Greece defence cooperation</strong> in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 9 February 2026, India and Greece signed a Joint Declaration of Intent on Defence Industrial Cooperation in New Delhi, laying the groundwork for a 5-year industrial cooperation roadmap.</li>\n            <li>Greece announced it will post a liaison officer at the Indian Navy's Information Fusion Centre–Indian Ocean Region (IFC-IOR) located in Mumbai.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 0, "explanation": "<strong>Statement 1 is correct:</strong> Signed on 9 Feb 2026 in New Delhi during Defence Ministers' talks, initiating a 5-year defence industrial roadmap.<br><strong>Statement 2 is incorrect:</strong> Location trap! The Indian Navy's <strong>IFC-IOR</strong> is headquartered in <strong>Gurugram (Haryana)</strong>, not Mumbai!", "elimination": "Evergreen UPSC Defence Prelims fact: <strong>IFC-IOR is located in Gurugram</strong> (NCR), not a coastal city like Mumbai or Kochi! Catching that eliminates Statement 2 and locks (A)."}, {"id": 18, "type": "Statement-Based", "topic": "UN Food Security: FCI–WFP MoU & India–Nepal Wildlife", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding February 2026 agreements signed in New Delhi:</p>\n        <ol class=\"stmt-list\">\n            <li>Under the FCI–WFP MoU signed on 18 February 2026, the Food Corporation of India will supply 2,00,000 tonnes of rice to the World Food Programme (headquartered in Rome, Italy) for global hunger relief.</li>\n            <li>Under the India–Nepal MoU on Forests, Wildlife and Climate Change signed on 25 February 2026, both nations will restore wildlife corridors to create transboundary conservation landscapes.</li>\n            <li>The World Food Programme (WFP) is headquartered in Geneva, Switzerland.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> FCI supplies 2,00,000 tonnes of rice to Rome-based WFP (18 Feb 2026); India–Nepal MoU restores transboundary wildlife corridors (25 Feb 2026).<br><strong>Statement 3 is incorrect:</strong> All three UN food agencies (FAO, WFP, IFAD) are headquartered in <strong>Rome, Italy</strong>—not Geneva (and Statement 1 already says Rome!).", "elimination": "Statements 1 and 3 directly clash on WFP's HQ (Rome vs Geneva). Remember the Rome Food Trio: <strong>FAO + WFP + IFAD = Rome</strong>! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 19, "type": "Assertion-Reason", "topic": "Intellectual Property: India–Brazil TKDL Access Agreement", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Traditional Knowledge Digital Library (TKDL) Access Agreement</strong> signed between CSIR and Brazil's patent office (INPI) in February 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The agreement grants Brazil's National Institute of Industrial Property (INPI) access to India's Traditional Knowledge Digital Library database maintained by CSIR.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Providing foreign patent examiners access to codified traditional Indian medicinal and botanical knowledge helps prevent the grant of wrongful patents (biopiracy).</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Patent examiners at foreign offices like Brazil's INPI check applications against TKDL prior-art records to reject biopiracy claims over traditional Indian knowledge.", "elimination": "Ask 'Why does CSIR sign TKDL Access Agreements with foreign patent offices like Brazil's INPI?' → To stop erroneous patents over India's traditional knowledge (Statement-II). Direct causal link → (A)."}, {"id": 20, "type": "Statement-Based", "topic": "Offshore Wind Energy: India–UK Taskforce", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>India–UK Offshore Wind Taskforce</strong> launched on 18 February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is a joint bilateral body established by India and the United Kingdom to guide the development of India's offshore wind power sector.</li>\n            <li>India's identified offshore wind energy zones are located primarily off the coasts of Gujarat and Tamil Nadu.</li>\n            <li>Offshore wind power refers exclusively to wind turbines installed on high Himalayan mountain ridges.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Joint India–UK Offshore Wind Taskforce launched 18 Feb 2026; India's priority offshore wind zones lie off the coasts of <strong>Gujarat and Tamil Nadu</strong>.<br><strong>Statement 3 is incorrect:</strong> <em>Offshore</em> wind power means wind turbines installed <strong>at sea</strong> (in coastal waters), not on Himalayan ridges!", "elimination": "<em>Offshore</em> literally means out at sea (contradicting Statement 3's 'Himalayan mountain ridges'). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 21, "type": "Pair-Based", "topic": "Acronyms in Foreign Policy (February 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of bilateral frameworks/institutions in February 2026 news and their associated countries:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Framework / Institution</th><th>Partner Country</th></tr></thead>\n            <tbody>\n                <tr><td>1. IMPACT (India–Malaysia Partnership for Advancing Collective Transformation)</td><td>Malaysia</td></tr>\n                <tr><td>2. SESEL (Sustainability, Economic Growth and Security through Enhanced Linkages)</td><td>Seychelles</td></tr>\n                <tr><td>3. IINCA (Innovation Centre for Agriculture at ICAR)</td><td>Israel</td></tr>\n                <tr><td>4. NMHC (National Maritime Heritage Complex, Lothal) shared heritage MoU</td><td>Portugal</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> IMPACT — Malaysia.</li><li><strong>Pair 2 (Correct):</strong> SESEL — Seychelles.</li><li><strong>Pair 3 (Correct):</strong> IINCA (at ICAR) — Israel.</li><li><strong>Pair 4 (Incorrect):</strong> In February 2026, the MoU on the National Maritime Heritage Complex (NMHC), Lothal (Gujarat) for exhibitions and research on shared maritime heritage was signed with <strong>Israel</strong> during PM Modi's 25–26 Feb visit (not Portugal)!</li></ul>", "elimination": "Portugal is a tempting historical maritime distractor (Vasco da Gama!), whereas the February 2026 NMHC Lothal MoU was signed during PM Modi's visit to <strong>Israel</strong>. Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 22, "type": "Analytical", "topic": "Global Elections (February 2026): Chronology & Facts", "difficulty": "Moderate", "stem": "<p>With reference to major international elections and leadership transitions in <strong>February 2026</strong>, which of the following statements is <strong>NOT</strong> correct?</p>", "options": ["In Japan's House of Representatives election (8 February 2026), PM Sanae Takaichi's Liberal Democratic Party (LDP) secured a two-thirds majority on its own.", "In Bangladesh, BNP chief Tarique Rahman took oath as Prime Minister on 17 February 2026 after winning the 12 February general election.", "In the Netherlands, Rob Jetten took office on 23 February 2026 as the country's youngest Prime Minister, succeeding Dick Schoof.", "In Portugal, Antonio Jose Seguro was elected Prime Minister on 8 February 2026."], "answer": 3, "explanation": "<strong>Option (D) is NOT correct:</strong> On 8 February 2026, <strong>Antonio Jose Seguro</strong> was elected <strong>President</strong> of Portugal—not Prime Minister! Options (A), (B), and (C) are completely accurate.", "elimination": "Title-swap trap (President vs Prime Minister)! Portugal has a semi-presidential system with direct presidential elections—Antonio Jose Seguro won the <strong>Presidency</strong> on 8 Feb 2026 → (D)."}, {"id": 23, "type": "Statement-Based", "topic": "India–USA Trade & Tariff Statutes", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding US trade statutes invoked in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 20 February 2026, the US Supreme Court ruled that the International Emergency Economic Powers Act (IEEPA) does not empower the US President to levy tariffs.</li>\n            <li>Following the ruling, President Trump invoked Section 122 of the US Trade Act of 1974 to impose a 10% global tariff for 150 days, and announced on 21 February raising it to 15%.</li>\n            <li>Under Section 122 of the US Trade Act of 1974, tariffs remain permanently in force without any statutory day limit.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> US SC invalidated IEEPA tariffs (20 Feb 2026); Trump invoked Section 122 of the Trade Act of 1974 for a 150-day global tariff (10%, announced rise to 15%).<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2—Section 122 tariffs are explicitly time-bound to <strong>150 days</strong> (unless extended by Congress), not 'permanently without any limit'!", "elimination": "Internal contradiction + extreme phrasing! Statement 2 mentions 'for 150 days', while Statement 3 claims 'permanently without any statutory day limit'. Knocking out Statement 3 leaves only (B)."}, {"id": 24, "type": "Statement-Based", "topic": "Multilateral Environmental & Cultural Bodies (IBCA, Devnimori)", "difficulty": "Moderate", "stem": "<p>Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The International Big Cat Alliance (IBCA), which Malaysia completed steps to join in February 2026, is headquartered in India.</li>\n            <li>A <em>Thiruvalluvar Centre</em> is to be established at Universiti Malaya in Kuala Lumpur.</li>\n            <li>The Holy Devnimori Relics exhibited in Colombo in February 2026 come from a Buddhist archaeological site in Bihar's Nalanda district.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> IBCA is headquartered in India (Malaysia joined Feb 2026); Thiruvalluvar Centre at Universiti Malaya, Kuala Lumpur.<br><strong>Statement 3 is incorrect:</strong> State-swap trap! <strong>Devnimori</strong> is located near Shamlaji in <strong>Aravalli district, Gujarat</strong>—not Nalanda, Bihar!", "elimination": "Do not assume every Buddhist relic site is in Bihar! <strong>Devnimori</strong> is Gujarat's iconic Buddhist stupa site (Aravalli district). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 25, "type": "Pair-Based", "topic": "High-Yield International Revision (Test 14)", "difficulty": "Tough", "stem": "<p>Consider the following pairs from February 2026 World &amp; Foreign Policy Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Item / Treaty / Bloc</th><th>Key Figure / Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. New START Warhead Cap (expired 5 Feb 2026)</td><td>1,550 deployed strategic nuclear warheads each (USA &amp; Russia)</td></tr>\n                <tr><td>2. India–GCC Bilateral Trade (2024-25)</td><td>$178.56 billion (India's largest trading partner bloc)</td></tr>\n                <tr><td>3. India's Special Economic Package for Seychelles</td><td>$175 million</td></tr>\n                <tr><td>4. India–Brazil 5-year Bilateral Trade Target</td><td>$200 billion</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> New START capped deployed warheads at 1,550 per side.</li><li><strong>Pair 2 (Correct):</strong> India–GCC trade = $178.56 bn in 2024-25.</li><li><strong>Pair 3 (Correct):</strong> India's Special Economic Package to Seychelles = $175 million.</li><li><strong>Pair 4 (Incorrect):</strong> Zero-inflation trap! The India–Brazil 5-year trade target set during President Lula's visit is beyond <strong>$20 billion</strong>—not $200 billion ($200 billion by 2032 is the <em>India–UAE</em> trade target!).</li></ul>", "elimination": "Remember the clean comparison: India–UAE = <strong>$200 billion</strong> (by 2032); India–Brazil = <strong>$20 billion</strong> (in 5 years). Catching the extra zero in Pair 4 eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_14";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 14? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 14 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

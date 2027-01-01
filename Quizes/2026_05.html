@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 05 — Defence, Sci-Tech, Infra, UP &amp; Environment (Jan 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 05 / 50</span>
+        <span>Defence, Sci-Tech, Infra, UP &amp; Environment — January 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 05</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 05 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Defence, Sci-Tech, Infra, UP &amp; Environment — January 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 05</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Defence & Bihar Connect", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Indian Naval Sailing Vessel (INSV) Kaundinya</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is an Indian Navy stitched sailing ship built using an ancient Indian method where wooden planks are sewn together without nails.</li>\n            <li>Its maiden voyage took place from Porbandar (Gujarat) to Muscat (Oman) between 29 December 2025 and 14 January 2026, marking 70 years of India–Oman diplomatic relations.</li>\n            <li>Crew member Mahesh Kumar Yadav, who participated in this historic voyage, hails from Baligaon village in Bhojpur district of Bihar.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements are accurate (and Statement 3 is a high-yield Bihar/BPSC fact!):<br>1. INSV Kaundinya is a nail-free stitched wooden sailing vessel built using ancient Indian shipbuilding technique.<br>2. Maiden voyage: <strong>Porbandar (Gujarat) to Muscat (Oman)</strong>, 29 Dec 2025 – 14 Jan 2026, celebrating <strong>70 years of India–Oman diplomatic ties</strong>.<br>3. Crew member <strong>Mahesh Kumar Yadav</strong> belongs to Baligaon village, <strong>Bhojpur (Bihar)</strong>.", "elimination": "Verify the historical/geographic anchors: Porbandar–Muscat mirrors the ancient Arabian Sea maritime route (70 yrs India–Oman ties), and Kaundinya evokes ancient Indian seafaring. All three facts—including Bhojpur's Mahesh Kumar Yadav—are exact → (D)."}, {"id": 2, "type": "Statement-Based", "topic": "Defence Technology & Maritime Security", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding defence and maritime security developments in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 11 January 2026, DRDO successfully flight-tested the indigenous third-generation fire-and-forget Man Portable Anti-Tank Guided Missile (MPATGM) against a moving target at KK Ranges, Ahilya Nagar (Maharashtra).</li>\n            <li>The MPATGM has been developed by DRDO's Defence Research and Development Laboratory (DRDL), Hyderabad.</li>\n            <li>The Central Industrial Security Force (CISF) has been designated as the Recognised Security Organisation (RSO) under the International Ship and Port Facility Security (ISPS) Code to conduct seaport security assessments and prepare security plans.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are factually exact:<br>1. <strong>MPATGM:</strong> 3rd-gen fire-and-forget anti-tank missile successfully tested against a moving target on 11 Jan 2026 at KK Ranges, Ahilya Nagar (Maharashtra).<br>2. Developed by <strong>DRDL, Hyderabad</strong>.<br>3. <strong>CISF</strong> designated as <strong>RSO</strong> under the ISPS Code for seaport security assessments and plans.", "elimination": "Check institutional mandates: DRDL Hyderabad is DRDO's flagship missile lab (fits MPATGM) and CISF already guards major Indian ports (fits RSO under ISPS Code). All three statements hold completely true → <strong>All three</strong>."}, {"id": 3, "type": "Assertion-Reason", "topic": "Naval Exercises & Geopolitics", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the naval exercise <strong>'Will for Peace 2026'</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> India did not participate in the 'Will for Peace 2026' joint naval exercise of China, Russia, and Iran hosted by South Africa at Simon's Town in January 2026.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Although South Africa described it as a 'BRICS Plus' operation, India's Ministry of External Affairs clarified that it was a South African initiative rather than a regular BRICS activity, noting that India's regular naval exercise with Brazil and South Africa is IBSAMAR.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> India stayed away from <em>Will for Peace 2026</em> (China, Russia, Iran, hosted by South Africa at Simon's Town) precisely because MEA viewed it as a South African initiative rather than an institutional BRICS exercise—unlike <strong>IBSAMAR</strong> (India–Brazil–South Africa Maritime exercise).", "elimination": "Ask 'Why did India skip Will for Peace 2026 despite South Africa calling it BRICS Plus?' → Because MEA clarified it was a South African initiative, not a regular BRICS activity (Statement-II). Direct causal link → (A)."}, {"id": 4, "type": "Statement-Based", "topic": "Health & Drug Standards", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Indian Pharmacopoeia 2026</strong> released on 2 January 2026 by Union Health Minister J.P. Nadda, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is the 10th edition of India's official book of drug standards, published by the Indian Pharmacopoeia Commission (IPC).</li>\n            <li>With the addition of 121 new monographs, the total number of monographs has reached 3,340, including—for the first time—20 monographs on blood components used in transfusion.</li>\n            <li>In pharmacovigilance, India ranked 8th worldwide in contributions to the WHO's global database in 2025, jumping from 123rd during 2009–14.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements are directly verified from the release of <strong>Indian Pharmacopoeia 2026</strong> (2 Jan 2026, New Delhi):<br>1. <strong>10th edition</strong> by IPC.<br>2. <strong>121 new monographs</strong> (total <strong>3,340</strong>), including <strong>20 blood component monographs</strong> for the first time.<br>3. WHO pharmacovigilance database contributions: India rose from <strong>123rd (2009–14) to 8th (2025)</strong>.", "elimination": "All quantitative markers (10th edition, +121 → 3,340, first-ever 20 blood component monographs, 123rd → 8th in WHO pharmacovigilance) are accurate with zero contradictory claims → (D)."}, {"id": 5, "type": "Match the Following", "topic": "Science, AI & Nuclear Fusion", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Technology / Facility — January 2026)</strong> with <strong>List-II (Description / Milestone)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Technology / Facility)</th><th>List-II (Description / Milestone)</th></tr></thead>\n            <tbody>\n                <tr><td>A. ASC ARJUN</td><td>1. xAI chatbot first blocked by Indonesia (10 Jan) and Malaysia (11 Jan) over obscene deepfakes</td></tr>\n                <tr><td>B. Grok</td><td>2. Chinese fusion reactor at Hefei that ran stable plasma at 1.3–1.65× the Greenwald density limit</td></tr>\n                <tr><td>C. EAST Tokamak</td><td>3. Indigenous humanoid robot assisting RPF, deployed at Visakhapatnam Railway Station</td></tr>\n                <tr><td>D. Bio-Bitumen</td><td>4. Road binder made from rice straw/farm residue; India 1st country to produce commercially (CSIR)</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <em>ASC ARJUN</em> is an indigenous humanoid robot aiding RPF at Visakhapatnam Railway Station (first on Indian Railways).</li><li><strong>B–1:</strong> <em>Grok</em> (Elon Musk's xAI) was blocked first by Indonesia (10 Jan) and Malaysia (11 Jan 2026) over non-consensual obscene deepfakes of women and children.</li><li><strong>C–2:</strong> China's <em>EAST</em> (Experimental Advanced Superconducting Tokamak) at Hefei crossed 1.3–1.65× the Greenwald density limit (reported in <em>Science Advances</em>, 1 Jan 2026).</li><li><strong>D–4:</strong> CSIR transferred Bio-Bitumen technology to industry on 7 Jan 2026 (replaces 20–30% usual bitumen; trial on Jorabat–Shillong Expressway NH-40, Meghalaya).</li></ul>", "elimination": "Knowing <strong>B–1</strong> (Grok = xAI chatbot, eliminates B & C) and <strong>C–2</strong> (Tokamak = fusion reactor, eliminates D) immediately locks (A)."}, {"id": 6, "type": "Assertion-Reason", "topic": "Nuclear Fusion Physics", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the breakthrough achieved by China's <strong>EAST (Experimental Advanced Superconducting Tokamak)</strong> reactor reported on 1 January 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The EAST fusion reactor at Hefei successfully operated stable plasma at 1.3 to 1.65 times the Greenwald density limit, as reported in the journal <em>Science Advances</em>.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The Greenwald density limit refers to the plasma density threshold beyond which plasma ordinarily collapses inside a tokamak reactor.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both statements are correct, and Statement-II explains the scientific significance of Statement-I.</strong> Because the Greenwald density limit is the theoretical/empirical plasma density ceiling beyond which plasma normally collapses, sustaining stable plasma at 1.3–1.65× that limit is why EAST's result is a major fusion milestone.", "elimination": "Verify the definition of Greenwald density limit (plasma collapse threshold) and EAST's 1.3–1.65× breakthrough. Statement-II directly explains what makes Statement-I extraordinary → (A)."}, {"id": 7, "type": "Statement-Based", "topic": "India's Firsts & Green Infrastructure", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding India's firsts in transport and sustainable technology announced in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>India's first Vande Bharat Sleeper Train, designed for overnight journeys with a design speed of up to 180 kmph, was flagged off by PM Modi at Malda Town railway station (West Bengal) on 17 January 2026.</li>\n            <li>India became the first country in the world to commercially produce Bio-Bitumen from farm residue such as rice straw, following CSIR's technology transfer on 7 January 2026.</li>\n            <li>Bio-Bitumen can replace 20–30% of conventional bitumen, and its trial stretch was laid on the Bengaluru–Kadapa–Vijayawada Economic Corridor (NH-544G).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> First Vande Bharat Sleeper Train (design speed up to 180 kmph) flagged off at Malda Town (West Bengal) on 17 Jan 2026.<br><strong>Statement 2 is correct:</strong> India became the first country to commercially produce Bio-Bitumen from farm residue (CSIR tech transfer, 7 Jan 2026).<br><strong>Statement 3 is incorrect:</strong> While Bio-Bitumen replaces 20–30% of conventional bitumen, its trial stretch was laid on the <strong>Jorabat–Shillong Expressway (NH-40), Meghalaya</strong>—not NH-544G (which was in news for NHAI's 4 Guinness World Records).", "elimination": "Highway-swap trap! NH-544G (Bengaluru–Kadapa–Vijayawada) is famous for NHAI's 4 Guinness World Records, whereas Bio-Bitumen's trial stretch is on <strong>NH-40 (Jorabat–Shillong Expressway, Meghalaya)</strong>. Eliminating Statement 3 removes (C) and (D)."}, {"id": 8, "type": "Statement-Based", "topic": "Science & Health Infrastructure", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding high-security scientific and health facilities launched in India in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The foundation stone of India's second Biosafety Level-4 (BSL-4) Bio-Containment Facility—and the first built by a State government—was laid at the Gujarat Biotechnology Research Centre, Gandhinagar on 13 January 2026.</li>\n            <li>India's first BSL-4 laboratory is located at the National Institute of Virology (NIV), Pune.</li>\n            <li>The National Environmental Standard Laboratory (NESL), opened on 5 January 2026 at CSIR–National Physical Laboratory (NPL), New Delhi to test and certify air pollution monitors under Indian weather conditions, is the world's second national laboratory of its kind.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three scientific milestones are accurate:<br>1. <strong>BSL-4 Gandhinagar (13 Jan 2026, Amit Shah):</strong> India's 2nd BSL-4 lab and <strong>1st built by a State government</strong>.<br>2. <strong>1st BSL-4 lab:</strong> NIV, Pune.<br>3. <strong>NESL (5 Jan 2026, CSIR–NPL New Delhi):</strong> Certifies air pollution monitoring instruments for Indian weather; <strong>world's 2nd</strong> national lab of this kind.", "elimination": "Verify the subtle distinction in Statement 1: '2nd in India, 1st by a State government' (since NIV Pune is a central ICMR institute). All three details are crisp and exact → <strong>All three</strong>."}, {"id": 9, "type": "Match the Following", "topic": "Blue Economy, Health & Ports", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Initiative / Facility — January 2026)</strong> with <strong>List-II (Location / State / UT)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Initiative / Facility)</th><th>List-II (Location / State / UT)</th></tr></thead>\n            <tbody>\n                <tr><td>A. First State to open Menopause Clinics in govt. hospitals &amp; urban health centres</td><td>1. Kandukur Mandal, Ranga Reddy district (Telangana)</td></tr>\n                <tr><td>B. Smart Green Aquaculture Farm (Rainbow Trout via RAS in tropical climate)</td><td>2. North Bay, Sri Vijaya Puram (Andaman &amp; Nicobar Islands)</td></tr>\n                <tr><td>C. India's first open-sea marine fish &amp; seaweed cage farming pilot (NIOT)</td><td>3. Thiruvananthapuram (Keralam)</td></tr>\n                <tr><td>D. Vizhinjam International Seaport (deep-water transshipment port; 2 km berth)</td><td>4. Maharashtra</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-1, C-2, D-3", "A-4, B-2, C-1, D-3", "A-1, B-4, C-2, D-3", "A-4, B-1, C-3, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> Maharashtra became the first State to launch menopause clinics in government hospitals and urban health centres.</li><li><strong>B–1:</strong> Smart Green Aquaculture Farm &amp; Research Institute (raising cold-water Rainbow Trout via RAS in tropical climate) inaugurated at Kandukur Mandal, Ranga Reddy (Telangana) on 5 Jan 2026 by Union Minister Rajiv Ranjan Singh (Lalan Singh).</li><li><strong>C–2:</strong> India's first open-sea marine fish &amp; seaweed farming pilot launched 18 Jan 2026 at North Bay, Sri Vijaya Puram (Andaman &amp; Nicobar Islands) by NIOT.</li><li><strong>D–3:</strong> Vizhinjam International Seaport (Thiruvananthapuram, Keralam); Phases II–IV inaugurated 24 Jan 2026 by Sarbananda Sonowal, extending container berth to 2 km (longest in India).</li></ul>", "elimination": "Knowing <strong>D–3</strong> (Vizhinjam → Thiruvananthapuram, Keralam, eliminates D) and <strong>C–2</strong> (open-sea marine cages → Andaman & Nicobar Islands, eliminates B) plus <strong>A–4</strong> (Maharashtra menopause clinics, eliminates C) gives (A) immediately."}, {"id": 10, "type": "Statement-Based", "topic": "Aquaculture & Marine Tech", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two fisheries/aquaculture initiatives launched in India in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The Smart Green Aquaculture Farm and Research Institute in Telangana is India's first commercial-scale farm raising cold-water Rainbow Trout in a tropical climate using a Recirculating Aquaculture System (RAS).</li>\n            <li>The Smart Green Aquaculture Farm was inaugurated on 5 January 2026 by Union Minister Rajiv Ranjan Singh (Lalan Singh).</li>\n            <li>India's first open-sea marine fish farming pilot at North Bay, Sri Vijaya Puram (Andaman &amp; Nicobar Islands) is operated by the Central Marine Fisheries Research Institute (CMFRI).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> The commercial Rainbow Trout RAS farm in Ranga Reddy district (Telangana) was inaugurated on 5 Jan 2026 by Union Fisheries Minister Rajiv Ranjan Singh (Lalan Singh).<br><strong>Statement 3 is incorrect:</strong> The open-sea marine cage pilot at North Bay, Sri Vijaya Puram (launched 18 Jan 2026) is run by the <strong>National Institute of Ocean Technology (NIOT)</strong> together with the Andaman &amp; Nicobar administration—not CMFRI.", "elimination": "Institute swap (NIOT vs CMFRI)! Because open-sea offshore cage engineering is led by the Ministry of Earth Sciences' ocean-tech wing (<strong>NIOT</strong>), Statement 3 is incorrect, eliminating (C) and (D)."}, {"id": 11, "type": "Statement-Based", "topic": "National Highways & Records", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Bengaluru–Kadapa–Vijayawada Economic Corridor (NH-544G)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The National Highways Authority of India (NHAI) set 4 Guinness World Records in road laying on this under-construction 6-lane highway on 6 and 11 January 2026.</li>\n            <li>NHAI achieved the longest continuous paving of 156 lane km (a 3-lane stretch 52 km long), surpassing the earlier world record of 84.4 lane km.</li>\n            <li>The first two records were set near Puttaparthi in Andhra Pradesh.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements are factually exact:<br>1. 4 Guinness World Records by NHAI on 6 &amp; 11 Jan 2026 on the 6-lane NH-544G.<br>2. Longest continuous paving: <strong>156 lane km</strong> (3 lanes × 52 km), beating the previous 84.4 lane km record.<br>3. First two records achieved near <strong>Puttaparthi (Andhra Pradesh)</strong>.", "elimination": "Check the arithmetic in Statement 2: 3 lanes × 52 km = <strong>156 lane km</strong>—mathematically exact! Combined with Puttaparthi (AP, right along the Bengaluru–Kadapa corridor), all three statements are verified → (D)."}, {"id": 12, "type": "Statement-Based", "topic": "Northeast Infrastructure & Polity", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding major infrastructure and administrative developments in <strong>Assam</strong> in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The 86 km Kaziranga Elevated Corridor involves 4-laning of the Kaliabor–Numaligarh section of NH-715, of which 35 km is an elevated wildlife corridor allowing rhinos, elephants, and tigers to cross underneath.</li>\n            <li>Prime Minister Narendra Modi performed the Bhoomi Pujan of the Kaziranga Elevated Corridor at Kaliabor on 18 January 2026.</li>\n            <li>Silchar is being developed as the second capital of Assam, where the foundation stone of a new Assam Legislative Assembly building was laid on 30 January 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> The 86 km Kaliabor–Numaligarh (NH-715) project includes a 35 km elevated wildlife corridor for Kaziranga wildlife; Bhoomi Pujan was performed by PM Modi at Kaliabor on 18 Jan 2026.<br><strong>Statement 3 is incorrect:</strong> <strong>Dibrugarh</strong> (not Silchar) is being developed as the second capital of Assam, where the foundation stone of the new Legislative Assembly building was laid on 30 Jan 2026.", "elimination": "City-swap trap within Assam (Dibrugarh vs Silchar)! Catching that Upper Assam's <strong>Dibrugarh</strong>—not Barak Valley's Silchar—is Assam's second capital eliminates Statement 3, knocking out (C) and (D)."}, {"id": 13, "type": "Match the Following", "topic": "Neighbouring State: Uttar Pradesh", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Uttar Pradesh Initiative — January 2026)</strong> with <strong>List-II (Key Feature / Location)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (UP Initiative)</th><th>List-II (Feature / Location)</th></tr></thead>\n            <tbody>\n                <tr><td>A. One District One Cuisine (ODOC)</td><td>1. ₹2,000 crore state AI mission announced at Lucknow (12 Jan 2026)</td></tr>\n                <tr><td>B. UP AI Mission</td><td>2. India's first AI clinic in a government hospital, launched at GIMS Greater Noida (2 Jan 2026)</td></tr>\n                <tr><td>C. AI Clinic at GIMS</td><td>3. Branding one traditional dish per district, launched on UP Day (24 Jan 2026) at Lucknow</td></tr>\n                <tr><td>D. India's first AI-enabled State University pilot</td><td>4. Chaudhary Charan Singh University (CCSU), Meerut (with MSDE &amp; Google Cloud, 28 Jan 2026)</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <em>One District One Cuisine (ODOC)</em> launched on UP Day (24 Jan 2026) at Lucknow to brand one traditional dish per district.</li><li><strong>B–1:</strong> <em>UP AI Mission</em> (~₹2,000 cr budget) announced on 12 Jan 2026 at the UP Regional AI Impact Conference, Lucknow.</li><li><strong>C–2:</strong> India's 1st AI clinic in a government hospital opened at GIMS, Greater Noida (2 Jan 2026).</li><li><strong>D–4:</strong> CCSU, Meerut named India's 1st AI-enabled State University pilot (28 Jan 2026; partners: MSDE &amp; Google Cloud).</li></ul>", "elimination": "Direct keyword matches: <em>Cuisine</em> → dish (A–3, eliminates C), <em>GIMS</em> → Greater Noida hospital (C–2, eliminates B & D). That isolates (A) immediately."}, {"id": 14, "type": "Statement-Based", "topic": "Environment: Project Dolphin", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Second All-India Dolphin Estimation (Project Dolphin)</strong> launched in January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The estimation began on 17 January 2026 from Bijnor (Uttar Pradesh) and is coordinated by the Wildlife Institute of India (WII), Dehradun.</li>\n            <li>In addition to the Ganges River Dolphin and Indus River Dolphin, the Irrawaddy Dolphin (found in the Sundarbans and Odisha) has been newly added in this round.</li>\n            <li>In the first dolphin estimation (2021–23), Bihar recorded the highest number of dolphins among Indian states, followed by Uttar Pradesh, West Bengal, and Assam.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> The 2nd estimation began on 17 Jan 2026 from Bijnor (UP), coordinated by WII, Dehradun.<br><strong>Statement 2 is correct:</strong> Species covered: Ganges River Dolphin, Indus River Dolphin, and newly added <strong>Irrawaddy Dolphin</strong> (Sundarbans &amp; Odisha).<br><strong>Statement 3 is incorrect:</strong> The exact top-4 order in the first estimation (2021–23) was <strong>Uttar Pradesh &gt; Bihar &gt; West Bengal &gt; Assam</strong> (Bihar was 2nd, after UP!).", "elimination": "Top-2 rank swap (UP vs Bihar) is a HUGE BPSC trap! Even though Vikramshila Gangetic Dolphin Sanctuary is in Bihar, <strong>Uttar Pradesh ranked #1</strong> in the 2021–23 census, with <strong>Bihar #2</strong>. Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 15, "type": "Statement-Based", "topic": "Wildlife Conservation & UNESCO", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding wildlife conservation and heritage nominations in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The <em>Indian Skimmer Conservation Project</em>, to protect the rare river bird along the Ganga, is run by the Bombay Natural History Society (BNHS) under the Namami Gange Mission and was launched on 13 January 2026 at WII, Dehradun.</li>\n            <li><em>Jingkieng Jri</em> (Living Root Bridges), crafted by joining the roots of rubber trees in the Khasi and Jaintia Hills of Meghalaya, were formally nominated by India for the UNESCO World Heritage List in January 2026.</li>\n            <li><em>Bagurumba</em> is a traditional folk dance of the Mizo community of Mizoram, performed by over 10,000 artists at Guwahati on 17 January 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statement 1 is correct:</strong> BNHS runs the Indian Skimmer Conservation Project under Namami Gange (launched 13 Jan 2026 at WII, Dehradun).<br><strong>Statement 2 is correct:</strong> <em>Jingkieng Jri</em> (Living Root Bridges, Khasi &amp; Jaintia Hills, Meghalaya) were formally nominated by India for UNESCO World Heritage List in Jan 2026.<br><strong>Statement 3 is incorrect:</strong> <em>Bagurumba</em> is a folk dance of the <strong>Bodo community of Assam</strong> (not the Mizo community of Mizoram); <em>Bagurumba Dwhou 2026</em> was performed at Sarusajai Stadium, Guwahati on 17 Jan 2026.", "elimination": "<em>Bagurumba</em> is one of Assam's most iconic <strong>Bodo</strong> dances (and the venue Guwahati itself reinforces Assam!). Eliminating Statement 3 immediately knocks out (B), (C), and (D)!"}, {"id": 16, "type": "Statement-Based", "topic": "Ancient Heritage & Buddhism", "difficulty": "Tough", "stem": "<p>With reference to the international exposition of the <strong>Piprahwa relics of the Buddha</strong> titled <em>'The Light and the Lotus: Relics of the Awakened One'</em>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was inaugurated by Prime Minister Modi at the Rai Pithora Cultural Complex, New Delhi on 3 January 2026, featuring relics returned to India after more than a century abroad.</li>\n            <li>The Piprahwa relics were originally excavated in 1898 at Piprahwa in Siddharthnagar district of Uttar Pradesh.</li>\n            <li>The Piprahwa archaeological site is associated with ancient Sarnath, where the Buddha delivered his first sermon.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> The exposition <em>'The Light and the Lotus: Relics of the Awakened One'</em> opened at Rai Pithora Cultural Complex, New Delhi on 3 Jan 2026; the relics were discovered at Piprahwa (Siddharthnagar, UP) in 1898.<br><strong>Statement 3 is incorrect:</strong> Piprahwa is linked with ancient <strong>Kapilavastu</strong> (where the Buddha spent his early life), <em>not</em> Sarnath (which is near Varanasi).", "elimination": "Ancient History static knowledge solves this instantly! Siddharthnagar borders Nepal/Lumbini and corresponds to ancient <strong>Kapilavastu</strong> (Shakya capital), whereas Sarnath is near Varanasi. Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 17, "type": "Pair-Based", "topic": "Places, Events & Dignitaries", "difficulty": "Tough", "stem": "<p>Consider the following pairs from January 2026 Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Event / Milestone</th><th>Associated Person / Details</th></tr></thead>\n            <tbody>\n                <tr><td>1. Commemorative coin on 146th Jayanti of Sri Ramana Maharshi (22 Jan 2026)</td><td>Released by Vice-President C.P. Radhakrishnan in New Delhi</td></tr>\n                <tr><td>2. Foundation stone of BSL-4 facility, Gandhinagar (13 Jan 2026)</td><td>Laid by Home Minister Amit Shah</td></tr>\n                <tr><td>3. Phases II, III &amp; IV of Vizhinjam International Seaport (24 Jan 2026)</td><td>Inaugurated by Union Minister Sarbananda Sonowal</td></tr>\n                <tr><td>4. First AI-enabled State University pilot (CCSU, Meerut)</td><td>Partnered with Ministry of Electronics &amp; IT (MeitY) and Microsoft</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Vice-President C.P. Radhakrishnan released the commemorative coin on the 146th Jayanti of Sri Ramana Maharshi on 22 Jan 2026.</li><li><strong>Pair 2 (Correct):</strong> Home Minister Amit Shah laid the foundation stone of Gujarat's BSL-4 facility at Gandhinagar on 13 Jan 2026.</li><li><strong>Pair 3 (Correct):</strong> Union Ports Minister Sarbananda Sonowal inaugurated Phases II–IV of Vizhinjam Seaport on 24 Jan 2026.</li><li><strong>Pair 4 (Incorrect):</strong> CCSU Meerut's AI-enabled State University pilot is partnered with the <strong>Ministry of Skill Development and Entrepreneurship (MSDE)</strong> and <strong>Google Cloud</strong>—not MeitY and Microsoft.</li></ul>", "elimination": "Tech-partner & ministry swap in Pair 4 (MSDE + Google Cloud swapped to MeitY + Microsoft)! Eliminating Pair 4 rules out 'All four pairs', leaving <strong>Only three pairs</strong>."}, {"id": 18, "type": "Analytical", "topic": "Ports & Maritime Infrastructure", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Vizhinjam International Seaport</strong> (in news on 24 January 2026), which of the following statements is <strong>NOT</strong> correct?</p>", "options": ["It is India's first deep-water container transshipment port, located at Thiruvananthapuram (Keralam).", "Construction of Phases II, III, and IV was inaugurated on 24 January 2026.", "Upon expansion, its container berth will extend to 2 km, becoming the longest container berth in India.", "It is primarily designed as an inland dry port handling riverine barges along the Ganga."], "answer": 3, "explanation": "<strong>Option (D) is NOT correct:</strong> Vizhinjam is a coastal <strong>deep-water container transshipment seaport</strong> (where cargo transfers between ocean-going vessels) at Thiruvananthapuram, Keralam—not an inland dry port on the Ganga.", "elimination": "Options (A) and (D) are polar opposites (deep-water maritime transshipment port in Keralam vs inland riverine dry port on the Ganga). Knowing Vizhinjam is Keralam's flagship coastal port immediately singles out (D)."}, {"id": 19, "type": "Statement-Based", "topic": "AI Governance & Tech Regulation", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding AI developments in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Indonesia (10 January 2026) and Malaysia (11 January 2026) became the first two countries in the world to block Elon Musk's xAI chatbot <em>Grok</em> over its misuse to generate non-consensual obscene deepfakes of women and children.</li>\n            <li>Uttar Pradesh announced its own <em>UP AI Mission</em> with a budget of about ₹2,000 crore on 12 January 2026 at Lucknow.</li>\n            <li><em>ASC ARJUN</em>, deployed at Visakhapatnam Railway Station, is an AI-driven aerial drone developed for patrolling border tunnels.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Indonesia and Malaysia blocked Grok (10 &amp; 11 Jan 2026); UP announced its ~₹2,000 cr UP AI Mission on 12 Jan 2026.<br><strong>Statement 3 is incorrect:</strong> <em>ASC ARJUN</em> is an indigenous <strong>humanoid robot</strong> (not an aerial drone) assisting the <strong>Railway Protection Force (RPF)</strong> in passenger safety at Visakhapatnam Railway Station.", "elimination": "Notice the glaring venue–function clash in Statement 3: why would an 'aerial drone for border tunnels' be deployed at a coastal city's <strong>Railway Station (Visakhapatnam)</strong>? Catching that ASC ARJUN is an RPF humanoid robot eliminates (C) and (D)."}, {"id": 20, "type": "Assertion-Reason", "topic": "Wildlife & Linear Infrastructure", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Kaziranga Elevated Corridor</strong> project on NH-715:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Out of the 86 km 4-laning project along the Kaliabor–Numaligarh stretch of NH-715 in Assam, 35 km is being constructed as an elevated wildlife corridor.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The elevated design enables rhinos, elephants, and tigers of Kaziranga National Park to safely pass underneath the highway without road-kill risks.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II directly explains Statement-I.</strong> Elevating 35 km of the 86 km highway specifically provides unobstructed underpasses for Kaziranga's flagship fauna (one-horned rhinos, elephants, and tigers), especially during seasonal Brahmaputra floods.", "elimination": "Direct design-to-purpose explanation: why build a 35 km elevated stretch on NH-715? To let rhinos, elephants, and tigers cross safely beneath the road (Statement-II) → (A)."}, {"id": 21, "type": "Analytical", "topic": "Environment & River Ecology", "difficulty": "Tough", "stem": "<p>Which of the following dolphin species are covered under the <strong>Second All-India Dolphin Estimation (Project Dolphin)</strong> that commenced on 17 January 2026?</p>\n        <ol class=\"stmt-list\">\n            <li>Ganges River Dolphin</li>\n            <li>Indus River Dolphin</li>\n            <li>Irrawaddy Dolphin</li>\n            <li>Amazon River Dolphin</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 and 2 only", "1, 2 and 3 only", "1 and 3 only", "1, 2, 3 and 4"], "answer": 1, "explanation": "The Second All-India Dolphin Estimation covers <strong>three</strong> species found in Indian river and estuarine waters: the <strong>Ganges River Dolphin</strong>, the <strong>Indus River Dolphin</strong>, and—newly added in this second round—the <strong>Irrawaddy Dolphin</strong> (Sundarbans and Odisha). The Amazon River Dolphin is native to South America, not India.", "elimination": "Eliminating the obviously non-Indian Amazon River Dolphin (4) rules out (D). Knowing that the <strong>Irrawaddy Dolphin</strong> was the headline addition in the 2nd round eliminates (A), and knowing India also hosts Indus River Dolphins (in the Beas) locks (B)."}, {"id": 22, "type": "Pair-Based", "topic": "India's Firsts (January 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of 'India's First' milestones reported in January 2026:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Milestone</th><th>Associated Location / Entity</th></tr></thead>\n            <tbody>\n                <tr><td>1. First Vande Bharat Sleeper Train flag-off</td><td>Malda Town railway station (West Bengal)</td></tr>\n                <tr><td>2. First AI clinic in a government hospital</td><td>GIMS, Greater Noida (Uttar Pradesh)</td></tr>\n                <tr><td>3. First commercial Bio-Bitumen trial stretch</td><td>Jorabat–Shillong Expressway (NH-40), Meghalaya</td></tr>\n                <tr><td>4. First BSL-4 Bio-Containment Facility in India</td><td>Gujarat Biotechnology Research Centre, Gandhinagar</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> First Vande Bharat Sleeper flagged off at Malda Town (WB) on 17 Jan 2026.</li><li><strong>Pair 2 (Correct):</strong> First govt-hospital AI clinic launched at GIMS, Greater Noida on 2 Jan 2026.</li><li><strong>Pair 3 (Correct):</strong> Bio-Bitumen trial stretch laid on Jorabat–Shillong Expressway (NH-40), Meghalaya.</li><li><strong>Pair 4 (Incorrect):</strong> Gandhinagar is India's <strong>second</strong> BSL-4 facility (after NIV, Pune)—it is only the first built by a <em>State government</em>!</li></ul>", "elimination": "Classic qualifier omission trap in Pair 4! Dropping 'by a State government' turns a true statement into a false one because <strong>NIV Pune</strong> is India's first BSL-4 lab. Thus exactly <strong>Only three pairs</strong> are correct."}, {"id": 23, "type": "Statement-Based", "topic": "Culture & Heritage of Northeast", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Northeast India's cultural heritage in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Jingkieng Jri</em> (Living Root Bridges) are constructed by weaving and guiding the aerial roots of rubber trees in the Khasi and Jaintia Hills of Meghalaya.</li>\n            <li>During <em>Bagurumba Dwhou 2026</em> at Sarusajai Stadium, Guwahati (17 January 2026), over 10,000 Bodo artists performed the Bagurumba folk dance together before PM Modi.</li>\n            <li><em>Jingkieng Jri</em> has already been inscribed on the UNESCO World Heritage List in January 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statements 1 and 2 are correct:</strong> <em>Jingkieng Jri</em> are living root bridges of rubber trees in Meghalaya's Khasi and Jaintia Hills; over 10,000 Bodo artists performed Bagurumba at Sarusajai Stadium, Guwahati on 17 Jan 2026.<br><strong>Statement 3 is incorrect:</strong> In January 2026, India formally <strong>nominated</strong> <em>Jingkieng Jri</em> for the UNESCO World Heritage List—it has <em>not yet been inscribed</em>.", "elimination": "Process-stage swap ('nominated' vs 'inscribed') is a favourite UPSC Art & Culture trap! Nomination is the submission step, whereas inscription happens after UNESCO World Heritage Committee evaluation. Eliminating Statement 3 knocks out (B), (C), and (D)!"}, {"id": 24, "type": "Statement-Based", "topic": "Defence & Science Agencies", "difficulty": "Moderate", "stem": "<p>Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The National Environmental Standard Laboratory (NESL) at CSIR–NPL, New Delhi certifies air pollution monitoring instruments under Indian meteorological conditions.</li>\n            <li>The Indian Skimmer Conservation Project along the Ganga is implemented by the Bombay Natural History Society (BNHS) under the Namami Gange Mission.</li>\n            <li>IBSAMAR is India's regular trilateral naval exercise with Indonesia and South Africa.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NESL at CSIR–NPL certifies air pollution monitors under Indian weather; BNHS runs the Indian Skimmer project under Namami Gange.<br><strong>Statement 3 is incorrect:</strong> <strong>IBSAMAR</strong> stands for <strong>India, Brazil, and South Africa Maritime</strong> exercise—<em>not</em> Indonesia!", "elimination": "Decode the acronym <strong>I-B-S-A-MAR</strong>: <strong>I</strong>ndia–<strong>B</strong>razil–<strong>S</strong>outh <strong>A</strong>frica! Notice there is a 'B' for Brazil and no Indonesia. Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Cross-Topic Revision (Test 05)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Item / Place in January 2026 News)</strong> with <strong>List-II (Exact Significance)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Item / Place)</th><th>List-II (Significance)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Piprahwa (Siddharthnagar, UP)</td><td>1. Starting point of the 2nd All-India Dolphin Estimation (17 Jan 2026)</td></tr>\n                <tr><td>B. Bijnor (Uttar Pradesh)</td><td>2. Linked with ancient Kapilavastu; site where Buddha gem relics were found in 1898</td></tr>\n                <tr><td>C. KK Ranges, Ahilya Nagar (Maharashtra)</td><td>3. Second capital of Assam; foundation stone of new Assembly building laid 30 Jan 2026</td></tr>\n                <tr><td>D. Dibrugarh (Assam)</td><td>4. Site of DRDO's moving-target flight test of MPATGM (11 Jan 2026)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-2, B-4, C-1, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Piprahwa (Siddharthnagar, UP) is linked with ancient Kapilavastu, where the Buddha's relics were discovered in 1898.</li><li><strong>B–1:</strong> Bijnor (UP) was the launch point for the 2nd All-India Dolphin Estimation on 17 Jan 2026.</li><li><strong>C–4:</strong> KK Ranges, Ahilya Nagar (Maharashtra) hosted DRDO's moving-target MPATGM test on 11 Jan 2026.</li><li><strong>D–3:</strong> Dibrugarh is being developed as Assam's second capital (Assembly foundation stone laid 30 Jan 2026).</li></ul>", "elimination": "State-level anchors solve this effortlessly: <em>Assam</em> → Dibrugarh (D–3, eliminates D), <em>Piprahwa</em> → Kapilavastu relics (A–2, eliminates C), and <em>Ranges</em> = firing range → missile test (C–4, eliminates B). Only (A) remains!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_05";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 05? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 05 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

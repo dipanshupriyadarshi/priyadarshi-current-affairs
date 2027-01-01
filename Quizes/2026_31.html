@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 31 — KITG 2026, Obituaries, Books, Candidates Chess, April Days, Wisden &amp; Records (Apr 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 31 / 50</span>
+        <span>KITG 2026, Obituaries, Books, Candidates Chess, April Days, Wisden &amp; Records — April 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 31</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 31 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">KITG 2026, Obituaries, Books, Candidates Chess, April Days, Wisden &amp; Records — April 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 31</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Sports First: 1st Khelo India Tribal Games (KITG) 2026", "difficulty": "Tough", "stem": "<p>With reference to the <strong>1st Khelo India Tribal Games (KITG) 2026</strong>—India's first national platform dedicated to tribal sporting talent—consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Held from 25 March to 3 April 2026 across Raipur, Jagdalpur, and Sarguja in Chhattisgarh, it featured 9 sports (7 medal sports and 2 demonstration sports: mallakhamb and kabaddi).</li>\n            <li>On the medal table by gold medals, Karnataka finished 1st, followed by Odisha (2nd) and Jharkhand (3rd).</li>\n            <li>Chhattisgarh finished 1st in the gold medal table ahead of Karnataka.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> 1st KITG held in Chhattisgarh (Raipur, Jagdalpur, Sarguja; 7 medal + 2 demo sports: mallakhamb &amp; kabaddi); medal table by gold = <strong>Karnataka &gt; Odisha &gt; Jharkhand</strong>.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2—host Chhattisgarh did NOT top the medal table; <strong>Karnataka</strong> did!", "elimination": "Statements 2 and 3 directly clash on the #1 team (Karnataka vs Chhattisgarh)! Knowing Karnataka topped the inaugural KITG gold table locks (B)."}, {"id": 2, "type": "Match the Following", "topic": "Notable Obituaries (March–April 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Eminent Personality who passed away in March/April 2026)</strong> with <strong>List-II (Historic Distinction / Legacy)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Personality)</th><th>List-II (Distinction / Legacy)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Acharya Chandanaji (Tai Maa; died 22 Apr)</td><td>1. Dadasaheb Phalke (2000), Padma Vibhushan (2008), 1st Indian singer nominated for a Grammy (1997)</td></tr>\n                <tr><td>B. Chandrikapersad Santokhi (died Mar 2026)</td><td>2. Founder of Veerayatan (Rajgir, Nalanda); first woman Jain Acharya; Padma Shri awardee</td></tr>\n                <tr><td>C. Nadendla Bhaskara Rao (died 22 Apr)</td><td>3. Former President of Suriname (Indian diaspora leader who took oath of office in Sanskrit)</td></tr>\n                <tr><td>D. Asha Bhosle (died 12 Apr, aged 92)</td><td>4. Co-founder of TDP; 31-day CM of undivided AP (1984) whose revolt paved the way for 52nd CAA (1985)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-3, C-4, D-1", "A-2, B-4, C-3, D-1", "A-3, B-2, C-4, D-1", "A-2, B-3, C-1, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Acharya Chandanaji (Tai Maa) founded Veerayatan at Rajgir (Nalanda), was the 1st woman Jain Acharya, and received Padma Shri.</li><li><strong>B–3:</strong> Former Suriname President Chandrikapersad Santokhi famously took his oath in Sanskrit.</li><li><strong>C–4:</strong> Nadendla Bhaskara Rao (31-day CM of AP in 1984 after ousting NTR) triggered the political crisis leading to the 52nd Amendment (Anti-Defection Law, 1985).</li><li><strong>D–1:</strong> Legendary playback singer Asha Bhosle (born 8 Sep 1933, Sangli; Guinness most recorded artist 2011; Dadasaheb Phalke 2000; Padma Vibhushan 2008).</li></ul>", "elimination": "Asha Bhosle → Grammy/Dadasaheb Phalke (D–1, eliminates D), Acharya Chandanaji → 1st woman Jain Acharya / Rajgir (A–2, eliminates C), Santokhi → Suriname (B–3, eliminates B) → locks (A)!"}, {"id": 3, "type": "Assertion-Reason", "topic": "Polity History Connect: Nadendla Bhaskara Rao & Anti-Defection Law (1985)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding former Andhra Pradesh Chief Minister <strong>Nadendla Bhaskara Rao</strong> (who passed away on 22 April 2026):</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Nadendla Bhaskara Rao's 1984 party revolt—during which he briefly unseated N.T. Rama Rao to serve a 31-day tenure (the shortest in undivided Andhra Pradesh's history)—helped catalyse the enactment of India's Anti-Defection Law.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The Anti-Defection Law was inserted into the Constitution as the Tenth Schedule through the 52nd Constitutional Amendment Act, 1985 to curb legislators switching parties.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> The dramatic August 1984 MLAs' defection crisis in Andhra Pradesh underscored the urgency of banning horse-trading, directly paving the way for the 52nd Constitutional Amendment Act, 1985 (Tenth Schedule).", "elimination": "Both historical and constitutional facts are textbook Indian Polity (52nd CAA 1985 = Tenth Schedule Anti-Defection Law) and directly link together → (A)."}, {"id": 4, "type": "Statement-Based", "topic": "BPSC Special: Books, Obituaries & Veer Kunwar Singh Vijay Diwas", "difficulty": "Moderate", "stem": "<p>Consider the following Bihar-relevant facts from April 2026 Current Affairs:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Aseem</em> is the autobiography of Bihar's former DGP Abhayanand (associated with Super 30 coaching), released at Kitab Utsav in Patna.</li>\n            <li><em>Acharya Chandanaji (Tai Maa)</em>, the first woman Jain Acharya who passed away on 22 April 2026, founded Veerayatan at Rajgir (Nalanda).</li>\n            <li><em>Veer Kunwar Singh Vijay Diwas</em> (23 April; state function at Veer Kunwar Singh Azadi Park, Patna) commemorates his final victory over East India Company troops near Jagdishpur (Bhojpur) on 23 April 1858.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three BPSC-gold facts are 100% accurate:<br>1. <strong><em>Aseem</em>:</strong> Autobiography of former Bihar DGP <strong>Abhayanand</strong> (Super 30 co-founder).<br>2. <strong>Acharya Chandanaji:</strong> Founder of Veerayatan, Rajgir (Nalanda).<br>3. <strong>Veer Kunwar Singh Vijay Diwas:</strong> <strong>23 April</strong> (marking his 23 April 1858 victory near Jagdishpur, Bhojpur).", "elimination": "Every BPSC aspirant knows Veer Kunwar Singh's Jagdishpur victory (23 April 1858), Veerayatan in Rajgir, and ex-DGP Abhayanand's Super 30 legacy → <strong>All three</strong>."}, {"id": 5, "type": "Match the Following", "topic": "Summits, Conferences & Defence Seminars (March–April 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Summit / Conference — March/April 2026)</strong> with <strong>List-II (Venue &amp; Key Detail)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Summit / Conference)</th><th>List-II (Venue &amp; Key Detail)</th></tr></thead>\n            <tbody>\n                <tr><td>A. 14th Ministerial Conference (MC-14) of WTO (ended 30 Mar)</td><td>1. Bishkek, Kyrgyzstan — India represented by Defence Minister Rajnath Singh (28 Apr)</td></tr>\n                <tr><td>B. SCO Defence Ministers' Meeting</td><td>2. Panaji, Goa (9–10 Apr) — Zone VII covers legislatures of Goa, Gujarat &amp; Maharashtra</td></tr>\n                <tr><td>C. 1st Conference of Zone VII of CPA India Region</td><td>3. Bengaluru (9–10 Apr) — tri-service HQ IDS seminar on Multi-Domain Operations (MDO)</td></tr>\n                <tr><td>D. Ran Samwad 2026 (2nd edition)</td><td>4. Yaounde, Cameroon — Indian delegation led by Piyush Goyal</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-1, C-2, D-3", "A-4, B-2, C-1, D-3", "A-1, B-4, C-2, D-3", "A-4, B-1, C-3, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> WTO MC-14 at Yaounde, Cameroon (Indian delegation led by Piyush Goyal).</li><li><strong>B–1:</strong> SCO Defence Ministers' Meeting at Bishkek, Kyrgyzstan (28 Apr 2026; Rajnath Singh).</li><li><strong>C–2:</strong> 1st Zone VII Conference of CPA India Region (Goa, Gujarat, Maharashtra) at Panaji, Goa (9–10 Apr).</li><li><strong>D–3:</strong> 2nd <em>Ran Samwad 2026</em> (HQ IDS strategic seminar on Multi-Domain Operations) at Bengaluru (9–10 Apr).</li></ul>", "elimination": "Yaounde = WTO MC-14 (A–4, eliminates C), Goa/Gujarat/Maharashtra = Panaji (C–2, eliminates B & D) → locks (A)!"}, {"id": 6, "type": "Statement-Based", "topic": "Historic Chess Triumph: Candidates Tournament 2026 (Pegeia, Cyprus)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>FIDE Candidates Tournament 2026</strong> held at Pegeia (Cyprus), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India's R. Vaishali won the Women's Candidates Tournament 2026 (defeating Kazakhstan's Bibisara Assaubayeva in runner-up spot) to become the first Indian ever to win the Women's Candidates and earn the right to challenge World Champion Ju Wenjun (China).</li>\n            <li>Uzbekistan's Javokhir Sindarov won the Open Candidates Tournament 2026 (ahead of Netherlands' Anish Giri) to earn the right to challenge reigning World Champion D. Gukesh.</li>\n            <li>Both the Women's and Open Candidates titles in 2026 were won by Russian grandmasters.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> R. Vaishali (1st Indian winner of Women's Candidates; challenges Ju Wenjun) and Javokhir Sindarov (Uzbekistan; challenges D. Gukesh) triumphed at Pegeia, Cyprus.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statements 1 &amp; 2 (Indian and Uzbek winners, not Russian!).", "elimination": "Statements 1 &amp; 2 directly name the Indian (R. Vaishali) and Uzbek (Javokhir Sindarov) champions, instantly ruling out Statement 3 → (B)."}, {"id": 7, "type": "Statement-Based", "topic": "Indian Medals: Asian Boxing, Asian Wrestling & Badminton Asia (April 2026)", "difficulty": "Tough", "stem": "<p>Consider the following Indian sporting achievements in <strong>April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>At the Asian Boxing Championships 2026 in Ulaanbaatar (Mongolia), India finished 2nd overall (16 medals, 5 gold — behind Kazakhstan) and 1st in the women's table, with golds by Minakshi Hooda (48 kg), Preeti Pawar (54 kg), Priya (60 kg), Arundhati Choudhary (70 kg), and Vishvanath Suresh (men's 50 kg).</li>\n            <li>At the Asian Wrestling Championships 2026 in Bishkek (Kyrgyzstan), India finished 2nd in freestyle behind Iran (2 gold: Sujeet Kalkal 65 kg &amp; Abhimanyu 70 kg; 3 silver; 2 bronze).</li>\n            <li>At the Badminton Asia Championships 2026 in Ningbo (China), Ayush Shetty won silver (losing the final to China's Shi Yuqi), becoming the first Indian in the men's singles final since Dinesh Khanna won the title in 1965.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Asian championship highlights are 100% accurate:<br>1. <strong>Asian Boxing (Ulaanbaatar):</strong> India 2nd overall (5G/16 total), <strong>1st in women's table</strong> (4 women's golds + 1 men's gold).<br>2. <strong>Asian Wrestling (Bishkek):</strong> India 2nd in freestyle behind Iran (Sujeet Kalkal 65 kg &amp; Abhimanyu 70 kg gold).<br>3. <strong>Badminton Asia (Ningbo):</strong> Ayush Shetty (1st Indian men's singles finalist since Dinesh Khanna in 1965!).", "elimination": "Notice Bishkek (Kyrgyzstan) hosted BOTH the SCO Defence Ministers' Meeting and the Asian Wrestling Championships in April 2026! Every weight class &amp; 1965 Dinesh Khanna historical reference checks out → <strong>All three</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "World & National Sports Records Broken in April 2026", "difficulty": "Tough", "stem": "<p>Consider the following record-breaking sporting feats achieved in <strong>April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>At the NN Marathon Rotterdam (Netherlands), Sawan Barwal clocked 2:11:58 to break Shivnath Singh's 1978 men's marathon national record (2:12:00)—breaking the longest-standing record (48 years old) in Indian athletics.</li>\n            <li>At the ISSF World Cup in Granada (Spain), India's Mukesh Nelavalli and Palak won 10 m air pistol mixed team gold with a new world record of 487.7 (beating Uzbekistan's 481.3).</li>\n            <li>Brazil's Laura Cardoso became the first bowler (men or women) to take 9 wickets in a T20 International innings (9/4 vs Lesotho at Gaborone, Botswana), surpassing Bhutan's Sonam Yeshey (8/7, 2025).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three sensational April 2026 sporting records are exact:<br>1. <strong>Sawan Barwal:</strong> 2:11:58 at Rotterdam (breaking Bihar-born legend Shivnath Singh's 1978 2:12:00 mark after 48 years!).<br>2. <strong>Mukesh Nelavalli &amp; Palak:</strong> 487.7 world record in 10 m air pistol mixed team (Granada, Spain).<br>3. <strong>Laura Cardoso (Brazil):</strong> 9/4 in Women's T20I vs Lesotho (breaking Bhutan's Sonam Yeshey's 8/7).", "elimination": "Notice Shivnath Singh's 1978 2:12:00 marathon record was famously Indian athletics' oldest untouched record (48 years!), finally trimmed by 2 seconds to 2:11:58 by Sawan Barwal → <strong>All three</strong>."}, {"id": 9, "type": "Match the Following", "topic": "Important April Days & 2026 Themes (Part I)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (April Observance)</strong> with <strong>List-II (Exact 2026 Theme / Origin)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Observance &amp; Date)</th><th>List-II (2026 Theme / Origin)</th></tr></thead>\n            <tbody>\n                <tr><td>A. World Health Day (7 April, WHO founded 1948)</td><td>1. <em>Homoeopathy for Sustainable Health</em> (birth anniversary of Dr Samuel Hahnemann)</td></tr>\n                <tr><td>B. World Homoeopathy Day (10 April)</td><td>2. <em>Together for health. Stand with science</em></td></tr>\n                <tr><td>C. World Heritage Day (18 April, ICOMOS)</td><td>3. <em>IP and Sports: Ready, Set, Innovate!</em></td></tr>\n                <tr><td>D. World Intellectual Property Day (26 April, WIPO)</td><td>4. <em>Emergency Response for Living Heritage in contexts of Conflicts and Disasters</em></td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> World Health Day (7 Apr, WHO founded 7 Apr 1948) — <em>Together for health. Stand with science</em>.</li><li><strong>B–1:</strong> World Homoeopathy Day (10 Apr, Dr Samuel Hahnemann) — <em>Homoeopathy for Sustainable Health</em>.</li><li><strong>C–4:</strong> World Heritage Day (18 Apr, ICOMOS) — <em>Emergency Response for Living Heritage in contexts of Conflicts and Disasters</em>.</li><li><strong>D–3:</strong> World IP Day (26 Apr, WIPO) — <em>IP and Sports: Ready, Set, Innovate!</em></li></ul>", "elimination": "Direct theme keywords lock all four immediately: <em>Homoeopathy</em> (B–1, eliminates B & D), <em>IP</em> (D–3, eliminates C) → locks (A)!"}, {"id": 10, "type": "Match the Following", "topic": "Important April Days & Historical Milestones (Part II)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (April Observance)</strong> with <strong>List-II (Exact Historical Origin)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Observance &amp; Date)</th><th>List-II (Historical Significance)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Hindi Theatre Day / Hindi Rangmanch Diwas (3 April)</td><td>1. Sardar Patel addressed 1st civil service probationers on 21 April 1947 ('steel frame of India')</td></tr>\n                <tr><td>B. National Fire Service Day (14 April)</td><td>2. Staging of <em>'Janaki Mangal'</em> by Sheetla Prasad Tripathi at Varanasi on 3 April 1868</td></tr>\n                <tr><td>C. Civil Services Day (21 April)</td><td>3. 33 years of the 73rd Constitutional Amendment Act</td></tr>\n                <tr><td>D. National Panchayati Raj Day (24 April)</td><td>4. Honours 66 firemen killed in the Victoria Dock ship fire, Mumbai, on 14 April 1944</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-4, C-1, D-3", "A-4, B-2, C-1, D-3", "A-2, B-4, C-3, D-1", "A-2, B-1, C-4, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Hindi Theatre Day (3 April) marks the staging of <em>Janaki Mangal</em> by Sheetla Prasad Tripathi at Varanasi on 3 April 1868.</li><li><strong>B–4:</strong> National Fire Service Day (14 April) honours the 66 firemen killed in the 1944 Victoria Dock (SS Fort Stikine) fire in Mumbai.</li><li><strong>C–1:</strong> Civil Services Day (21 April) marks Sardar Patel's 21 April 1947 'steel frame of India' address.</li><li><strong>D–3:</strong> National Panchayati Raj Day (24 April 2026) marked 33 years of the 73rd CAA (24 April 1993).</li></ul>", "elimination": "Sardar Patel = Civil Services Day (C–1, eliminates C & D) and Victoria Dock firemen = Fire Service Day (B–4, eliminates B) → locks (A)!"}, {"id": 11, "type": "Statement-Based", "topic": "Wisden Cricketers' Almanack 2026 Honours", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Wisden Almanack 2026 Awards</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India's Deepti Sharma was named Leading Women's Cricketer in the World, while Abhishek Sharma was named Leading T20 Cricketer in the World.</li>\n            <li>Australia's Mitchell Starc was named Leading Men's Cricketer in the World, while Shubman Gill won the Wisden Trophy for the best performance in a single Test match.</li>\n            <li>Four Indians—Shubman Gill, Mohammed Siraj, Rishabh Pant, and Ravindra Jadeja—were named among Wisden's Five Cricketers of the Year (alongside England's Haseeb Hameed).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Wisden 2026 cricket honours are completely accurate:<br>1. Leading Women's = <strong>Deepti Sharma</strong>; Leading T20 = <strong>Abhishek Sharma</strong>.<br>2. Leading Men's = <strong>Mitchell Starc</strong> (Australia); Wisden Trophy = <strong>Shubman Gill</strong>.<br>3. Five Cricketers of the Year = <strong>Shubman Gill, Mohammed Siraj, Rishabh Pant, Ravindra Jadeja</strong> + Haseeb Hameed (England).", "elimination": "All four Indian Test stars from the England tour (Gill, Siraj, Pant, Jadeja) plus Deepti Sharma &amp; Abhishek Sharma swept Wisden 2026 → <strong>All three</strong>."}, {"id": 12, "type": "Statement-Based", "topic": "National Commemorations & Statehood Milestones (April 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following major historical commemorations in <strong>April 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The national commemoration of Mahatma Jyotiba Phule's 200th birth anniversary (born 11 April 1827) spans two years from 11 April 2026 to 11 April 2028.</li>\n            <li>14 April 2026 marked the 135th birth anniversary (Ambedkar Jayanti) of Dr B.R. Ambedkar (born 14 April 1891).</li>\n            <li>The closing ceremony of Sikkim's 50th Year of Statehood (Sikkim became India's 22nd State in 1975) was held in Gangtok on 28 April 2026.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three historical anniversary calculations are exact:<br>1. Mahatma Jyotiba Phule: born <strong>11 April 1827</strong> → 200th birth anniversary year began 11 April 2026 (2-year national commemoration till 11 April 2028).<br>2. Dr B.R. Ambedkar: 2026 − 1891 = <strong>135th</strong> birth anniversary.<br>3. Sikkim's 50th Statehood Year (1975–2025/26): closing ceremony at Gangtok on 28 April 2026.", "elimination": "Quick arithmetic confirms all three: 1827 + 200 = 2027 (so 200th year starts Apr 2026), 1891 + 135 = 2026, and 1975 + 50 = 2025/26 → <strong>All three</strong>."}, {"id": 13, "type": "Pair-Based", "topic": "Shooting, Archery & Golf Champions (April 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of April 2026 international sports champions and venues:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Event &amp; Champion</th><th>Venue &amp; Detail</th></tr></thead>\n            <tbody>\n                <tr><td>1. Archery World Cup 2026 Stage 1 (Compound Women's Team) — India (Jyothi Surekha Vennam, Madhura Dhamangaonkar, Pragati)</td><td>Puebla, Mexico (beat USA in final)</td></tr>\n                <tr><td>2. The Masters 2026 (Golf) — Rory McIlroy (Northern Ireland; 6th Major)</td><td>Augusta National, USA (beat Scottie Scheffler)</td></tr>\n                <tr><td>3. ISSF Junior World Cup 2026 (Cairo) — Shambhavi Kshirsagar &amp; Divyanshu Dewangan</td><td>10 m air rifle mixed team gold with junior world record (499.9)</td></tr>\n                <tr><td>4. London Marathon 2026 women-only world record (2:15:41)</td><td>Brigid Kosgei (Kenya)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> India's compound women's archery trio beat USA at Puebla, Mexico.</li><li><strong>Pair 2 (Correct):</strong> Rory McIlroy beat Scottie Scheffler at Augusta National for his 6th Major.</li><li><strong>Pair 3 (Correct):</strong> Shambhavi Kshirsagar &amp; Divyanshu Dewangan set a 499.9 junior world record at Cairo.</li><li><strong>Pair 4 (Incorrect):</strong> Athlete swap! The women-only marathon world record of <strong>2:15:41</strong> at London Marathon 2026 was set by Ethiopia's <strong>Tigst Assefa</strong> (breaking her own 2:15:50 from 2025)—NOT Brigid Kosgei (who won the <em>Tokyo</em> Marathon 2026)!</li></ul>", "elimination": "Remember Test 24: Brigid Kosgei won the <em>Tokyo</em> Marathon 2026; Ethiopia's <strong>Tigst Assefa</strong> holds the women-only world record at London Marathon (2:15:41)! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 14, "type": "Statement-Based", "topic": "Books, Cricket Governance & Senior Political Obituary (April 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements from April 2026 Current Affairs:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Tides of Time: Bharat's History through Murals in Parliament</em> was authored by Sudha Murty and released by Vice-President C.P. Radhakrishnan.</li>\n            <li>BCCI renewed Ajit Agarkar's contract as Chairman of the senior men's selection committee for one year in April 2026 ahead of the 2027 ODI World Cup.</li>\n            <li>Senior Congress leader and former Union Minister Mohsina Kidwai (died 8 April 2026, aged 94) entered national politics by winning the 1978 Lok Sabha by-election from Azamgarh (UP).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are completely accurate: Sudha Murty's <em>Tides of Time</em> (released by VP Radhakrishnan), Ajit Agarkar's 1-year BCCI extension ahead of the 2027 ODI World Cup, and Mohsina Kidwai's historic 1978 Azamgarh by-election win.", "elimination": "Every person, book, and historical constituency (1978 Azamgarh by-election) is exact → <strong>All three</strong>."}, {"id": 15, "type": "Statement-Based", "topic": "ISSF Junior World Cup 2026 (Cairo): Indian Gold Medallists", "difficulty": "Moderate", "stem": "<p>At the <strong>ISSF Junior World Cup 2026</strong> held at Cairo (Egypt), which of the following Indian shooters won gold medals?</p>\n        <ol class=\"stmt-list\">\n            <li>Shiva Narwal (men's 10 m air pistol) &amp; Vanshika Chaudhary (women's 10 m air pistol)</li>\n            <li>Prachi Gaikwad (women's 50 m rifle 3 positions)</li>\n            <li>Vanshika Chaudhary &amp; Chirag Sharma (10 m air pistol mixed team) and Shambhavi Kshirsagar &amp; Divyanshu Dewangan (10 m air rifle mixed team — junior world record 499.9)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All five gold-medal entries listed across statements 1, 2, and 3 were won by India at the <strong>ISSF Junior World Cup 2026 in Cairo (Egypt)</strong>.", "elimination": "Every single discipline (air pistol, 50m 3P, air rifle mixed team) matches its exact shooter cleanly → (D)."}, {"id": 16, "type": "Analytical", "topic": "Commonwealth Parliamentary Association (CPA) India Region: Zone VII", "difficulty": "Moderate", "stem": "<p>The <strong>1st Conference of Zone VII of the Commonwealth Parliamentary Association (CPA) India Region</strong> was held at Panaji (Goa) on 9–10 April 2026. Which three State legislatures constitute <strong>Zone VII</strong>?</p>", "options": ["Goa, Gujarat, and Maharashtra", "Bihar, Jharkhand, and Odisha", "Tamil Nadu, Keralam, and Karnataka", "Assam, Meghalaya, and Tripura"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Zone VII of the CPA India Region comprises the western coastal legislatures of <strong>Goa, Gujarat, and Maharashtra</strong> (which naturally explains why its 1st conference was hosted at Panaji, Goa!).", "elimination": "The host state <strong>Goa</strong> MUST be a member of Zone VII! Only Option (A) includes Goa → instant 2-second solve!"}, {"id": 17, "type": "Statement-Based", "topic": "April 2026 Global & National Themes: Autism, Civil Services & Earth Day", "difficulty": "Moderate", "stem": "<p>Consider the following theme pairings for April 2026 observances:</p>\n        <ol class=\"stmt-list\">\n            <li>World Autism Awareness Day (2 April, UN): <em>'Autism and Humanity – Every Life Has Value'</em>.</li>\n            <li>Civil Services Day (21 April): <em>'Viksit Bharat: Citizen-Centric Governance and Development at the Last Mile'</em>.</li>\n            <li>Earth Day (22 April): <em>'Our Power, Our Planet'</em>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the theme pairings given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three April 2026 observance dates and official themes are completely accurate: World Autism Awareness Day (2 Apr), Civil Services Day (21 Apr), and Earth Day (22 Apr — <em>Our Power, Our Planet</em>).", "elimination": "All three calendar dates (2 Apr, 21 Apr, 22 Apr) and official 2026 themes align cleanly → <strong>All three</strong>."}, {"id": 18, "type": "Statement-Based", "topic": "Ran Samwad 2026: Multi-Domain Operations (MDO)", "difficulty": "Moderate", "stem": "<p>With reference to <strong>Ran Samwad 2026</strong> (2nd edition, held 9–10 April 2026), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It is a tri-service strategic seminar of the Indian Armed Forces organised under Headquarters Integrated Defence Staff (HQ IDS) in Bengaluru.</li>\n            <li>Its 2026 theme was <em>'Multi-Domain Operations (MDO): An Imperative for Addressing Conventional and Irregular Threats'</em>.</li>\n            <li>It is an international literary festival organised by UNESCO in Paris.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> <em>Ran Samwad</em> (<em>Ran</em> = battle/war, <em>Samwad</em> = dialogue!) is the tri-service strategic seminar under HQ IDS held in Bengaluru on Multi-Domain Operations.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statements 1 &amp; 2!", "elimination": "Sanskrit/Hindi root <em>Ran</em> = war/battle instantly kills Statement 3 ('UNESCO literary festival in Paris')! Eliminating Statement 3 locks (B)."}, {"id": 19, "type": "Statement-Based", "topic": "Asha Bhosle's Historic Milestones (1933–2026)", "difficulty": "Moderate", "stem": "<p>With reference to legendary playback singer <strong>Asha Bhosle</strong> (born 8 September 1933, Sangli, Maharashtra; died 12 April 2026, Mumbai), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>She received the Dadasaheb Phalke Award in 2000 and the Padma Vibhushan in 2008.</li>\n            <li>She was the first Indian singer ever nominated for a Grammy Award (1997).</li>\n            <li>In 2011, Guinness World Records recognised her as the most recorded artist in music history.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three career landmarks of the late Asha Bhosle (1933–2026) are exact: Dadasaheb Phalke (2000), Padma Vibhushan (2008), 1st Indian singer nominated for a Grammy (1997), and Guinness most recorded artist (2011).", "elimination": "Every iconic milestone of Asha Bhosle's unmatched musical career checks out → <strong>All three</strong>."}, {"id": 20, "type": "Pair-Based", "topic": "Indian Athletics & Cricket Milestones (Test 31)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of records/awards from April 2026:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Person</th><th>Record / Award</th></tr></thead>\n            <tbody>\n                <tr><td>1. Sawan Barwal</td><td>2:11:58 men's marathon national record at Rotterdam (broke Shivnath Singh's 1978 mark)</td></tr>\n                <tr><td>2. Deepti Sharma</td><td>Wisden Leading Women's Cricketer in the World (2026)</td></tr>\n                <tr><td>3. Abhishek Sharma</td><td>Wisden Leading T20 Cricketer in the World (2026)</td></tr>\n                <tr><td>4. R. Vaishali</td><td>Won the Open Candidates Tournament 2026 to challenge D. Gukesh</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Sawan Barwal broke Shivnath Singh's 48-year marathon national record.</li><li><strong>Pair 2 (Correct):</strong> Deepti Sharma = Wisden Leading Women's Cricketer.</li><li><strong>Pair 3 (Correct):</strong> Abhishek Sharma = Wisden Leading T20 Cricketer.</li><li><strong>Pair 4 (Incorrect):</strong> Section swap! <strong>R. Vaishali</strong> won the <strong>Women's Candidates Tournament 2026</strong> (to challenge Women's World Champion <strong>Ju Wenjun</strong>), whereas Uzbekistan's <strong>Javokhir Sindarov</strong> won the Open Candidates to challenge D. Gukesh!</li></ul>", "elimination": "Spotting the Women's vs Open Candidates swap in Pair 4 eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}, {"id": 21, "type": "Analytical", "topic": "Khelo India Tribal Games 2026: Demonstration Sports", "difficulty": "Moderate", "stem": "<p>Out of the 9 sports featured at the <strong>1st Khelo India Tribal Games (KITG) 2026</strong> in Chhattisgarh (7 medal sports and 2 demonstration sports), which two disciplines were included as <strong>demonstration sports</strong>?</p>", "options": ["Mallakhamb and Kabaddi", "Ice Hockey and Figure Skating", "Golf and Formula One", "Squash and Rowing"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The two indigenous Indian disciplines featured as demonstration sports at the 1st KITG 2026 were <strong>Mallakhamb and Kabaddi</strong>.", "elimination": "Indigenous Indian traditional sports (<strong>Mallakhamb and Kabaddi</strong>) are an obvious thematic fit for the Khelo India <em>Tribal</em> Games, unlike Ice Hockey/Figure Skating (B) or Golf/F1 (C) → (A)."}, {"id": 22, "type": "Statement-Based", "topic": "Hindi Literature & Cultural Heritage: 3 April 1868", "difficulty": "Moderate", "stem": "<p><strong>Hindi Theatre Day (Hindi Rangmanch Diwas)</strong>, observed every year on <strong>3 April</strong>, commemorates the staging of which play regarded as the first play staged in modern Hindi?</p>", "options": ["<em>Janaki Mangal</em> by Sheetla Prasad Tripathi (at Varanasi on 3 April 1868)", "<em>Andher Nagari</em> by Bharatendu Harishchandra (at Patna in 1881)", "<em>Godan</em> by Munshi Premchand (at Lucknow in 1936)", "<em>Kamayani</em> by Jaishankar Prasad (at Prayagraj in 1936)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> 3 April marks the historic staging of <strong><em>Janaki Mangal</em></strong> by <strong>Sheetla Prasad Tripathi</strong> at Varanasi on 3 April 1868, regarded as the first play staged in modern Hindi.", "elimination": "Eliminate (C) [<em>Godan</em> is a novel, not a play!] and (D) [<em>Kamayani</em> is an epic poem, not a play!]. Between (A) and (B), <strong><em>Janaki Mangal</em> (1868)</strong> predated Bharatendu's <em>Andher Nagari</em> (1881) → (A)."}, {"id": 23, "type": "Statement-Based", "topic": "BPSC Special: Bihar Connection in Sawan Barwal's Marathon Record", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding India's men's marathon national record broken in April 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Sawan Barwal ran 2:11:58 at the NN Marathon Rotterdam (Netherlands) to set a new men's marathon national record.</li>\n            <li>He broke the 48-year-old record of 2:12:00 set by Shivnath Singh in 1978, which had been the longest-standing record in Indian athletics.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Sawan Barwal's 2:11:58 at Rotterdam trimmed 2 seconds off Shivnath Singh's iconic 1978 Jalandhar mark of 2:12:00 (2026 − 1978 = 48 years).", "elimination": "Math check: 2026 − 1978 = <strong>48 years</strong>, and 2:11:58 beats 2:12:00 by 2 seconds → (C)."}, {"id": 24, "type": "Pair-Based", "topic": "April 2026 Important Dates & Agencies (Test 31)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of April observances and their nodal international bodies / significance:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Observance (Date)</th><th>Body / Significance</th></tr></thead>\n            <tbody>\n                <tr><td>1. World Health Day (7 April)</td><td>World Health Organization (WHO, founded 7 April 1948)</td></tr>\n                <tr><td>2. World Heritage Day (18 April)</td><td>International Council on Monuments and Sites (ICOMOS)</td></tr>\n                <tr><td>3. World Intellectual Property Day (26 April)</td><td>World Intellectual Property Organization (WIPO)</td></tr>\n                <tr><td>4. National Fire Service Day (14 April)</td><td>Commemorates the founding of ISRO in 1969</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> WHO founded 7 April 1948.</li><li><strong>Pair 2 (Correct):</strong> ICOMOS observes World Heritage Day on 18 April.</li><li><strong>Pair 3 (Correct):</strong> WIPO observes World IP Day on 26 April.</li><li><strong>Pair 4 (Incorrect):</strong> National Fire Service Day (14 April) commemorates the <strong>66 firemen killed in the 14 April 1944 Victoria Dock ship fire in Mumbai</strong> (ISRO was founded on 15 August 1969!).</li></ul>", "elimination": "What does Fire Service Day have to do with ISRO's founding? Zero! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 25, "type": "Statement-Based", "topic": "World T20I Bowling & Asian Boxing Firsts (April 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following sporting records of April 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>At Gaborone (Botswana), Brazil's Laura Cardoso took 9 wickets for 4 runs against Lesotho, becoming the first cricketer (male or female) to take 9 wickets in a T20 International innings.</li>\n            <li>At the Asian Boxing Championships 2026 in Ulaanbaatar (Mongolia), India topped the women's medal table while finishing 2nd overall behind Kazakhstan.</li>\n            <li>At the Badminton Asia Championships 2026 in Ningbo (China), Ayush Shetty became the first Indian in the men's singles final since Dinesh Khanna's 1965 triumph.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three sporting milestones are completely accurate: Laura Cardoso (9/4 T20I world record), India #1 in women's Asian Boxing (Ulaanbaatar), and Ayush Shetty's historic Badminton Asia men's singles final (first since 1965).", "elimination": "Every venue, athlete, and record checks out accurately → <strong>All three</strong>."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_31";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 31? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 31 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

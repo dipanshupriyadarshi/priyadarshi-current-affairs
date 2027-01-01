@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 35 — Bihar Infra, NIFTEM, Padma Shri 2026, NCRB 2024, NSO 80th Health, NFHS-6 &amp; GSVA (May 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 35 / 50</span>
+        <span>Bihar Infra, NIFTEM, Padma Shri 2026, NCRB 2024, NSO 80th Health, NFHS-6 &amp; GSVA — May 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 35</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 35 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Bihar Infra, NIFTEM, Padma Shri 2026, NCRB 2024, NSO 80th Health, NFHS-6 &amp; GSVA — May 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 35</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "BPSC Special: Bihar's Flagship Infrastructure Approvals (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following major infrastructure milestones in Bihar reported in <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>India's 3rd <em>National Institute of Food Technology, Entrepreneurship and Management (NIFTEM)</em> (under MoFPI, after Kundli in Haryana and Thanjavur in Tamil Nadu) was approved for Hajipur (Vaishali) on 100 acres.</li>\n            <li>The Centre approved the draft DPR for the 150-km four-lane 3rd and final phase of the ~240-km <em>Ram Janaki Path</em> (Mehrauna Ghat, UP to Bhittha More, Sitamarhi), running from Mashrakh (Saran) through Chakia (East Champaran), Sheohar, and Sitamarhi.</li>\n            <li>Commissioned in May 2026, the ~126-km <em>Buxar–Naubatpur 400 kV transmission line</em> (Buxar thermal plant to Naubatpur, Patna) became the longest 400 kV line in BSPTCL's network.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three mega Bihar infrastructure approvals of May 2026 are 100% accurate:<br>1. <strong>India's 3rd NIFTEM:</strong> <strong>Hajipur (Vaishali)</strong>, 100 acres (joining Kundli, Haryana &amp; Thanjavur, TN).<br>2. <strong>Ram Janaki Path (~240 km):</strong> Mehrauna Ghat (UP) → Bhittha More (Sitamarhi, Nepal border); Phase 3 (150 km, 4-lane) = Mashrakh → Chakia → Sheohar → Sitamarhi.<br>3. <strong>Buxar–Naubatpur 400 kV line:</strong> ~126 km, BSPTCL's longest 400 kV line.", "elimination": "Static check: India's existing two NIFTEM campuses are indeed <strong>Kundli (Sonipat, Haryana)</strong> and <strong>Thanjavur (Tamil Nadu)</strong>, making Hajipur the 3rd! All three hold → <strong>All three</strong>."}, {"id": 2, "type": "Match the Following", "topic": "Bihar Water & Bridge Infrastructure (May 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Water / Bridge Project in Bihar — May 2026)</strong> with <strong>List-II (River, District &amp; Key Detail)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Project / Bridge)</th><th>List-II (River, District &amp; Detail)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Dobhi Reservoir (approved 20 May; 8.5 MCM)</td><td>1. Kamla (Kamla Balan) river at Jaynagar (Madhubani) — weir converted to barrage (28,834 → 45,000 ha)</td></tr>\n                <tr><td>B. Kamla Weir Irrigation Scheme (in-principle 22 May)</td><td>2. Ganga river in Bhagalpur district (4.7 km linking Bhagalpur &amp; Naugachia; section collapsed 3–4 May)</td></tr>\n                <tr><td>C. Vikramshila Setu</td><td>3. Rain-fed Lilajan river at Dobhi (Gayaji) — supplies water to AKIC Integrated Manufacturing Cluster</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2", "A-1, B-3, C-2", "A-3, B-2, C-1", "A-2, B-1, C-3"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> <strong>Dobhi Reservoir</strong> (Gayaji, 8.5 million cubic metres) draws water from the rain-fed <strong>Lilajan</strong> (Niranjana!) river to supply the Amritsar–Kolkata Industrial Corridor's Integrated Manufacturing Cluster.</li><li><strong>B–1:</strong> <strong>Kamla Weir</strong> at Jaynagar (Madhubani) upgraded into a gated barrage expanding irrigation from 28,834 ha to 45,000 ha.</li><li><strong>C–2:</strong> <strong>Vikramshila Setu</strong> (4.7 km across Ganga linking Bhagalpur &amp; Naugachia) suffered a section collapse on 3–4 May 2026.</li></ul>", "elimination": "Direct river/place links nail all three in 2 seconds: Kamla → Kamla Balan (B–1, eliminates B & C), Dobhi → Gayaji/Lilajan (A–3, eliminates D) → locks (A)!"}, {"id": 3, "type": "Statement-Based", "topic": "Bihar Polity: Cabinet Expansion, Article 164(1A) & E-Voting (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following Bihar governance developments of <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Following the swearing-in of 32 ministers on 7 May 2026 in Chief Minister Samrat Choudhary's (MLA from Tarapur, Munger) council, the constitutional ceiling for Bihar's Council of Ministers under Article 164(1A) is 36 ministers (15% of the 243-member Assembly).</li>\n            <li>Deputy CM Bijendra Prasad Yadav holds the Finance and Commercial Taxes portfolio, while Deputy CM Vijay Kumar Choudhary holds Water Resources and Parliamentary Affairs.</li>\n            <li>On 6 May 2026, the Bihar Cabinet approved remote e-voting (implemented by C-DAC Hyderabad) for the 2026 municipal elections, building on Bihar's 28 June 2025 milestone as India's first state to vote using a mobile app.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Bihar constitutional &amp; electoral facts are 100% accurate:<br>1. <strong>Article 164(1A):</strong> 15% of 243 = 36.45 → <strong>maximum 36 ministers</strong>; CM Samrat Choudhary = MLA from <strong>Tarapur (Munger)</strong>.<br>2. <strong>Dy CM Portfolios:</strong> Bijendra Prasad Yadav = Finance &amp; Commercial Taxes; Vijay Kumar Choudhary = Water Resources &amp; Parliamentary Affairs.<br>3. <strong>E-voting (C-DAC Hyderabad):</strong> Approved 6 May for 2026 municipal polls (eligible: senior citizens, PwDs, seriously ill, outstation voters).", "elimination": "Quick Article 164(1A) math checks Statement 1: 15% × 243 = 36.45 → <strong>36 max</strong>! Plus C-DAC Hyderabad powers Bihar's mobile e-voting → <strong>All three</strong>."}, {"id": 4, "type": "Match the Following", "topic": "BPSC Special: Bihar's Padma Shri 2026 Trio & Achievers", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Padma Shri 2026 Awardee / Achiever from Bihar)</strong> with <strong>List-II (Field &amp; District)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Awardee / Achiever)</th><th>List-II (Field &amp; District)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Bharat Singh Bharti (Padma Shri 2026)</td><td>1. Science &amp; Engineering (agricultural science) — Muzaffarpur (posthumous)</td></tr>\n                <tr><td>B. Bishwa Bandhu (Padma Shri 2026)</td><td>2. Art (Bhojpuri folk song) — Bhojpur</td></tr>\n                <tr><td>C. Dr Gopal Ji Trivedi (Padma Shri 2026)</td><td>3. First Indian surgeon to complete Ultraman Triathlon 2026 (Australia) — Bhagalpur</td></tr>\n                <tr><td>D. Dr Vishwanath Tiwari</td><td>4. Art (folk dance — kept <em>Domkach</em> alive) — Patna (posthumous)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-4, C-1, D-3", "A-4, B-2, C-1, D-3", "A-2, B-4, C-3, D-1", "A-2, B-1, C-4, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Bharat Singh Bharti = Bhojpuri folk song (<strong>Bhojpur</strong>).</li><li><strong>B–4:</strong> Bishwa Bandhu (posthumous) = folk dance / <em>Domkach</em> (<strong>Patna</strong>).</li><li><strong>C–1:</strong> Dr Gopal Ji Trivedi (posthumous) = Agricultural Science (<strong>Muzaffarpur</strong>).</li><li><strong>D–3:</strong> Dr Vishwanath Tiwari (<strong>Bhagalpur</strong>) = 1st Indian surgeon to finish Ultraman Triathlon (Australia).</li></ul>", "elimination": "Bhojpuri folk song → Bhojpur district (A–2, eliminates B), Surgeon → Dr Vishwanath Tiwari Ultraman Triathlon (D–3, eliminates C), and Domkach folk dance → Bishwa Bandhu (B–4, eliminates D) → locks (A)!"}, {"id": 5, "type": "Pair-Based", "topic": "Bihar National Honours, Panchayats & Sports (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of Bihar achievers/bodies featured in May 2026:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Entity / Athlete</th><th>National / Global Honour</th></tr></thead>\n            <tbody>\n                <tr><td>1. Bihar Rural Works Department (PMGSY)</td><td>1st in India for rural habitations linked by all-weather roads: Bihar (31,287) &gt; MP (17,493) &gt; Odisha (16,990)</td></tr>\n                <tr><td>2. Mahuawa Gram Panchayat (Sitamarhi) &amp; Telkap Gram Panchayat (Rohtas)</td><td>Mahuawa: 3rd in Climate Action Special Panchayat Award 2026; Telkap: 2nd in Nanaji Deshmukh Award 2025</td></tr>\n                <tr><td>3. Rajgir Zoo Safari (Nalanda)</td><td>Best Animation Film for <em>'The Wild Call'</em> at 16th Dadasaheb Phalke Film Festival</td></tr>\n                <tr><td>4. Vaibhav Suryavanshi (Samastipur, IPL 2026)</td><td>Reached 1,000 T20 runs in 533 balls, slower than Mitchell Owen's 473 balls</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Bihar RWD #1 nationally under PMGSY (31,287 habitations &gt; MP &gt; Odisha).</li><li><strong>Pair 2 (Correct):</strong> Mahuawa GP (Sitamarhi) 3rd in Climate Action 2026; Telkap GP (Rohtas) 2nd in Nanaji Deshmukh Award 2025.</li><li><strong>Pair 3 (Correct):</strong> Rajgir Zoo Safari won Best Animation Film for <em>The Wild Call</em>.</li><li><strong>Pair 4 (Incorrect):</strong> Reversed numbers! On 25 April 2026, Vaibhav Suryavanshi became the <strong>youngest AND fastest</strong> to 1,000 T20 runs in <strong>473 balls</strong>, smashing Australia's Mitchell Owen's earlier record of <strong>533 balls</strong>!</li></ul>", "elimination": "Spotting the reversed 473 vs 533 ball record in Pair 4 eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}, {"id": 6, "type": "Match the Following", "topic": "Bihar Campaigns, Apps & Governance Portals (May 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Bihar Campaign / Initiative — May 2026)</strong> with <strong>List-II (Department &amp; Core Mandate)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Initiative)</th><th>List-II (Department &amp; Mandate)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Sahyog ki Triveni (Helpline 1100, launched 11 May)</td><td>1. Labour Resources &amp; Migrant Workers' Welfare Dept — drive to free child labourers</td></tr>\n                <tr><td>B. Vimukti Abhiyan</td><td>2. Cooperative Dept — linking Bihar's vegetable farmers to national &amp; global markets</td></tr>\n                <tr><td>C. Har Thali Mein Bihari Tarkari</td><td>3. General Administration Dept — govt staff spend 2 days every 3 months with family at a Bihar tourist site</td></tr>\n                <tr><td>D. Bihar Darshan</td><td>4. Under Saat Nischay-3's <em>Sabka Samman–Jeevan Aasan</em> — 3-part grievance system (helpline, portal, panchayat camps)</td></tr>\n            </tbody>\n        </table>", "options": ["A-4, B-1, C-2, D-3", "A-4, B-2, C-1, D-3", "A-1, B-4, C-2, D-3", "A-4, B-1, C-3, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–4:</strong> <em>Sahyog ki Triveni</em> (Helpline 1100 + Sahyog Portal + Panchayat camps) under Saat Nischay-3's <em>Sabka Samman–Jeevan Aasan</em>.</li><li><strong>B–1:</strong> <em>Vimukti Abhiyan</em> = freeing child labourers.</li><li><strong>C–2:</strong> <em>Har Thali Mein Bihari Tarkari</em> (Cooperative Dept) = marketing Bihar vegetables nationwide &amp; globally.</li><li><strong>D–3:</strong> <em>Bihar Darshan</em> (GAD) = 2-day family tourism visit every quarter by govt staff to promote Bihar tourism.</li></ul>", "elimination": "Hindi names lock every single pair: <em>Triveni</em> = three-part meeting (A–4, eliminates C), <em>Tarkari</em> = vegetables (C–2, eliminates B & D) → locks (A)!"}, {"id": 7, "type": "Statement-Based", "topic": "Bihar Krishi App Languages, Blackout Drill & May 2026 Fairs", "difficulty": "Tough", "stem": "<p>Consider the following Bihar developments of <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>On 15 May 2026, it was announced that the <em>Bihar Krishi App</em> (launched 2025) will deliver farming guidance in four regional languages—Magahi, Bhojpuri, Angika, and Bajjika—in addition to Hindi and English.</li>\n            <li>On 14 May 2026, an air-raid blackout mock drill was conducted on the Centre's direction across six districts of Bihar: Patna, Kishanganj, Begusarai, Purnia, Araria, and Katihar.</li>\n            <li><em>Rajgir Malmas Mela</em> (17 May – 15 June 2026 in Jyeshtha Purushottam Maas) and <em>Shri Sharan Niwas Baba Mahto Sahab Mela</em> (opened 1 May at Pranawan, Sarmera block) were both held in Nalanda district, while the 2569th Buddha Jayanti was celebrated at Bodh Gaya (Gayaji).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three Bihar cultural, linguistic, and civil-defence facts of May 2026 are 100% accurate:<br>1. <strong>Bihar Krishi App:</strong> Hindi + English + <strong>Magahi, Bhojpuri, Angika, Bajjika</strong>.<br>2. <strong>14 May Blackout Drill (6 districts):</strong> Patna, Begusarai (refinery/industrial hub!) + 4 Seemanchal border districts (Kishanganj, Purnia, Araria, Katihar).<br>3. <strong>Fairs:</strong> Rajgir Malmas Mela &amp; Baba Mahto Sahab Mela (Sarmera, Nalanda) + 2569th Buddha Jayanti (Bodh Gaya).", "elimination": "Notice the strategic logic of the 6 blackout-drill districts: capital Patna + Barauni industrial hub Begusarai + all 4 Seemanchal corridor districts (Kishanganj, Purnia, Araria, Katihar) → <strong>All three</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "NCRB Crime in India 2024: Bihar vs National Benchmarks (6 May 2026)", "difficulty": "Tough", "stem": "<p>With reference to the NCRB's <strong>Crime in India 2024</strong> report released on 6 May 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Bihar recorded the highest number of crimes by juveniles (under 18) in India in 2024 (5,037 cases, surging from 1,818 in 2023), ahead of Maharashtra (3,779).</li>\n            <li>In crimes against Scheduled Castes in 2024, Bihar ranked 3rd (7,549 cases), behind Uttar Pradesh (14,642) and Madhya Pradesh (7,765).</li>\n            <li>Both Bihar's overall cognisable crime rate (272.6 per lakh vs India's 418.9) and its crime rate against women (44.1 per lakh women vs India's 64.6; Delhi highest at 130.7) were below the national average in 2024.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three key NCRB 2024 findings for UPSC &amp; BPSC are 100% accurate:<br>1. <strong>Juvenile crimes (2024):</strong> <strong>Bihar #1 (5,037) &gt; Maharashtra (3,779)</strong>.<br>2. <strong>Crimes against SCs (2024):</strong> <strong>UP (14,642) &gt; MP (7,765) &gt; Bihar (7,549)</strong>.<br>3. <strong>Rates vs India avg (2024):</strong> Overall crime rate Bihar 272.6 &lt; India 418.9; Women crime rate Bihar 44.1 &lt; India 64.6 (Delhi #1 at 130.7); Children crime rate Bihar 28.1 &lt; India 42.3 (Delhi #1 at 138.4).", "elimination": "Notice every comparative inequality (Bihar #1 juvenile crimes, #3 SC crimes, below national average on overall/women/children crime rates) is exact → <strong>All three</strong>."}, {"id": 9, "type": "Statement-Based", "topic": "NSO 80th Round (Health): Insurance Jump & Out-of-Pocket Expenditure", "difficulty": "Tough", "stem": "<p>With reference to the National Statistics Office's <strong>80th Round NSS — Household Social Consumption: Health (Jan–Dec 2025; released 20 April 2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Health insurance coverage expanded sharply between 2017-18 and 2025—rising from ~14% to ~47% in rural India and from ~19% to ~44% in urban India (meaning rural coverage now exceeds urban coverage).</li>\n            <li>Institutional deliveries across India reached 96.2% in 2025 (95.6% rural, 97.8% urban), while average out-of-pocket expenditure per hospital stay (excluding childbirth) stood at ₹34,064.</li>\n            <li>Out-of-pocket spending per stay in a government hospital was higher in Bihar (₹10,553) than the national average (₹6,631), whereas for private hospitals Bihar (₹49,513) was slightly below the national average (₹50,508; Sikkim highest at ₹1,44,555).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three landmark findings from the <strong>80th Round NSS Health Survey (2025)</strong> are exact:<br>1. <strong>Insurance flip:</strong> Rural (~14% → <strong>~47%</strong>) now exceeds Urban (~19% → <strong>~44%</strong>), driven by Ayushman Bharat PM-JAY &amp; state schemes!<br>2. <strong>Institutional deliveries:</strong> <strong>96.2%</strong> (95.6% rural, 97.8% urban); avg OOPE = ₹34,064.<br>3. <strong>Bihar vs India OOPE:</strong> Govt hospital Bihar ₹10,553 &gt; India ₹6,631; Private hospital Sikkim ₹1,44,555 &gt; India ₹50,508 &gt; Bihar ₹49,513.", "elimination": "Notice the classic UPSC trap-buster in Statement 1: thanks to PM-JAY targeting rural bottom-40% families, <strong>rural health insurance (~47%) now actually exceeds urban (~44%)</strong>! All three hold → <strong>All three</strong>."}, {"id": 10, "type": "Statement-Based", "topic": "NFHS-6 (2023-24, Released 29 May 2026) & MoSPI GSVA Base Year Revision", "difficulty": "Tough", "stem": "<p>Consider the following two landmark national statistical releases of <strong>May 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>According to <em>National Family Health Survey-6 (NFHS-6, 2023-24; released 29 May 2026 by MoHFW)</em>, India's Rotavirus vaccination coverage jumped from 36.4% (NFHS-5) to 85.4% (NFHS-6), while the share of men drinking alcohol in Bihar rose from 15.4% to 16.5% despite prohibition.</li>\n            <li>On 7 May 2026, MoSPI released the final <em>Uniform Guideline for Compilation of Gross State Value Added (GSVA)</em> revising the base year from 2011-12 to <strong>2022-23</strong>, based on the Sub-Committee on Regional Accounts chaired by Prof. Ravindra H. Dholakia (former IIM Ahmedabad professor).</li>\n            <li>Under the new MoSPI guidelines, the GSVA base year has been shifted backward to 2004-05.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> NFHS-6 (29 May 2026): Rotavirus vaccine 36.4% → 85.4%; Bihar men alcohol 15.4% → 16.5%. MoSPI GSVA Uniform Guideline (7 May 2026): new base year <strong>2022-23</strong> (replacing 2011-12); Prof. Ravindra H. Dholakia panel.<br><strong>Statement 3 is incorrect:</strong> Base years always move <em>forward</em> (2011-12 → 2022-23), NEVER backward to 2004-05!", "elimination": "Basic Indian Economy: statistical base years never move backward to 2004-05! Statement 3 directly contradicts Statement 2 → (B)."}, {"id": 11, "type": "Statement-Based", "topic": "India's Three NIFTEM Campuses (Food Processing)", "difficulty": "Moderate", "stem": "<p>With the Union Government approving India's <strong>3rd National Institute of Food Technology, Entrepreneurship and Management (NIFTEM)</strong> at <strong>Hajipur (Vaishali, Bihar)</strong> on 16 May 2026, where are India's other two existing NIFTEM campuses located?</p>", "options": ["Kundli (Sonipat, Haryana) and Thanjavur (Tamil Nadu)", "Bengaluru (Karnataka) and Pune (Maharashtra)", "Guwahati (Assam) and Ahmedabad (Gujarat)", "Lucknow (Uttar Pradesh) and Bhopal (Madhya Pradesh)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> India's existing two NIFTEM campuses (Institutes of National Importance under MoFPI) are <strong>NIFTEM-Kundli (Sonipat, Haryana)</strong> and <strong>NIFTEM-Thanjavur (Tamil Nadu)</strong>, now joined by <strong>NIFTEM-Hajipur (Vaishali, Bihar)</strong> on 100 acres.", "elimination": "NIFTEM-K (Kundli, Haryana) and NIFTEM-T (Thanjavur, formerly IIFPT) are static MoFPI Institutes of National Importance → (A)."}, {"id": 12, "type": "Pair-Based", "topic": "Bihar Para-Athletics, Youth Chess & Sports Achievers (May 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of Bihar sporting achievements reported in May 2026:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Athlete</th><th>Achievement &amp; Event</th></tr></thead>\n            <tbody>\n                <tr><td>1. Shailesh Kumar</td><td>Gold in high jump (para class T42/63) at 8th Indian Open Para Athletics, Bengaluru</td></tr>\n                <tr><td>2. Himanshu Yadav</td><td>Gold in shot put (para class F63) at 8th Indian Open Para Athletics, Bengaluru</td></tr>\n                <tr><td>3. Reyan Mohammad</td><td>Two gold &amp; one bronze at Commonwealth Youth Chess</td></tr>\n                <tr><td>4. Dr Vishwanath Tiwari (Bhagalpur)</td><td>Gold in men's javelin throw at World Athletics Indoor Championships</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Shailesh Kumar = High jump T42/63 gold (Bengaluru; Bihar total: 2G, 1S, 1B).</li><li><strong>Pair 2 (Correct):</strong> Himanshu Yadav = Shot put F63 gold.</li><li><strong>Pair 3 (Correct):</strong> Reyan Mohammad = 2 gold, 1 bronze at Commonwealth Youth Chess.</li><li><strong>Pair 4 (Incorrect):</strong> First, javelin throw is NEVER held indoors! Second, Bhagalpur's <strong>Dr Vishwanath Tiwari</strong> became India's first surgeon to finish the <strong>Ultraman Triathlon 2026 in Australia</strong> (swimming, cycling, running)!</li></ul>", "elimination": "Common-sense physics kills Pair 4: you cannot throw a javelin 85 metres inside an indoor arena! Plus Dr Vishwanath Tiwari is Bhagalpur's Ultraman Triathlon surgeon → <strong>Only three pairs</strong>."}, {"id": 13, "type": "Analytical", "topic": "Bihar Krishi App: Four Newly Added Regional Languages", "difficulty": "Moderate", "stem": "<p>Announced on 15 May 2026, the Bihar Agriculture Department's <strong>Bihar Krishi App</strong> will provide farming information in four regional languages besides Hindi and English. Which of the following sets correctly lists those four regional languages?</p>", "options": ["Magahi, Bhojpuri, Angika, and Bajjika", "Konkani, Dogri, Bodo, and Santhali", "Marathi, Gujarati, Odia, and Assamese", "Tamil, Telugu, Kannada, and Malayalam"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The four regional tongues added to the Bihar Krishi App (besides Hindi and English) are <strong>Magahi, Bhojpuri, Angika, and Bajjika</strong>.", "elimination": "All four languages in (A) are Bihar's native regional languages (Magadh, Bhojpur, Anga/Bhagalpur, Bajjika/Vaishali–Muzaffarpur), whereas (B), (C), and (D) are non-Bihar regional languages → (A)."}, {"id": 14, "type": "Assertion-Reason", "topic": "Constitutional Ceiling on Bihar's Council of Ministers (Article 164(1A))", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the expansion of Bihar's Council of Ministers on <strong>7 May 2026</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The total number of Ministers (including the Chief Minister) in the Bihar Council of Ministers cannot exceed 36.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Under Article 164(1A) of the Constitution (inserted by the 91st Amendment Act, 2003), the total strength of a State Council of Ministers including the Chief Minister shall not exceed 15% of the total strength of the State Legislative Assembly (and Bihar's Assembly has 243 members).</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> 15% of Bihar's 243-member Legislative Assembly equals 36.45, capping Bihar's Council of Ministers at <strong>36</strong> under Article 164(1A).", "elimination": "Exact constitutional formula (0.15 × 243 = 36.45 → max 36 under Art 164(1A)) directly proves and explains Statement-I → (A)."}, {"id": 15, "type": "Statement-Based", "topic": "NCRB Crime in India 2024: Cyber Crime & Overall Trends", "difficulty": "Tough", "stem": "<p>Consider the following comparative trends between 2023 and 2024 from NCRB's <strong>Crime in India 2024</strong> report:</p>\n        <ol class=\"stmt-list\">\n            <li>Total registered cognisable crimes declined slightly in both India (62.42 lakh → 58.86 lakh) and Bihar (3,53,502 → 3,52,155) between 2023 and 2024.</li>\n            <li>Cyber crimes increased sharply in both India (86,420 → 1,01,928, crossing 1 lakh) and Bihar (4,450 → 6,380) between 2023 and 2024.</li>\n            <li>Among Indian States/UTs, Delhi recorded the highest crime rate against both women (130.7 per lakh women) and children (138.4 per lakh children) in 2024.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three key NCRB 2024 comparative findings are exact:<br>1. Cognisable crimes dipped slightly in both India (62.42L → 58.86L) &amp; Bihar (3.535L → 3.521L).<br>2. Cyber crimes crossed 1 lakh nationally (86,420 → 1,01,928) and jumped in Bihar (4,450 → 6,380).<br>3. Delhi recorded the highest crime rates against women (130.7) and children (138.4).", "elimination": "Cyber-crime surge (&gt;1 lakh nationally) paired with Delhi's highest women/children crime rates and slight dip in total cognisable crimes are exact NCRB 2024 takeaways → <strong>All three</strong>."}, {"id": 16, "type": "Analytical", "topic": "14 May 2026 Air-Raid Blackout Mock Drill: Bihar's Six Districts", "difficulty": "Tough", "stem": "<p>On 14 May 2026, an air-raid blackout mock drill was conducted on the Centre's direction across <strong>six districts of Bihar</strong>. Which of the following districts was <strong>NOT</strong> among those six districts?</p>", "options": ["Patna and Begusarai", "Kishanganj and Araria", "Purnia and Katihar", "Buxar"], "answer": 3, "explanation": "<strong>Option (D) was NOT included:</strong> The six districts covered in the 14 May 2026 blackout mock drill were <strong>Patna, Begusarai, Kishanganj, Purnia, Araria, and Katihar</strong> (the capital, the Barauni refinery/power hub, and the four Seemanchal border districts near the Siliguri Corridor!).", "elimination": "Options (A), (B), and (C) already sum to all 6 districts (2+2+2 = 6)—instantly identifying <strong>Buxar</strong> as the excluded district → (D)."}, {"id": 17, "type": "Statement-Based", "topic": "NSO 80th Round Health Survey: Illness & Hospitalisation Metrics (2025)", "difficulty": "Tough", "stem": "<p>According to the NSO's <strong>80th Round NSS — Household Social Consumption: Health (2025)</strong>, consider the following all-India findings:</p>\n        <ol class=\"stmt-list\">\n            <li>The share of persons reporting illness in the last 15 days rose from 7.5% in 2017-18 to 13.1% in 2025 (12.2% rural, 14.9% urban).</li>\n            <li>Average hospital stays per 100 persons in a year stood at 2.9 (2.7 rural, 3.2 urban).</li>\n            <li>Average out-of-pocket expenditure per hospital stay (excluding childbirth) was higher in urban India (₹38,688) than in rural India (₹31,484).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three national health-consumption indicators from NSO's 80th Round (2025) are completely exact: 15-day morbidity 13.1% (12.2% R / 14.9% U), hospital stays 2.9 per 100 (2.7 R / 3.2 U), and OOPE ₹38,688 urban &gt; ₹31,484 rural (all-India ₹34,064).", "elimination": "Notice the consistent rural–urban gradient across all three metrics (higher reported morbidity, higher hospitalisation, and higher OOPE in urban India than rural India) → <strong>All three</strong>."}, {"id": 18, "type": "Statement-Based", "topic": "Ram Janaki Path Phase-3 Alignment & Districts", "difficulty": "Moderate", "stem": "<p>With reference to the ~240-km <strong>Ram Janaki Path</strong> (Mehrauna Ghat, UP to Bhittha More, Sitamarhi on the Nepal border), consider the following statements regarding its 150-km four-lane <strong>3rd and final phase</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>The Centre approved the draft Detailed Project Report (DPR) for Phase 3 in May 2026.</li>\n            <li>Phase 3 will run from Mashrakh (Saran) through Chakia (East Champaran), Sheohar, and Sitamarhi.</li>\n            <li>Phase 3 runs southward through Gaya, Nawada, and Jamui toward Jharkhand.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Phase 3 (150 km, 4-lane) links Mashrakh (Saran) → Chakia (East Champaran) → Sheohar → Sitamarhi (heading to Bhittha More on the Nepal border toward Janakpur!).<br><strong>Statement 3 is incorrect:</strong> Directly contradicts the stem (Ayodhya–Janakpur / UP-to-Nepal northern corridor—nowhere near South Bihar's Gaya/Jamui!).", "elimination": "Ram Janaki Path connects Ayodhya (UP) to Janakpur (Nepal via Sitamarhi) across North Bihar—instantly disqualifying South Bihar's Gaya/Nawada/Jamui in Statement 3 → (B)."}, {"id": 19, "type": "Statement-Based", "topic": "Bihar E-Voting Pioneer: Municipal Polls of 2025 & 2026", "difficulty": "Moderate", "stem": "<p>With reference to Bihar's <strong>e-voting</strong> system approved on 6 May 2026 for the 2026 municipal elections, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Bihar had earlier become the first state in India to conduct voting via a mobile app during the municipal polls of 28 June 2025.</li>\n            <li>The remote e-voting facility is designed for senior citizens, persons with disabilities, the seriously ill, and voters residing away from home, with C-DAC Hyderabad as the implementing agency.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Bihar pioneered mobile-app e-voting on 28 June 2025 and expanded it via Cabinet approval on 6 May 2026 (implemented by C-DAC Hyderabad) for vulnerable and outstation municipal voters.", "elimination": "Both the historic 28 June 2025 first and the targeted voter categories + C-DAC Hyderabad match cleanly → (C)."}, {"id": 20, "type": "Pair-Based", "topic": "High-Yield Bihar & National Agencies (Test 35)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of May 2026 releases/initiatives and their nodal bodies:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Release / Initiative</th><th>Nodal Ministry / Agency</th></tr></thead>\n            <tbody>\n                <tr><td>1. <em>Crime in India 2024</em> (6 May 2026)</td><td>National Crime Records Bureau (NCRB)</td></tr>\n                <tr><td>2. <em>NFHS-6 (2023-24)</em> (29 May 2026)</td><td>Ministry of Health and Family Welfare (MoHFW)</td></tr>\n                <tr><td>3. <em>Uniform Guideline for Compilation of GSVA</em> (base year 2022-23)</td><td>Ministry of Statistics and Programme Implementation (MoSPI)</td></tr>\n                <tr><td>4. <em>India's 3rd NIFTEM</em> at Hajipur (Vaishali)</td><td>Ministry of Heavy Industries</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> NCRB releases Crime in India.</li><li><strong>Pair 2 (Correct):</strong> MoHFW releases NFHS-6.</li><li><strong>Pair 3 (Correct):</strong> MoSPI released the GSVA Uniform Guideline (7 May 2026).</li><li><strong>Pair 4 (Incorrect):</strong> Ministry swap! <strong>NIFTEM</strong> (National Institute of <em>Food Technology</em>, Entrepreneurship and Management) operates under the <strong>Ministry of Food Processing Industries (MoFPI)</strong>—not the Ministry of Heavy Industries!</li></ul>", "elimination": "The word 'Food Technology' inside NIFTEM directly identifies the <strong>Ministry of Food Processing Industries</strong> (not Heavy Industries)! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 21, "type": "Statement-Based", "topic": "NFHS-6 Public Health Triumph: Rotavirus Vaccination & Prohibition Trend", "difficulty": "Moderate", "stem": "<p>According to <strong>NFHS-6 (2023-24)</strong> released on 29 May 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Rotavirus (a major cause of severe childhood diarrhoea) vaccination coverage in India surged from 36.4% in NFHS-5 to 85.4% in NFHS-6.</li>\n            <li>In Bihar, despite alcohol prohibition, the percentage of men who consume alcohol edged up from 15.4% in NFHS-5 to 16.5% in NFHS-6.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> India's Universal Immunization Programme expansion drove Rotavirus coverage up nearly 50 percentage points (36.4% → 85.4%), while NFHS-6 recorded Bihar male alcohol consumption at 16.5% (up from 15.4% in NFHS-5).", "elimination": "Rotavirus = childhood diarrhoea virus (accurate science!) + exact NFHS-5 vs NFHS-6 comparative figures → (C)."}, {"id": 22, "type": "Statement-Based", "topic": "Bihar Economic & Irrigation Projects: Dobhi & Jaynagar", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding two Bihar water projects cleared in May 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The 8.5 million cubic metre <em>Dobhi Reservoir</em> (Gayaji; approved 20 May) will draw water from the rain-fed Lilajan river to supply the Integrated Manufacturing Cluster of the Amritsar–Kolkata Industrial Corridor.</li>\n            <li>The <em>Kamla Weir</em> on the Kamla (Kamla Balan) river at Jaynagar (Madhubani) received central in-principle approval (22 May) to be converted into a barrage, expanding irrigation capacity from 28,834 hectares to 45,000 hectares.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Dobhi (Gayaji) is Bihar's flagship AKIC industrial node fed by the Lilajan river reservoir, and Jaynagar (Madhubani) upgrades the Kamla Weir into a gated barrage for 45,000 ha irrigation.", "elimination": "Both geographic river-project anchors (Lilajan = Gayaji; Kamla Balan = Madhubani) are textbook Bihar geography → (C)."}, {"id": 23, "type": "Assertion-Reason", "topic": "National Accounts Reform: MoSPI GSVA Base Year 2022-23", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the <strong>Uniform Guideline for Compilation of Gross State Value Added (GSVA)</strong> released by MoSPI on 7 May 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> MoSPI finalised uniform guidelines for all States and UTs to compile GSVA estimates using a revised base year of 2022-23 (replacing 2011-12), based on the Sub-Committee on Regional Accounts chaired by Prof. Ravindra H. Dholakia.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Gross State Value Added (GSVA) measures the value of economic output produced within a State minus the value of intermediate input costs.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (MoSPI GSVA guideline with 2022-23 base year under Prof. Ravindra H. Dholakia; GSVA = Output minus Intermediate Input Costs). Because Statement-II simply defines GSVA rather than explaining <em>why</em> the base year was updated from 2011-12 to 2022-23 (to reflect structural economic shifts), (B) is the exact choice.", "elimination": "Both facts are verified (eliminating C and D). A textbook definition of GSVA does not explain why MoSPI updated the base year to 2022-23 → (B)."}, {"id": 24, "type": "Statement-Based", "topic": "Bihar Tourism & Investment Branding (May 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following two Bihar state initiatives highlighted in May 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Brand Bihar</em> (launched 20 May 2026) establishes a single unified branding identity for Bihar to strengthen its global image for investment.</li>\n            <li>Under <em>Bihar Darshan</em> (General Administration Department), every state government officer and employee is to spend 2 days with family at a Bihar tourist site every 3 months to promote domestic tourism.</li>\n            <li><em>Brand Bihar</em> prohibits private investment in Bihar's tourism and industrial sectors.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Brand Bihar (launched 20 May) strengthens Bihar's investment image; Bihar Darshan (GAD) encourages quarterly 2-day family tourism visits by state employees.<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 1 (Brand Bihar is meant to <em>attract</em> investment, not prohibit it!).", "elimination": "Statements 1 and 3 directly clash ('strengthen image for investment' vs 'prohibits private investment')! Knocking out Statement 3 leaves (B)."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Statistical Synthesis (Test 35)", "difficulty": "Tough", "stem": "<p>Match <strong>List-I (Key Indicator — May 2026 Releases)</strong> with <strong>List-II (Exact Figure / Leader)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Indicator)</th><th>List-II (Exact Figure / Leader)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Rural vs Urban Health Insurance Cover in India (NSO 80th Round, 2025)</td><td>1. 85.4% (up from 36.4% in NFHS-5)</td></tr>\n                <tr><td>B. India's Rotavirus Vaccination Coverage (NFHS-6, 2023-24)</td><td>2. Rural ~47% &amp; Urban ~44%</td></tr>\n                <tr><td>C. Crimes by Juveniles in 2024 (NCRB)</td><td>3. 2022-23 (replacing 2011-12; Prof. Ravindra H. Dholakia panel)</td></tr>\n                <tr><td>D. New Base Year for GSVA Compilation (MoSPI, 7 May 2026)</td><td>4. Bihar #1 (5,037) &gt; Maharashtra (3,779)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Rural ~47% &amp; Urban ~44% health insurance cover (NSO 80th Round).</li><li><strong>B–1:</strong> 85.4% Rotavirus vaccination (NFHS-6).</li><li><strong>C–4:</strong> Juvenile crimes 2024: Bihar (5,037) &gt; Maharashtra (3,779).</li><li><strong>D–3:</strong> New GSVA base year = 2022-23 (Prof. Ravindra H. Dholakia).</li></ul>", "elimination": "Format tags lock all four in 3 seconds: Base Year = 2022-23 (D–3, eliminates C), Rural vs Urban = ~47% &amp; ~44% (A–2, eliminates B), Juvenile Crimes = Bihar #1 (C–4, eliminates D) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_35";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 35? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 35 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

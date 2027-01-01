@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 94 — Union Schemes (VISTAR, VGF Storage, CIE, PLI-MD 2.0), HPV Bihar #2, Portals, Appointments &amp; SC Rulings (November 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 94 / 98</span>
+        <span>SC Rulings (Anand Mohan Remission Cancelled, Art 22(2) From Detention, Gold DA Case), National HPV &gt;1 Cr (Bihar #2!), VISTAR, VGF 92 GWh Storage, Lithium/Nickel Capex, CIE ₹11,000 Cr, SAMAVESH, NCS ONE, Jan-HIT, DPDP Consent Manager &amp; Jay Shah ICC — Nov 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 94</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 94 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">SC Rulings (Anand Mohan Remission Cancelled, Art 22(2) From Detention, Gold DA Case), National HPV &gt;1 Cr (Bihar #2!), VISTAR, VGF 92 GWh Storage, Lithium/Nickel Capex, CIE ₹11,000 Cr, SAMAVESH, NCS ONE, Jan-HIT, DPDP Consent Manager &amp; Jay Shah ICC — Nov 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 94</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "BPSC & Polity Blockbuster: Three Landmark Supreme Court Rulings of November 2026 (Two Directly From Bihar!)", "difficulty": "Tough", "stem": "<p>Consider the following three landmark <strong>Supreme Court rulings of November 2026</strong> (two arising directly from Bihar cases!):</p>\n        <ol class=\"stmt-list\">\n            <li><em>Anand Mohan Remission Case (26 Nov 2026):</em> The Supreme Court <strong>cancelled the Bihar Government's early release (remission)</strong> of former MP Anand Mohan, who was serving life imprisonment for the murder of then Gopalganj District Magistrate <strong>G. Krishnaiah</strong>.</li>\n            <li><em>Article 22(2) 24-Hour Production Rule (5 Nov 2026):</em> The Supreme Court ruled that the constitutional 24-hour limit to produce an arrested person before the nearest Magistrate (excluding travel time) runs <strong>from the moment a person is detained—NOT from when police formally record the arrest</strong>!</li>\n            <li><em>Disproportionate Assets (DA) Gold Case (2 Nov 2026, Prevention of Corruption Act, 1988):</em> Setting aside a Patna High Court order that had stayed a Bihar vigilance case, the Supreme Court held that a woman accused in a DA case <strong>must explain the source of her gold even within the 500-gram limit</strong> (the 500-g CBDT non-seizure norm applies only to income-tax searches!).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three monumental UPSC Polity &amp; BPSC legal rulings (Anand Mohan remission quashed; Article 22(2) 24-hr clock starting from initial detention; and gold source explanation mandatory in PC Act DA cases even below 500g) are 100% accurate!", "elimination": "Article 22(2) is indeed the exact constitutional clause mandating production before a Magistrate within 24 hours, and G. Krishnaiah was Gopalganj DM → <strong>All three</strong>."}, {"id": 2, "type": "Statement-Based", "topic": "BPSC Health Milestone: National HPV Vaccination Campaign Crosses 1 Crore Doses — Bihar Ranks #2 in India!", "difficulty": "Tough", "stem": "<p>With reference to India's <strong>National HPV Vaccination Campaign</strong> (launched by PM Modi in February 2026 to prevent cervical cancer), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Crossing <strong>1 crore doses in November 2026</strong>, it administers a <strong>free single dose of HPV vaccine to girls aged 14 years</strong>.</li>\n            <li>In total number of girls vaccinated, <strong>Bihar ranked 2nd in India</strong>—trailing only Uttar Pradesh and ahead of Gujarat (<strong>Uttar Pradesh &gt; Bihar &gt; Gujarat</strong>)!</li>\n            <li>The vaccine deployed in this national campaign is <strong>Gardasil-4</strong>, manufactured by MSD (Merck Sharp and Dohme, USA).</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three high-yield public-health &amp; Bihar ranking facts are 100% accurate—don't get tripped up by Cervavac! While Cervavac got WHO prequalification in Oct 2026, the National HPV Campaign uses <strong>MSD's Gardasil-4</strong> (single dose for 14-year-old girls), with <strong>UP &gt; Bihar &gt; Gujarat</strong> leading India!", "elimination": "Single-dose HPV vaccination for 14-year-old girls is WHO-endorsed, and UP + Bihar are India's two largest youth cohorts → <strong>All three</strong>."}, {"id": 3, "type": "Statement-Based", "topic": "Four Mega Industry, Energy & Statistics Schemes Approved in November 2026 (VISTAR, VGF Storage, Critical Minerals & CIE)", "difficulty": "Tough", "stem": "<p>Consider the following four big-ticket Union schemes launched/approved in <strong>November 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>VISTAR (Viksit Bharat Initiative for Statistical Ecosystem Transformation, Analytics &amp; Research):</em> Central Sector Scheme (<strong>₹4,371.10 cr</strong>, FY27–31) modernising official statistics and funding India's <strong>8th Economic Census</strong>.</li>\n            <li><em>VGF Scheme for Grid-Scale Energy Storage Systems:</em> Provides <strong>₹14,500 crore Viability Gap Funding</strong> (FY27–31) to build <strong>92 GWh</strong> of grid-scale storage across pumped hydro, batteries, and emerging technologies.</li>\n            <li><em>Capex Support Scheme for Critical Mineral Processing (₹2,814 cr, FY27–31):</em> Offers a <strong>30% capital subsidy</strong> to refine <strong>lithium and nickel</strong> domestically for batteries and electronics.</li>\n            <li><em>CIE Manufacturing Scheme (₹11,000 cr for 8 yrs, FY27–34)</em> boosts domestic tunnel-boring machines, port cranes, and excavators (India is the world's <strong>3rd largest</strong> CIE market after China &gt; USA), while <strong>PLI-MD 2.0</strong> extends medical-device incentives to <strong>2035-36</strong> (~₹2,700 cr)!</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four landmark industrial &amp; statistical policy initiatives (VISTAR + 8th Economic Census; ₹14,500 cr / 92 GWh VGF Storage; 30% Capex subsidy for lithium &amp; nickel refining; ₹11,000 cr CIE manufacturing + PLI-MD 2.0 to 2035-36) are 100% accurate!", "elimination": "Notice China &gt; USA &gt; India (3rd) is India's exact global construction-equipment market standing, and 7th Economic Census was 2019–20 (making next the <strong>8th Economic Census</strong>!) → <strong>All four</strong>."}, {"id": 4, "type": "Match the Following", "topic": "Four New Central Digital Platforms & DPDP Consent Managers (November 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Digital Portal / Rule — November 2026)</strong> with <strong>List-II (Exact Mandate &amp; Launch Date)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Platform / Rule)</th><th>List-II (Mandate &amp; Date)</th></tr></thead>\n            <tbody>\n                <tr><td>A. <em>SAMAVESH Portal</em> (25 Nov 2026)</td><td>1. Open Network for Employment linking job seekers, employers, State portals &amp; private job sites (22 Nov)</td></tr>\n                <tr><td>B. <em>National Career Service (NCS) ONE Portal</em></td><td>2. Consolidates <strong>33 portals of the Ministry of Social Justice &amp; Empowerment</strong> into one unified access hub</td></tr>\n                <tr><td>C. <em>Jan-HIT</em> &amp; <em>National FRA Digital Platform</em></td><td>3. Registered with <strong>Data Protection Board of India</strong> under DPDP Act, 2023 (rules in force 13 Nov 2026)</td></tr>\n                <tr><td>D. <em>Consent Manager</em> (DPDP Act, 2023)</td><td>4. India's 1st tribe-wise health-data platform (with ICMR) &amp; end-to-end digital Forest Rights Act (2006) claims system</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> <em>SAMAVESH</em> (Single Access Mechanism for All Verticals of Empowerment &amp; Social Harmony) = 33 MoSJE portals unified!</li><li><strong>B–1:</strong> <em>NCS ONE</em> (Open Network for Employment) = unified employment marketplace.</li><li><strong>C–4:</strong> <em>Jan-HIT</em> (Janjatiya Health Intelligence &amp; Technology with ICMR) + National FRA Digital Platform (Forest Rights Act 2006).</li><li><strong>D–3:</strong> <em>Consent Manager</em> = Data Protection Board of India (DPDP Act, 2023 — rules in force 13 Nov 2026!).</li></ul>", "elimination": "DPDP Act → Consent Manager / Data Protection Board (D–3, eliminates C), FRA = Forest Rights Act → Jan-HIT/FRA (C–4, eliminates D), Career Service → Employment (B–1, eliminates B) → locks (A)!"}, {"id": 5, "type": "Match the Following", "topic": "Key National & Global Institutional Appointments & Committees (November 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Post / Committee — November 2026)</strong> with <strong>List-II (Exact Person)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Post / Committee)</th><th>List-II (Person)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Chairman, International Cricket Council (ICC)</td><td>1. <strong>Devesh Chaturvedi</strong> (retd IAS — took charge 16 Nov as head of India's apex national sports-body regulator)</td></tr>\n                <tr><td>B. Chairperson, National Sports Board (NSB)</td><td>2. <strong>Jay Shah</strong> (re-elected unopposed for a 2nd two-year term; youngest ICC Chair ever)</td></tr>\n                <tr><td>C. President, FICCI (2026-27 — centenary year!)</td><td>3. <strong>Indu Bhushan</strong> (1st CEO of Ayushman Bharat — IRDAI panel on insurance distribution &amp; commissions)</td></tr>\n                <tr><td>D. IRDAI Insurance Commissions Committee</td><td>4. <strong>Vijay Sankar</strong> (Chairman, Sanmar Group — succeeding Anant Goenka; FICCI formed 1927)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> ICC Chair = <strong>Jay Shah</strong> (2nd term unopposed!).</li><li><strong>B–1:</strong> National Sports Board Chair = <strong>Devesh Chaturvedi</strong>.</li><li><strong>C–4:</strong> FICCI President 2026-27 = <strong>Vijay Sankar</strong> (FICCI founded 1927 — centenary year!).</li><li><strong>D–3:</strong> IRDAI Insurance Commissions Committee = <strong>Indu Bhushan</strong>! (Also: GSI DG = <strong>Dinesh Vitthalrao Ganvir</strong>; Committee on Knowledge Systems = <strong>Ratan P. Watal</strong>!)</li></ul>", "elimination": "Jay Shah → ICC Chair (A–2, eliminates B), Indu Bhushan (Ayushman Bharat 1st CEO!) → insurance panel (D–3, eliminates C & D) → locks (A)!"}, {"id": 6, "type": "Statement-Based", "topic": "Fast Track Special Courts (FTSCs) Extended to 2031: Nirbhaya Fund & Target Court Count", "difficulty": "Tough", "stem": "<p>With reference to the Centrally Sponsored Scheme for <strong>Fast Track Special Courts (FTSCs)</strong> (started 2 October 2019 for speedy trial of rape and POCSO Act 2012 cases; extended in November 2026 to <strong>31 March 2031</strong>), consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Its 5-year outlay is <strong>₹3,788.04 crore</strong> (shared by Centre and States), with the <strong>Centre's share financed from the Nirbhaya Fund</strong>.</li>\n            <li>It targets expanding the network of operational FTSCs from <strong>779 courts currently to 850 courts</strong>.</li>\n            <li>FTSCs handle exclusively commercial corporate-insolvency disputes under the IBC.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> FTSCs (extended to 31 Mar 2031; ₹3,788.04 cr; Nirbhaya Fund central share; 779 → 850 courts) deliver speedy justice in rape &amp; POCSO cases.<br><strong>Statement 3 is incorrect:</strong> IBC corporate insolvency is handled by NCLT—FTSCs strictly try rape and POCSO Act 2012 cases!", "elimination": "Stem itself states FTSCs are for rape &amp; POCSO cases, instantly killing Statement 3 → locks (B)."}, {"id": 7, "type": "Statement-Based", "topic": "Three Progressive State Schemes & Rules Approved in November 2026 (Telangana, Karnataka & Himachal Pradesh)", "difficulty": "Moderate", "stem": "<p>Consider the following three pioneering state-level social-security policies approved in <strong>November 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Telangana Platform-Based Gig Workers' Rules (14 Nov 2026):</em> Provides gig workers <strong>₹10 lakh health insurance and ₹5 lakh accident insurance</strong>.</li>\n            <li><em>Karnataka Burns Care Policy (Nov 2026):</em> Makes <strong>Karnataka the first State in India</strong> (as per the State govt) with a dedicated policy for burns prevention, treatment, and survivor rehabilitation.</li>\n            <li><em>Mukhya Mantri Apna Parivar Sukhi Parivar Yojna (Himachal Pradesh, 13 Nov 2026):</em> Grants <strong>₹1,500 per month</strong> to eligible women aged <strong>18–59 years</strong>.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three progressive state welfare measures (Telangana gig insurance ₹10L/₹5L; Karnataka India's 1st Burns Care Policy; Himachal Pradesh ₹1,500/mo women's aid) are 100% accurate!", "elimination": "Every state–scheme match verifies cleanly → <strong>All three</strong>."}, {"id": 8, "type": "Statement-Based", "topic": "National Campaigns Active in November 2026: Nayi Chetna 5.0, DLC 5.0, Bal Vivah Mukt Bharat & Operation Monsoon Thunder", "difficulty": "Tough", "stem": "<p>Consider the following four national campaigns &amp; operations active in <strong>November 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Nayi Chetna 5.0 – Pahal Badlav Ki</em> (DAY-NRLM; began 25 Nov — International Day for Elimination of Violence against Women): Theme <strong>'From Access to Agency: Empowering Women through Livelihoods and Equal Opportunities for a Viksit Bharat'</strong>.</li>\n            <li><em>Bal Vivah Mukt Bharat</em> (launched 27 Nov 2024; 2nd anniversary 27 Nov 2026; target child-marriage-free India by <strong>2030</strong> under PCMA 2006: bride &lt;18, groom &lt;21) and <em>DLC Campaign 5.0</em> (pensioners' mobile face-auth via <strong>Jeevan Pramaan</strong> app).</li>\n            <li><em>Fit India Sundays on Cycle</em> (slogan: <em>'Fitness ka Dose, Aadha Ghanta Roz'</em>): Celebrated its <strong>100th edition at Pune (29 Nov 2026)</strong>, launching <strong>India's first Olympic film</strong> supporting India's <strong>2036 Olympic bid</strong>!</li>\n            <li><em>Operation Monsoon Thunder:</em> Joint anti-narcotics operation of India's <strong>NCB</strong> and the USA's <strong>DEA (Drug Enforcement Administration)</strong> against cross-border drug trafficking.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four vibrant November 2026 campaigns &amp; operations (Nayi Chetna 5.0, Bal Vivah Mukt Bharat 2030, DLC 5.0 Jeevan Pramaan, 100th Sundays on Cycle Pune + 2036 Olympic film, and NCB–DEA Operation Monsoon Thunder!) are 100% accurate!", "elimination": "Notice 25 Nov is universally UN International Day for Elimination of Violence against Women, and Jeevan Pramaan is GoI's Digital Life Certificate app → <strong>All four</strong>."}, {"id": 9, "type": "Statement-Based", "topic": "Financial Inclusion Saturation Campaign (21 Oct – 31 Dec 2026): Exact Four Schemes Covered", "difficulty": "Moderate", "stem": "<p>Running across India from <strong>21 October to 31 December 2026</strong> to ensure every eligible citizen has bank-account, insurance, and pension coverage, which exact <strong>four flagship Jan Suraksha / financial-inclusion schemes</strong> are saturated under the campaign?</p>", "options": ["PM Jan Dhan Yojana (PMJDY), PM Jeevan Jyoti Bima Yojana (PMJJBY), PM Suraksha Bima Yojana (PMSBY), and Atal Pension Yojana (APY)", "PM-KISAN, PMFBY, MGNREGA, and Ujjwala", "Ayushman Bharat, PMAY, Smart Cities, and AMRUT", "Make in India, Startup India, Digital India, and Skill India"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> India's iconic 4-pillar Financial Inclusion architecture = <strong>PMJDY (bank account) + PMJJBY (life insurance) + PMSBY (accident insurance) + APY (pension)</strong>!", "elimination": "Only Option (A) lists banking + insurance + pension schemes (matching the exact stem!) → locks (A) in 1 second!"}, {"id": 10, "type": "Statement-Based", "topic": "Vayo Samman Rashtriya Abhiyan & Viksit Bharat Yuva Samvad: Know Your Vote", "difficulty": "Moderate", "stem": "<p>Consider the following two intergenerational &amp; youth-civic awareness drives of <strong>November 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Vayo Samman Rashtriya Abhiyan</em> (launched 4 Nov 2026 under <strong>Atal Vayo Abhyuday Yojana — AVYAY</strong>) bridges senior citizens and young people.</li>\n            <li><em>Viksit Bharat Yuva Samvad: Know Your Vote</em> (26 Oct – 5 Nov 2026, via <strong>Mera Yuva Bharat — MY Bharat</strong>) educates youth and first-time voters on elections and voting.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> AVYAY is MoSJE's umbrella senior-citizen scheme (<em>Vayo</em> = age/elderly!), while MY Bharat leads youth civic outreach.", "elimination": "Both word roots (<em>Vayo</em> → AVYAY senior citizens; <em>Yuva</em> → MY Bharat youth) confirm both cleanly → (C)."}, {"id": 11, "type": "Statement-Based", "topic": "Janjatiya Gaurav Pakhwada 2026 (1–15 November): Culminating Day & Tribal Hero", "difficulty": "Moderate", "stem": "<p>During which <strong>Jan-HIT</strong> (India's 1st tribe-wise health data platform with ICMR) and the <strong>National FRA Digital Platform</strong> were rolled out, whose birth anniversary marks the concluding day of <strong>Janjatiya Gaurav Pakhwada (15 November — Janjatiya Gaurav Diwas, observed since 2021)</strong>?</p>", "options": ["Bhagwan Birsa Munda", "Sidhu and Kanhu Murmu", "Alluri Sitarama Raju", "Rani Gaidinliu"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> 15 November marks the birth anniversary of <em>Dharti Aba</em> <strong>Bhagwan Birsa Munda</strong> (151st birth anniversary in 2026 — born 15 Nov 1875; also Jharkhand Foundation Day!)!", "elimination": "15 November = universally Birsa Munda's birth anniversary / Janjatiya Gaurav Diwas → locks (A) in 1 second!"}, {"id": 12, "type": "Statement-Based", "topic": "Ratan P. Watal Committee on Knowledge Systems: Key Statistical Recommendation", "difficulty": "Moderate", "stem": "<p>Submitting its final report to the Union Government in November 2026, what core measurement approach did the <strong>Ratan P. Watal Committee on Knowledge Systems</strong> recommend?</p>", "options": ["Creating separate satellite accounts (distinct sets of statistics) for fields like R&D/research, digital economy, and AI—rather than collapsing knowledge into one single aggregate figure", "Abolishing GDP calculation completely", "Banning private universities from publishing research", "Measuring knowledge solely by the number of printed newspapers"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The Ratan P. Watal panel recommended modular, dedicated statistical accounts for R&amp;D, the digital economy, and AI so policymakers get granular visibility into India's knowledge economy!", "elimination": "Sound national-accounts methodology immediately locks Option (A)."}, {"id": 13, "type": "Statement-Based", "topic": "Capex Support Scheme for Critical Mineral Processing (₹2,814 Cr): Exact Two Target Minerals & Subsidy", "difficulty": "Moderate", "stem": "<p>With an outlay of <strong>₹2,814 crore (FY 2026-27 to FY 2030-31)</strong> to reduce import dependence for EV batteries and electronics, which two critical minerals does the <strong>Capex Support Scheme</strong> specifically target refining in India—and what is the capital subsidy percentage?</p>", "options": ["Lithium and nickel; 30% capital subsidy", "Iron ore and bauxite; 90% capital subsidy", "Limestone and gypsum; 5% capital subsidy", "Coal and lignite; 100% capital subsidy"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Battery-grade <strong>lithium and nickel</strong> refining receives a <strong>30% capital subsidy</strong> under the ₹2,814 crore Capex Support Scheme!", "elimination": "Lithium and nickel are the exact twin battery-cathode critical minerals (iron/coal/limestone aren't critical minerals!) → locks (A)!"}, {"id": 14, "type": "Statement-Based", "topic": "Director General of Geological Survey of India (GSI) Appointed in November 2026", "difficulty": "Moderate", "stem": "<p>Succeeding Varsha Ashok Aglawe in November 2026, who was appointed the new <strong>Director General of the Geological Survey of India (GSI)</strong>?</p>", "options": ["Dinesh Vitthalrao Ganvir", "Devesh Chaturvedi (Chairperson, National Sports Board)", "Vijay Sankar (President, FICCI)", "Jay Shah (Chairman, ICC)"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>Dinesh Vitthalrao Ganvir</strong> took charge as DG of the Kolkata-headquartered Geological Survey of India (GSI).", "elimination": "Eliminating NSB (B), FICCI (C), and ICC (D) leaves <strong>Dinesh Vitthalrao Ganvir</strong> (A)!"}, {"id": 15, "type": "Statement-Based", "topic": "Consent Managers Under DPDP Act, 2023 (Rules in Force 13 November 2026): Core Role & Regulator", "difficulty": "Moderate", "stem": "<p>With rules entering into force on <strong>13 November 2026</strong> under the <strong>Digital Personal Data Protection (DPDP) Act, 2023</strong>, what is a <strong>Consent Manager</strong> and with which statutory body must it register?</p>", "options": ["An interoperable platform/company enabling citizens to give, review, and withdraw consent for their personal data; registered with the Data Protection Board of India", "A bank manager approving home loans; registered with NABARD", "A telecom tower operator; registered with ISRO", "A police officer issuing arrest warrants; registered with CBI"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Under the DPDP Act 2023, a <strong>Consent Manager</strong> acts as a single transparent dashboard for citizens to grant, audit, or revoke personal-data permissions across data fiduciaries, registered with the <strong>Data Protection Board of India</strong>!", "elimination": "DPDP Act = personal data consent + Data Protection Board of India → locks (A) in 1 second!"}, {"id": 16, "type": "Assertion-Reason", "topic": "Why the Supreme Court Held That Article 22(2)'s 24-Hour Clock Starts From Detention (5 Nov 2026)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the Supreme Court's <strong>5 November 2026</strong> constitutional ruling on <strong>Article 22(2)</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The Supreme Court held that the 24-hour constitutional limit for producing an arrested person before the nearest Magistrate runs from the moment the person is actually detained—not from when police formally enter an arrest memo.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Allowing police to delay formal arrest paperwork while holding citizens in informal custody would create an unchecked window for illegal detention and custodial abuse, defeating the core liberty safeguard of Article 22(2).</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Measuring the 24-hour deadline from actual deprivation of liberty closes the 'informal detention' loophole decisively!", "elimination": "Textbook Fundamental Rights jurisprudence links Statement-II directly to Statement-I → (A)."}, {"id": 17, "type": "Statement-Based", "topic": "Official Theme of UNFCCC COP31 (Antalya, Türkiye — November 2026)", "difficulty": "Moderate", "stem": "<p>Where Union Environment Minister Bhupender Yadav delivered India's National Statement in November 2026, what was the official theme of <strong>UNFCCC COP31</strong>?</p>", "options": ["Dialogue, Consensus and Action", "Taking Action for Nature (that was CBD COP17 in Yerevan!)", "Rocket Revolution", "Imagine One Asia"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Distinguish the two major autumn 2026 environmental COP themes: <strong>CBD COP17 (Yerevan) = 'Taking Action for Nature'</strong>; <strong>UNFCCC COP31 (Antalya) = 'Dialogue, Consensus and Action'</strong>!", "elimination": "Eliminating CBD COP17 (B), World Space Week (C), and Asian Games (D) locks <strong>Dialogue, Consensus and Action</strong> (A)!"}, {"id": 18, "type": "Statement-Based", "topic": "VISTAR (₹4,371.10 Cr): Which Major National Count Forms Its Third Component?", "difficulty": "Moderate", "stem": "<p>Under the fully centrally funded <strong>VISTAR</strong> scheme (₹4,371.10 crore, FY 2026-27 to FY 2030-31) modernising India's statistical ecosystem, what nationwide count of all non-farm establishments and workers forms <strong>Component 3</strong>?</p>", "options": ["The 8th Economic Census", "The 16th Population Census (that is Census 2027 under MHA!)", "The 21st Livestock Census", "The 1st Tiger Census"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> The <strong>Economic Census</strong> (conducted by MoSPI!) counts all non-farm economic establishments and their workers—Component 3 of VISTAR funds India's <strong>8th Economic Census</strong>!", "elimination": "Count of 'all non-farm establishments and their workers' is the exact textbook definition of India's <strong>Economic Census</strong> (8th!) → locks (A)!"}, {"id": 19, "type": "Statement-Based", "topic": "Fit India Sundays on Cycle (100th Edition, Pune — 29 Nov 2026): Historic Olympic Milestone", "difficulty": "Moderate", "stem": "<p>Celebrating the <strong>100th edition of Fit India Sundays on Cycle</strong> in <strong>Pune (Maharashtra)</strong> on 29 November 2026, what historic cultural-sporting launch took place to support India's bid to host the <strong>2036 Olympic Games</strong>?</p>", "options": ["Launch of India's first Olympic film", "Inauguration of the 2036 Olympic Stadium in Pune", "Signing of the India–New Zealand FTA", "Opening of Bihar's first skin bank"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>India's first Olympic film</strong>—part of India's official bid campaign for the 2036 Summer Olympics—was launched at Pune's 100th Fit India Sundays on Cycle!", "elimination": "Only Option (A) matches the Pune 100th Sundays on Cycle Olympic-bid launch → (A)."}, {"id": 20, "type": "Statement-Based", "topic": "Operation Monsoon Thunder: Exact India–USA Partner Agencies", "difficulty": "Moderate", "stem": "<p>Targeting cross-border narcotics trafficking in November 2026, <strong>Operation Monsoon Thunder</strong> was a joint enforcement operation between which exact Indian and American agencies?</p>", "options": ["India's Narcotics Control Bureau (NCB) and USA's Drug Enforcement Administration (DEA)", "India's ISRO and USA's NASA", "India's CBI and USA's Federal Reserve", "India's DRI and USA's NOAA"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> <strong>NCB (India) + DEA (USA)</strong> collaborated on <em>Operation Monsoon Thunder</em> against transnational drug trafficking networks!", "elimination": "Only Option (A) pairs the two anti-drug enforcement agencies (NCB + DEA) → locks (A) in 1 second!"}, {"id": 21, "type": "Statement-Based", "topic": "CIE Manufacturing Scheme (₹11,000 Cr): India's Global Rank in Construction & Infrastructure Equipment", "difficulty": "Moderate", "stem": "<p>Backed by an ₹11,000-crore 8-year scheme (FY 2026-27 to FY 2033-34) featuring Sales-Linked Incentives and testing-centre grants to manufacture tunnel boring machines, port cranes, and excavators domestically, where does <strong>India rank globally</strong> among the world's largest Construction &amp; Infrastructure Equipment (CIE) industries?</p>", "options": ["3rd largest in the world (after China > USA)", "1st largest in the world", "10th largest in the world", "50th largest in the world"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> India already operates the <strong>3rd largest CIE industry globally (China &gt; USA &gt; India)</strong>, and the ₹11,000-cr scheme pushes high-tech import substitution (TBMs, giant port cranes)!", "elimination": "China &gt; USA &gt; <strong>India (3rd)</strong> → locks (A)."}, {"id": 22, "type": "Statement-Based", "topic": "PLI-MD 2.0 (Medical Devices): Extended Horizon & Four Target Segments", "difficulty": "Moderate", "stem": "<p>Extended to <strong>FY 2035-36</strong> with ~₹2,700 crore available to build domestic manufacturing of advanced medical scanners and implants, how many target segments does <strong>PLI-MD 2.0</strong> cover?</p>", "options": ["4 target segments (consumables/implants, critical components, newly made high-end devices, and currently only-assembled high-end devices)", "Only 1 segment (cotton bandages)", "Only 2 segments (mobile phones and laptops)", "100 segments"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> PLI-MD 2.0 targets <strong>4 strategic medical-device segments</strong>—bridging gaps in high-end imaging scanners India doesn't yet manufacture domestically!", "elimination": "Only Option (A) lists medical device manufacturing segments → locks (A)."}, {"id": 23, "type": "Statement-Based", "topic": "SAMAVESH Portal (25 November 2026): Parent Ministry & Number of Integrated Portals", "difficulty": "Moderate", "stem": "<p>Launched on <strong>25 November 2026</strong>, the <strong>SAMAVESH</strong> (<em>Single Access Mechanism for All Verticals of Empowerment &amp; Social Harmony</em>) portal merges <strong>33 separate portals</strong> of which Union Ministry into one unified citizen gateway?</p>", "options": ["Ministry of Social Justice and Empowerment", "Ministry of Defence", "Ministry of Railways", "Ministry of External Affairs"], "answer": 0, "explanation": "<strong>Option (A) is correct:</strong> Look at the words <em>Empowerment &amp; Social Harmony</em> in SAMAVESH—it unifies <strong>33 portals of the Ministry of Social Justice and Empowerment</strong>!", "elimination": "Acronym clue <em>Empowerment &amp; Social Harmony</em> → <strong>Ministry of Social Justice and Empowerment</strong> (A)!"}, {"id": 24, "type": "Pair-Based", "topic": "November 2026 Outlays & Deadlines Quick Verification (Test 94)", "difficulty": "Tough", "stem": "<p>Consider the following four scheme–outlay pairs from Test 94 (November 2026):</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Union Scheme</th><th>Exact Outlay &amp; Scope</th></tr></thead>\n            <tbody>\n                <tr><td>1. <em>VGF Scheme for Grid-Scale Energy Storage</em></td><td>₹14,500 crore (FY27–31) for 92 GWh storage</td></tr>\n                <tr><td>2. <em>CIE Manufacturing Scheme</em> (heavy equipment)</td><td>₹11,000 crore for 8 years (FY27–34)</td></tr>\n                <tr><td>3. <em>VISTAR</em> (statistical modernisation + 8th Economic Census)</td><td>₹4,371.10 crore (FY27–31) — Central Sector Scheme</td></tr>\n                <tr><td>4. <em>Fast Track Special Courts (FTSCs)</em> (5-year extension)</td><td>₹3,788.04 crore — 100% funded by the States with zero Central share</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> VGF Grid-Scale Storage = ₹14,500 cr / 92 GWh.</li><li><strong>Pair 2 (Correct):</strong> CIE Manufacturing = ₹11,000 cr / 8 yrs.</li><li><strong>Pair 3 (Correct):</strong> VISTAR = ₹4,371.10 cr Central Sector.</li><li><strong>Pair 4 (Incorrect):</strong> FTSCs is a <strong>Centrally Sponsored Scheme</strong> shared between the Centre and States—with the <strong>Centre's share financed from the Nirbhaya Fund</strong>!</li></ul>", "elimination": "FTSCs is funded jointly by Centre (Nirbhaya Fund!) and States—catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield November 2026 Polity, Campaigns & State Rules Recap (Test 94)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (November 2026 Highlight — Test 94)</strong> with <strong>List-II (Exact Anchor)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Highlight)</th><th>List-II (Exact Anchor)</th></tr></thead>\n            <tbody>\n                <tr><td>A. <em>National HPV Vaccination Campaign</em> (&gt;1 cr doses)</td><td>1. First state in India with a dedicated burns prevention, care &amp; rehab policy</td></tr>\n                <tr><td>B. <em>Karnataka Burns Care Policy</em></td><td>2. Free single dose of Gardasil-4 (age 14 girls); top states UP &gt; Bihar &gt; Gujarat</td></tr>\n                <tr><td>C. <em>Telangana Platform-Based Gig Workers' Rules</em></td><td>3. Early release of former MP cancelled by SC on 26 Nov 2026 (G. Krishnaiah case)</td></tr>\n                <tr><td>D. <em>Anand Mohan Remission Case</em></td><td>4. ₹10 lakh health insurance + ₹5 lakh accident insurance for gig workers</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-1, C-4, D-3", "A-1, B-2, C-4, D-3", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> National HPV Campaign = Gardasil-4, UP &gt; Bihar &gt; Gujarat.</li><li><strong>B–1:</strong> Karnataka = 1st state Burns Care Policy.</li><li><strong>C–4:</strong> Telangana Gig Rules = ₹10L health + ₹5L accident cover.</li><li><strong>D–3:</strong> Anand Mohan remission = cancelled by SC on 26 Nov 2026.</li></ul>", "elimination": "G. Krishnaiah case → Anand Mohan (D–3, eliminates C), Gardasil-4 → HPV campaign (A–2, eliminates B), burns policy → Karnataka (B–1, eliminates D) → locks (A)!"}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_94";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 94? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 94 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

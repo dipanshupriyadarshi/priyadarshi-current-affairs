@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 06 — World, Sports, Padma &amp; Gallantry Awards, Obituaries (Jan 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 06 / 50</span>
+        <span>World, Sports, Padma &amp; Gallantry Awards, Obituaries — January 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 06</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 06 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">World, Sports, Padma &amp; Gallantry Awards, Obituaries — January 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 06</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Match the Following", "topic": "World Geography & Landmarks", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Place / Landmark in News — Jan 2026)</strong> with <strong>List-II (Country / Region &amp; Significance)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Place / Landmark)</th><th>List-II (Significance)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Tianshan Shengli Tunnel</td><td>1. New planned mainland capital of Equatorial Guinea replacing Malabo</td></tr>\n                <tr><td>B. Falcons Flight</td><td>2. World's longest expressway tunnel (22.13 km) in Xinjiang, China</td></tr>\n                <tr><td>C. Ciudad de la Paz</td><td>3. Giant iceberg (calved 1986 from Filchner Ice Shelf) breaking up in South Atlantic</td></tr>\n                <tr><td>D. Iceberg A23a</td><td>4. World's tallest, fastest &amp; longest roller coaster at Qiddiya City, Saudi Arabia</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-4, C-1, D-3", "A-2, B-1, C-4, D-3", "A-4, B-2, C-1, D-3", "A-2, B-4, C-3, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Tianshan Shengli Tunnel (22.13 km, opened 26 Dec 2025) links north and south Xinjiang across the Tianshan range in China.</li><li><strong>B–4:</strong> Falcons Flight opened 31 Dec 2025 at Six Flags Qiddiya City, Saudi Arabia.</li><li><strong>C–1:</strong> Ciudad de la Paz was declared Equatorial Guinea's new capital in January 2026, replacing island capital Malabo.</li><li><strong>D–3:</strong> Iceberg A23a calved from Antarctica's Filchner Ice Shelf in 1986 and neared complete breakup in the South Atlantic Ocean in January 2026.</li></ul>", "elimination": "Geographic cues make this instant: <em>Tianshan</em> = Xinjiang mountains in China (A–2, eliminates C) and <em>Iceberg A23a</em> = Filchner Ice Shelf (D–3, eliminates D). Matching Spanish-named <em>Ciudad de la Paz</em> to Equatorial Guinea (C–1) eliminates (B) and locks (A)."}, {"id": 2, "type": "Statement-Based", "topic": "World Geography & Environment", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding places and phenomena in news in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Ciudad de la Paz</em>, declared the new capital of Equatorial Guinea in January 2026, is a planned city situated on the country's mainland, replacing the earlier capital Malabo.</li>\n            <li><em>Iceberg A23a</em>, one of the largest and longest-lived icebergs ever tracked, originally broke away from Antarctica's Ross Ice Shelf in 1986.</li>\n            <li>Sri Ramana Maharshi, whose ashram is located at Tiruvannamalai (Tamil Nadu), was a spiritual sage who taught <em>Atma Vichara</em> (self-enquiry).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 2, "explanation": "<strong>Statement 1 is correct:</strong> Ciudad de la Paz (mainland planned city) replaced Malabo as Equatorial Guinea's capital.<br><strong>Statement 2 is incorrect:</strong> Iceberg A23a calved from Antarctica's <strong>Filchner Ice Shelf</strong> (Weddell Sea sector), <em>not</em> the Ross Ice Shelf.<br><strong>Statement 3 is correct:</strong> Sri Ramana Maharshi taught <em>Atma Vichara</em> (self-enquiry); his ashram is at Tiruvannamalai, Tamil Nadu.", "elimination": "Ice-shelf swap trap! A23a drifted into the <strong>South Atlantic Ocean</strong>—which lies north of the Weddell Sea / <strong>Filchner Ice Shelf</strong>, whereas the Ross Ice Shelf faces the South Pacific! Catching that eliminates Statement 2, immediately leaving only (C)."}, {"id": 3, "type": "Statement-Based", "topic": "Sports: Indian Athletes & Events", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding Indian sports developments in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>The <em>Bajaj Pune Grand Tour</em> (19–23 January 2026) was India's first Union Cycliste Internationale (UCI) 2.2 category multi-stage road cycling race.</li>\n            <li>Saina Nehwal, who confirmed her retirement in January 2026, won India's first-ever Olympic medal in badminton (bronze) at the 2012 London Olympics and became World No. 1 in April 2015.</li>\n            <li>Middle-distance runner Jinson Johnson from Keralam, who announced his retirement on 7 January 2026, won 1500 m gold at the 2018 Jakarta Asian Games and broke Bahadur Prasad's 23-year-old 1500 m national record at the 2018 Gold Coast Commonwealth Games.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are completely accurate:<br>1. Bajaj Pune Grand Tour (19–23 Jan 2026) was India's first UCI 2.2 multi-stage road cycling race.<br>2. Saina Nehwal: 2012 London bronze (India's 1st badminton Olympic medal); World No. 1 in April 2015.<br>3. Jinson Johnson (Keralam): 1500 m gold at 2018 Jakarta Asian Games; broke Bahadur Prasad's 23-year-old 1500 m national record at 2018 Gold Coast CWG.", "elimination": "Every static sports anchor (London 2012 bronze, April 2015 World No. 1, 2018 Jakarta 1500m gold, Bahadur Prasad's record at Gold Coast 2018) is verified cleanly → <strong>All three</strong>."}, {"id": 4, "type": "Statement-Based", "topic": "Sports Governance & International Events", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding international sports announcements in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Dutch coach Sjoerd Marijne was appointed chief coach of the Indian women's hockey team for a second tenure on 2 January 2026, replacing Harendra Singh; during his first tenure (2017–2021), the team finished 4th at the Tokyo Olympics.</li>\n            <li>In the ICC Men's T20 World Cup 2026, Scotland entered the tournament in place of Bangladesh after Bangladesh refused to play its matches in India.</li>\n            <li>The 2029 Asian Winter Games, originally scheduled for Trojena (NEOM, Saudi Arabia), were postponed indefinitely on 24 January 2026 before the Olympic Council of Asia (OCA) named Sapporo (Japan) as the new host in February 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Sjoerd Marijne replaced Harendra Singh (2 Jan 2026); Scotland replaced Bangladesh in the ICC Men's T20 World Cup 2026.<br><strong>Statement 3 is incorrect:</strong> After Trojena (NEOM, Saudi Arabia) was postponed on 24 Jan 2026, the OCA in February 2026 named <strong>Almaty (Kazakhstan)</strong>—not Sapporo (Japan)—as the new host of the 2029 Asian Winter Games.", "elimination": "Host-city distractor (Sapporo, Japan is a familiar winter-sports city, used to hide <strong>Almaty, Kazakhstan</strong>). Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 5, "type": "Statement-Based", "topic": "Padma Awards 2026 (Padma Vibhushan)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Padma Vibhushan Awardees 2026</strong> announced on 25 January 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Dharmendra Singh Deol (Art, Maharashtra) and V.S. Achuthanandan (Public Affairs, Keralam) were both conferred the Padma Vibhushan posthumously.</li>\n            <li>Three of the five Padma Vibhushan recipients in 2026—K.T. Thomas, P. Narayanan, and V.S. Achuthanandan—hail from Keralam.</li>\n            <li>N. Rajam received the Padma Vibhushan in the field of Literature and Education from Uttar Pradesh.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statement 1 is correct:</strong> Both Dharmendra Singh Deol (Art, Maharashtra) and V.S. Achuthanandan (Public Affairs, Keralam) received Padma Vibhushan posthumously.<br><strong>Statement 2 is correct:</strong> Three of the five recipients—K.T. Thomas (Public Affairs), P. Narayanan (Literature &amp; Education), and V.S. Achuthanandan (Public Affairs)—are from Keralam.<br><strong>Statement 3 is incorrect:</strong> Hindustani violin maestro <strong>N. Rajam</strong> (Uttar Pradesh) received the Padma Vibhushan in the field of <strong>Art</strong>, not Literature and Education.", "elimination": "Knowing Dr N. Rajam is the legendary Hindustani classical violinist (<strong>Art</strong>, not Literature & Education) immediately flags Statement 3 as false, eliminating (B), (C), and (D)!"}, {"id": 6, "type": "Analytical", "topic": "BPSC Special: Bihar Padma Shri 2026", "difficulty": "Moderate", "stem": "<p>Which of the following personalities from <strong>Bihar</strong> were conferred the <strong>Padma Shri 2026</strong>?</p>\n        <ol class=\"stmt-list\">\n            <li>Bharat Singh Bharti (Art)</li>\n            <li>Bishwa Bandhu — posthumous (Art)</li>\n            <li>Gopal Ji Trivedi (Science and Engineering)</li>\n            <li>Shibu Soren — posthumous (Public Affairs)</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "1, 2, 3 and 4"], "answer": 1, "explanation": "Three personalities from <strong>Bihar</strong> received the <strong>Padma Shri 2026</strong>: <strong>Bharat Singh Bharti</strong> (Art), <strong>Bishwa Bandhu</strong> (posthumous, Art), and <strong>Gopal Ji Trivedi</strong> (Science and Engineering). <strong>Shibu Soren</strong> (posthumous, Public Affairs) received the <strong>Padma Bhushan</strong> and is listed under <strong>Jharkhand</strong>.", "elimination": "Two-way elimination on item 4: Shibu Soren is from <strong>Jharkhand</strong> (not Bihar) AND won <strong>Padma Bhushan</strong> (not Padma Shri)! Knocking out 4 removes (C) and (D); remembering Gopal Ji Trivedi (Science & Engineering) confirms (B)."}, {"id": 7, "type": "Match the Following", "topic": "Padma Bhushan 2026", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Padma Bhushan Awardee 2026)</strong> with <strong>List-II (Field &amp; State / Country)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Awardee)</th><th>List-II (Field &amp; State / Country)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Vijay Amritraj</td><td>1. Medicine — USA</td></tr>\n                <tr><td>B. Nori Dattatreyudu</td><td>2. Trade and Industry — Maharashtra</td></tr>\n                <tr><td>C. Uday Kotak</td><td>3. Sports — USA</td></tr>\n                <tr><td>D. Shatavadhani R. Ganesh</td><td>4. Art — Karnataka</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-2, D-4", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4", "A-3, B-1, C-4, D-2"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Tennis legend Vijay Amritraj — Sports (USA).</li><li><strong>B–1:</strong> Oncologist Nori Dattatreyudu — Medicine (USA).</li><li><strong>C–2:</strong> Banker Uday Kotak — Trade and Industry (Maharashtra).</li><li><strong>D–4:</strong> Shatavadhani R. Ganesh — Art (Karnataka).</li></ul>", "elimination": "Household names solve this in 3 seconds: Vijay Amritraj = Sports (<strong>A–3</strong>, eliminates C) and Uday Kotak = Trade & Industry (<strong>C–2</strong>, eliminates B & D). Only (A) remains!"}, {"id": 8, "type": "Pair-Based", "topic": "Padma Bhushan 2026 (Public Affairs & Art)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of <strong>Padma Bhushan 2026</strong> awardees and their respective fields/states:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Awardee</th><th>Field &amp; State</th></tr></thead>\n            <tbody>\n                <tr><td>1. Piyush Pandey (posthumous)</td><td>Art — Maharashtra</td></tr>\n                <tr><td>2. Bhagat Singh Koshyari</td><td>Public Affairs — Uttarakhand</td></tr>\n                <tr><td>3. V.K. Malhotra (posthumous)</td><td>Public Affairs — Delhi</td></tr>\n                <tr><td>4. Vellappally Natesan</td><td>Medicine — Tamil Nadu</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Advertising legend Piyush Pandey (posthumous) — Art, Maharashtra.</li><li><strong>Pair 2 (Correct):</strong> Bhagat Singh Koshyari — Public Affairs, Uttarakhand.</li><li><strong>Pair 3 (Correct):</strong> V.K. Malhotra (posthumous) — Public Affairs, Delhi.</li><li><strong>Pair 4 (Incorrect):</strong> <strong>Vellappally Natesan</strong> won Padma Bhushan in <strong>Public Affairs from Keralam</strong> (Medicine, Tamil Nadu was awarded to <em>Kallipatti Ramasamy Palaniswamy</em>).</li></ul>", "elimination": "Vellappally Natesan (SNDP Yogam leader) is a prominent public figure from <strong>Keralam</strong> (Public Affairs), not Medicine/Tamil Nadu. Spotting that eliminates 'All four pairs', leaving <strong>Only three pairs</strong>."}, {"id": 9, "type": "Statement-Based", "topic": "Padma Awards 2026 (Overall Facts)", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the <strong>Padma Awards 2026</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Six awardees in the 2026 list belong to the category of Foreigners, NRIs, PIOs, and OCIs.</li>\n            <li>Both Alka Yagnik (Maharashtra) and Mammootty (Keralam) were conferred the Padma Bhushan in the field of Art.</li>\n            <li>S.K.M. Maeilanandhan (Tamil Nadu) was awarded the Padma Bhushan in Social Work, while Kabindra Purkayastha (Assam) was awarded the Padma Shri (posthumous) in Public Affairs.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are accurate:<br>1. <strong>6 awardees</strong> under Foreigners/NRI/PIO/OCI category.<br>2. <strong>Alka Yagnik</strong> (Art, Maharashtra) and <strong>Mammootty</strong> (Art, Keralam) both received Padma Bhushan.<br>3. <strong>S.K.M. Maeilanandhan</strong> (Social Work, Tamil Nadu) received Padma Bhushan; late Assam BJP leader <strong>Kabindra Purkayastha</strong> received Padma Shri (posthumous, Public Affairs).", "elimination": "Verify each award tier carefully: Alka Yagnik, Mammootty, and S.K.M. Maeilanandhan are all Padma Bhushan, while Kabindra Purkayastha is Padma Shri (posthumous). All three statements are exact → <strong>All three</strong>."}, {"id": 10, "type": "Statement-Based", "topic": "Republic Day Gallantry Awards 2026", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Gallantry Awards approved on the eve of the 77th Republic Day (2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Gallantry awards were approved for 70 Armed Forces personnel, including 6 posthumously.</li>\n            <li>The <strong>Ashok Chakra</strong> (India's highest peacetime gallantry award) was conferred on Group Captain Shubhanshu Shukla of the Indian Air Force, the first Indian astronaut to travel to the International Space Station.</li>\n            <li>Three personnel received the <strong>Kirti Chakra</strong>, including Group Captain Prasanth Balakrishnan Nair (IAF), Major Arshdeep Singh (1st Battalion, Assam Rifles), and Naib Subedar Doleshwar Subba (2nd Battalion, Parachute Regiment, SF).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three statements are completely accurate:<br>1. <strong>70 Armed Forces personnel</strong> (6 posthumous) received gallantry awards.<br>2. <strong>Ashok Chakra:</strong> Group Captain <strong>Shubhanshu Shukla</strong> (IAF), first Indian astronaut to travel to the ISS.<br>3. <strong>Kirti Chakra (3):</strong> Major Arshdeep Singh (Assam Rifles), Naib Subedar Doleshwar Subba (2 Para SF), and Group Captain Prasanth Balakrishnan Nair (IAF).", "elimination": "Note that both Indian astronauts (Shubhanshu Shukla → Ashok Chakra; Prasanth Balakrishnan Nair → Kirti Chakra) are accurately matched to their exact awards, and 70 total / 6 posthumous holds → (D)."}, {"id": 11, "type": "Assertion-Reason", "topic": "Gallantry Awards & Indian Navy", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Shaurya Chakra</strong> awards announced on Republic Day 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Among the 13 Shaurya Chakras (1 posthumous) awarded on Republic Day 2026, two were conferred on Indian Navy officers Lieutenant Commander Dilna K. and Lieutenant Commander Roopa A.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> Lieutenant Commander Dilna K. and Lieutenant Commander Roopa A. successfully circumnavigated the globe aboard the Indian Naval Sailing Vessel (INSV) Tarini under <em>Navika Sagar Parikrama II</em>.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Lt Cdr Dilna K. and Lt Cdr Roopa A. received the Shaurya Chakra on Republic Day 2026 specifically in recognition of their daring global circumnavigation aboard INSV Tarini (<em>Navika Sagar Parikrama II</em>).", "elimination": "Ask 'Why were the two Naval officers awarded the Shaurya Chakra?' → For sailing around the world on INSV Tarini under Navika Sagar Parikrama II (Statement-II). Direct causal link → (A)."}, {"id": 12, "type": "Statement-Based", "topic": "Service Medals, Bihar Police & Disaster Awards", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding national honours announced in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On Republic Day 2026, 982 medals (including 125 Medals for Gallantry) were awarded to police, fire, home guard, and correctional services personnel, of which Bihar Police received 22 medals.</li>\n            <li>The Jeevan Raksha Padak awards 2025 were conferred on 30 persons (6 Sarvottam, 6 Uttam, and 18 Jeevan Raksha Padak), including 6 posthumously.</li>\n            <li>The <em>Subhash Chandra Bose Aapda Prabandhan Puraskar 2026</em> (announced 23 January) went to the Sikkim State Disaster Management Authority (Institution category) and Lt Col Seeta Ashok Shelke (Individual category) for her relief work during the 2024 Wayanad floods and landslides.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are factually exact:<br>1. 982 medals (125 Gallantry); <strong>Bihar Police won 22 medals</strong>.<br>2. Jeevan Raksha Padak 2025: 30 awardees (6 + 6 + 18 = 30; 6 posthumous).<br>3. Subhash Chandra Bose Aapda Prabandhan Puraskar 2026: <strong>Sikkim SDMA</strong> (Institution) &amp; <strong>Lt Col Seeta Ashok Shelke</strong>, Indian Army (Individual — 2024 Wayanad landslides/floods).", "elimination": "Check the arithmetic in Statement 2: 6 + 6 + 18 = 30! Together with Bihar Police's 22 medals and the 23 Jan (Netaji Jayanti) Aapda Prabandhan awards to Sikkim SDMA & Lt Col Seeta Ashok Shelke, <strong>All three</strong> are exact."}, {"id": 13, "type": "Statement-Based", "topic": "BPSC Special: Bihar History & Obituaries", "difficulty": "Moderate", "stem": "<p>With reference to <strong>Maharani Kamsundari Devi</strong>, who passed away at Darbhanga on 12 January 2026 at age 94, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>She was the last Maharani of the Darbhanga Raj.</li>\n            <li>She was the third wife of Sir Kameshwar Singh, the last Maharaja of Darbhanga belonging to the Khandwala dynasty.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Maharani Kamsundari Devi (died 12 Jan 2026 at Darbhanga, aged 94) was the last Maharani of Darbhanga Raj and the third wife of Sir Kameshwar Singh, the last Maharaja of Darbhanga of the historic <strong>Khandwala dynasty</strong>.", "elimination": "In Bihar history, the Raj Darbhanga rulers belonged to the <strong>Khandwala dynasty</strong>, and Sir Kameshwar Singh was its last Maharaja. Both statements are completely accurate → (C)."}, {"id": 14, "type": "Statement-Based", "topic": "Obituaries: Politics & Regional Affairs", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding prominent political leaders who passed away recently:</p>\n        <ol class=\"stmt-list\">\n            <li>Maharashtra Deputy Chief Minister and NCP chief Ajit Pawar (aged 66), who served as Deputy CM six times, died in a Learjet 45 charter plane crash at Baramati (Pune district) on 28 January 2026, killing all 5 on board.</li>\n            <li>Bangladesh's first woman Prime Minister Khaleda Zia (aged 80), mother of BNP acting chairman Tarique Rahman, died in Dhaka on 30 December 2025.</li>\n            <li>Prime Minister Narendra Modi represented India at Khaleda Zia's funeral in Dhaka on 31 December 2025.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Ajit Pawar (6-time Deputy CM, NCP chief) died on 28 Jan 2026 in a Mumbai–Baramati Learjet 45 crash; Khaleda Zia (Bangladesh's 1st woman PM) died in Dhaka on 30 Dec 2025.<br><strong>Statement 3 is incorrect:</strong> <strong>External Affairs Minister S. Jaishankar</strong>—not PM Modi—represented India at Khaleda Zia's funeral in Dhaka on 31 December 2025.", "elimination": "Dignitary-swap trap! Foreign dignitaries' funerals are routinely attended by the External Affairs Minister (<strong>S. Jaishankar</strong> represented India in Dhaka on 31 Dec 2025). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 15, "type": "Statement-Based", "topic": "Obituaries: Environment & Journalism", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two Padma Bhushan awardees who passed away in January 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Ecologist <strong>Madhav Gadgil</strong> (died in Pune, 7 January 2026, aged 83) chaired the Western Ghats Ecology Expert Panel (WGEEP), founded the Centre for Ecological Sciences at IISc Bengaluru, and won the UNEP Champions of the Earth award.</li>\n            <li>Journalist and author <strong>Mark Tully</strong> (died in Delhi, 25 January 2026, aged 90), born in Kolkata in 1935, headed the BBC's India bureau for 22 years and authored <em>No Full Stops in India</em> (1991) and <em>India in Slow Motion</em> (2002).</li>\n            <li>Mark Tully received a British knighthood in 2002 and the Padma Bhushan in 2005, while Madhav Gadgil received both the Padma Shri and Padma Bhushan.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three statements are completely accurate:<br>1. <strong>Madhav Gadgil:</strong> WGEEP Chair, founder of Centre for Ecological Sciences (IISc Bengaluru), UNEP Champions of the Earth, Padma Shri &amp; Padma Bhushan.<br>2. <strong>Mark Tully:</strong> Born Kolkata (1935), headed BBC India bureau for 22 years, authored <em>No Full Stops in India</em> (1991) &amp; <em>India in Slow Motion</em> (2002).<br>3. <strong>Honours:</strong> Mark Tully (Knighthood 2002, Padma Bhushan 2005); Madhav Gadgil (Padma Shri &amp; Padma Bhushan).", "elimination": "Both WGEEP (Gadgil Committee) and Mark Tully's classic books on India are evergreen UPSC/BPSC staples. All biographical details and honours check out → <strong>All three</strong>."}, {"id": 16, "type": "Match the Following", "topic": "Obituaries (January 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Eminent Personality who passed away in January 2026)</strong> with <strong>List-II (Primary Field / Legacy)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Personality)</th><th>List-II (Legacy / Position)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Suresh Kalmadi</td><td>1. World Billiards Champion (1990) &amp; Dhyan Chand Awardee (2005)</td></tr>\n                <tr><td>B. Gyanranjan</td><td>2. President of the BCCI (1993–1996)</td></tr>\n                <tr><td>C. Manoj Kothari</td><td>3. Former IOA President (from 1996) &amp; 3-time Pune Lok Sabha MP</td></tr>\n                <tr><td>D. Inderjit Singh Bindra</td><td>4. Renowned Hindi writer &amp; former editor of literary magazine <em>Pahal</em></td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-4, C-1, D-2", "A-3, B-1, C-4, D-2", "A-2, B-4, C-1, D-3", "A-3, B-4, C-2, D-1"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Suresh Kalmadi (died Pune, 6 Jan 2026, aged 81) was former MoS Railways (1995–96), IOA President from 1996, and 3-time Congress MP from Pune.</li><li><strong>B–4:</strong> Gyanranjan (died Jabalpur, MP, 7 Jan 2026, aged 89) was an iconic Hindi writer and former editor of <em>Pahal</em>.</li><li><strong>C–1:</strong> Manoj Kothari (died Tirunelveli, TN, 5 Jan 2026, aged 67) won the 1990 World Billiards Championship and 2005 Dhyan Chand Award.</li><li><strong>D–2:</strong> Inderjit Singh Bindra (died New Delhi, 25 Jan 2026, aged 84) served as BCCI President (1993–96).</li></ul>", "elimination": "Well-known sports administrators lock two pairs immediately: Suresh Kalmadi → IOA/Pune (<strong>A–3</strong>, eliminates C) and I.S. Bindra → BCCI (<strong>D–2</strong>, eliminates D). Matching <em>Pahal</em> magazine to Hindi writer Gyanranjan (<strong>B–4</strong>) rules out (B) and confirms (A)."}, {"id": 17, "type": "Match the Following", "topic": "Books & Authors (January 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Book released in January 2026)</strong> with <strong>List-II (Author / Compiler &amp; Context)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Book Title)</th><th>List-II (Author &amp; Release Context)</th></tr></thead>\n            <tbody>\n                <tr><td>A. <em>Sansad aur Main, Mere Sansadiya Swar</em></td><td>1. Hindol Sengupta — leadership lessons from Srila Prabhupada (launched by VP C.P. Radhakrishnan)</td></tr>\n                <tr><td>B. <em>Khutbat-e-Modi: Lal Qila Ki Faseel Se</em></td><td>2. Ramnath Thakur — released on Jannayak Karpoori Thakur's birth anniversary (24 Jan 2026)</td></tr>\n                <tr><td>C. <em>Sing, Dance and Lead</em></td><td>3. Compilation of PM Modi's Red Fort Independence Day speeches in Urdu (released by Dharmendra Pradhan)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-3, C-1", "A-2, B-1, C-3", "A-3, B-2, C-1", "A-1, B-3, C-2"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> <em>Sansad aur Main, Mere Sansadiya Swar</em> by Union MoS Ramnath Thakur (son of Bharat Ratna Karpoori Thakur), released on 24 January 2026 (high-yield for BPSC!).</li><li><strong>B–3:</strong> <em>Khutbat-e-Modi: Lal Qila Ki Faseel Se</em> is an Urdu compilation of PM Modi's Red Fort Independence Day speeches, released on 5 Jan 2026 by Education Minister Dharmendra Pradhan.</li><li><strong>C–1:</strong> <em>Sing, Dance and Lead</em> by Hindol Sengupta (on Srila Prabhupada), launched by VP C.P. Radhakrishnan on 7 Jan 2026.</li></ul>", "elimination": "Title clues do all the work: <em>Khutbat-e-Modi</em> (Urdu speeches of Modi → <strong>B–3</strong>, eliminates B & C) and <em>Sansad</em> (parliamentarian Ramnath Thakur → <strong>A–2</strong>, eliminates D). Only (A) stands!"}, {"id": 18, "type": "Assertion-Reason", "topic": "World Infrastructure & Geography", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Tianshan Shengli Tunnel</strong> opened to traffic on 26 December 2025:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Measuring 22.13 km, the Tianshan Shengli Tunnel in China's Xinjiang region is the world's longest expressway tunnel.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The tunnel cuts through the Tianshan mountain range to directly connect northern and southern Xinjiang.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually accurate (22.13 km world's longest expressway tunnel; connects north and south Xinjiang through the Tianshan range). However, Statement-II describes the tunnel's route/connectivity rather than explaining <em>why</em> it is the world's longest expressway tunnel at 22.13 km.", "elimination": "Verify both geographic facts first (Xinjiang, 22.13 km, north–south across Tianshan → eliminates C and D). Linking two regions across a mountain range doesn't inherently explain why a tunnel is the world's longest → (B)."}, {"id": 19, "type": "Pair-Based", "topic": "Sports Milestones & Venues", "difficulty": "Tough", "stem": "<p>Consider the following pairs from January 2026 Sports Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Sports Event / Person</th><th>Associated Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. Bajaj Pune Grand Tour (19–23 Jan 2026)</td><td>India's first UCI 2.2 multi-stage road cycling race</td></tr>\n                <tr><td>2. Sjoerd Marijne</td><td>Appointed chief coach of Indian men's hockey team replacing Harendra Singh</td></tr>\n                <tr><td>3. ICC Men's T20 World Cup 2026</td><td>Scotland replaced Bangladesh</td></tr>\n                <tr><td>4. 2029 Asian Winter Games</td><td>Shifted from Trojena (Saudi Arabia) to Almaty (Kazakhstan)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Bajaj Pune Grand Tour was India's 1st UCI 2.2 multi-stage road cycling race.</li><li><strong>Pair 2 (Incorrect):</strong> Sjoerd Marijne was appointed chief coach of the Indian <strong>women's</strong> hockey team (not men's!) for a 2nd term, replacing Harendra Singh.</li><li><strong>Pair 3 (Correct):</strong> Scotland replaced Bangladesh in the ICC Men's T20 World Cup 2026.</li><li><strong>Pair 4 (Correct):</strong> After Trojena's postponement, OCA named Almaty (Kazakhstan) as host in February 2026.</li></ul>", "elimination": "Men's vs Women's team swap in Pair 2! Remember Sjoerd Marijne famously coached the <strong>Indian women's hockey team</strong> to 4th place at Tokyo 2020. Catching this swap leaves <strong>Only three pairs</strong>."}, {"id": 20, "type": "Analytical", "topic": "Padma Awards 2026 — State & Category Check", "difficulty": "Tough", "stem": "<p>Among the <strong>Padma Vibhushan 2026</strong> awardees, which of the following personalities was <strong>NOT</strong> a recipient?</p>", "options": ["Dharmendra Singh Deol (posthumous)", "K.T. Thomas", "P. Narayanan", "Shibu Soren (posthumous)"], "answer": 3, "explanation": "<strong>Option (D) is the answer:</strong> <strong>Shibu Soren</strong> (posthumous, Public Affairs, Jharkhand) was conferred the <strong>Padma Bhushan</strong> 2026, not the Padma Vibhushan. The five Padma Vibhushan 2026 awardees are: Dharmendra Singh Deol (posthumous), K.T. Thomas, N. Rajam, P. Narayanan, and V.S. Achuthanandan (posthumous).", "elimination": "Award-tier confusion (Padma Vibhushan vs Padma Bhushan) is a classic BPSC favourite! Remember the two posthumous Padma Vibhushan winners are Dharmendra and V.S. Achuthanandan, while posthumous Padma Bhushan winners include Shibu Soren, Piyush Pandey, and V.K. Malhotra → (D)."}, {"id": 21, "type": "Statement-Based", "topic": "Gallantry Awards Hierarchy", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the <strong>2026 Republic Day Gallantry Awards</strong>:</p>\n        <ol class=\"stmt-list\">\n            <li>Group Captain Shubhanshu Shukla received the Ashok Chakra, while Group Captain Prasanth Balakrishnan Nair received the Kirti Chakra.</li>\n            <li>Major Arshdeep Singh (1st Battalion, Assam Rifles) and Naib Subedar Doleshwar Subba (2nd Battalion, Parachute Regiment, SF) were awarded the Shaurya Chakra.</li>\n            <li>The Subhash Chandra Bose Aapda Prabandhan Puraskar is announced annually on 23 January, the birth anniversary of Netaji Subhash Chandra Bose.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statement 1 is correct:</strong> Shubhanshu Shukla (Ashok Chakra) and Prasanth Balakrishnan Nair (Kirti Chakra).<br><strong>Statement 2 is incorrect:</strong> Major Arshdeep Singh and Naib Subedar Doleshwar Subba were awarded the <strong>Kirti Chakra</strong> (the 3 Kirti Chakra winners), <em>not</em> the Shaurya Chakra.<br><strong>Statement 3 is correct:</strong> Subhash Chandra Bose Aapda Prabandhan Puraskar is announced every 23 January (Parakram Diwas).", "elimination": "Remember there were <strong>3 Kirti Chakras</strong> on Republic Day 2026 (Arshdeep Singh, Doleshwar Subba, Prasanth Balakrishnan Nair). Spotting that Statement 2 demotes two of them to Shaurya Chakra eliminates (C) and (D), confirming (B)."}, {"id": 22, "type": "Pair-Based", "topic": "Obituaries: Birth/Death Places & Titles", "difficulty": "Tough", "stem": "<p>Consider the following pairs regarding notable figures who passed away in December 2025 – January 2026:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Personality</th><th>Key Biographical Fact</th></tr></thead>\n            <tbody>\n                <tr><td>1. Mark Tully</td><td>Born in Kolkata (1935); headed BBC's India bureau for 22 years</td></tr>\n                <tr><td>2. Madhav Gadgil</td><td>Founded the Centre for Ecological Sciences at IISc Bengaluru</td></tr>\n                <tr><td>3. Gyanranjan</td><td>Hindi writer and former editor of <em>Pahal</em>; died in Jabalpur (MP)</td></tr>\n                <tr><td>4. Manoj Kothari</td><td>World Snooker Champion (1990) &amp; Khel Ratna awardee</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> Mark Tully was born in Kolkata in 1935 and led the BBC's India bureau for 22 years.</li><li><strong>Pair 2 (Correct):</strong> Madhav Gadgil founded the Centre for Ecological Sciences at IISc Bengaluru.</li><li><strong>Pair 3 (Correct):</strong> Gyanranjan edited <em>Pahal</em> and passed away in Jabalpur, MP on 7 Jan 2026.</li><li><strong>Pair 4 (Incorrect):</strong> Manoj Kothari won the <strong>World Billiards Championship (1990)</strong> (not Snooker) and received the <strong>Dhyan Chand Award</strong> for lifetime achievement (2005), not Khel Ratna.</li></ul>", "elimination": "Cue-sport swap (Billiards vs Snooker) plus award swap (Dhyan Chand Award vs Khel Ratna) in Pair 4! Catching that leaves exactly <strong>Only three pairs</strong>."}, {"id": 23, "type": "Statement-Based", "topic": "World & Sports Quick-Check", "difficulty": "Moderate", "stem": "<p>Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li><em>Falcons Flight</em>, the world's tallest, fastest, and longest roller coaster, opened to the public on 31 December 2025 at Six Flags Qiddiya City in Saudi Arabia.</li>\n            <li><em>Trojena</em>, the original venue planned for the 2029 Asian Winter Games, is a mountain resort within NEOM, Saudi Arabia.</li>\n            <li><em>Malabo</em> has been declared the new planned mainland capital of Equatorial Guinea in January 2026.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 0, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Falcons Flight opened at Six Flags Qiddiya City (Saudi Arabia); Trojena is a mountain resort inside NEOM (Saudi Arabia).<br><strong>Statement 3 is incorrect:</strong> It reverses old and new capitals! <strong>Ciudad de la Paz</strong> is the new planned mainland capital, replacing the old island capital <strong>Malabo</strong>.", "elimination": "Old-vs-new capital reversal trap! Malabo was the <em>former</em> capital replaced by Ciudad de la Paz. Eliminating Statement 3 immediately knocks out (B), (C), and (D)!"}, {"id": 24, "type": "Analytical", "topic": "BPSC Special: Bihar Connections in Jan 2026", "difficulty": "Moderate", "stem": "<p>Which of the following statements correctly captures a <strong>Bihar-linked milestone</strong> from January 2026?</p>\n        <ol class=\"stmt-list\">\n            <li>Bihar Police received 22 medals on the occasion of the 77th Republic Day 2026.</li>\n            <li><em>Sansad aur Main, Mere Sansadiya Swar</em>, authored by Union MoS Ramnath Thakur, was released on Karpoori Thakur's birth anniversary (24 January 2026).</li>\n            <li>Gopal Ji Trivedi from Bihar was conferred the Padma Shri 2026 in the field of Science and Engineering.</li>\n        </ol>\n        <p class=\"q-ask\">Select the correct answer using the code given below:</p>", "options": ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"], "answer": 3, "explanation": "All three Bihar-specific facts are 100% accurate and high-yield for BPSC Prelims:<br>1. Bihar Police won <strong>22 medals</strong> on Republic Day 2026.<br>2. Ramnath Thakur (son of Jannayak Karpoori Thakur) authored <em>Sansad aur Main, Mere Sansadiya Swar</em> (released 24 Jan 2026).<br>3. <strong>Gopal Ji Trivedi</strong> won Padma Shri 2026 in Science &amp; Engineering (alongside Bharat Singh Bharti and Bishwa Bandhu in Art).", "elimination": "Karpoori Thakur's birth anniversary is 24 January (exact), Bihar Police's Republic Day tally is 22 medals, and Gopal Ji Trivedi is Bihar's Science & Engineering Padma Shri awardee → (D)."}, {"id": 25, "type": "Assertion-Reason", "topic": "Disaster Management & Armed Forces", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the <strong>Subhash Chandra Bose Aapda Prabandhan Puraskar 2026</strong>:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Lieutenant Colonel Seeta Ashok Shelke of the Indian Army was selected for the Individual category of the Subhash Chandra Bose Aapda Prabandhan Puraskar 2026.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> She led critical relief and rescue operations in Wayanad (Keralam) during the devastating 2024 floods and landslides.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Lt Col Seeta Ashok Shelke received the 2026 Aapda Prabandhan Puraskar (Individual) specifically for her exemplary disaster-relief leadership during the 2024 Wayanad floods and landslides (while Sikkim SDMA won in the Institution category).", "elimination": "Ask 'Why did Lt Col Seeta Ashok Shelke win the disaster management award?' → For leading relief work in Wayanad's 2024 floods/landslides (Statement-II). Direct cause-and-effect → (A)."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_06";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 06? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 06 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>

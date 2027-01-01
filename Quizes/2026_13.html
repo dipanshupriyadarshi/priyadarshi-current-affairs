@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test 13 — Missions, Portals, Polity, AI Impact Summit &amp; India–France (Feb 2026) | UPSC &amp; BPSC Prelims Quiz</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --review: #6d28d9;
+    --review-bg: #f5f3ff;
+    --elim-border: #fca5a5;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --primary: #60a5fa;
+    --primary-light: #1e293b;
+    --accent: #2dd4bf;
+    --success: #4ade80;
+    --success-bg: #052e16;
+    --danger: #f87171;
+    --danger-bg: #450a0a;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --review: #a78bfa;
+    --review-bg: #2e1065;
+    --elim-border: #991b1b;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* Top Header */
+  .topbar {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #f59e0b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-badge {
+    background: #f59e0b;
+    color: #0f172a;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+  .top-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill-select, .icon-btn {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover, .pill-select:hover { background: #334155; }
+  .timer-pill {
+    background: #1e293b;
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .elim-toggle {
+    background: #1e293b;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .elim-toggle.active {
+    background: #dc2626;
+    border-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1240px;
+    margin: 20px auto;
+    padding: 0 16px 40px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 960px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: 2; }
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .q-header {
+    padding: 16px 22px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .q-num-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+  .tag-type { background: var(--primary-light); color: var(--primary); border: 1px solid var(--border); }
+  .tag-topic { background: var(--surface); color: var(--text-muted); border: 1px solid var(--border); }
+  .tag-tough { background: var(--danger-bg); color: var(--danger); }
+  .tag-mod { background: var(--warn-bg); color: var(--warn); }
+
+  .q-body {
+    padding: 22px;
+  }
+  .q-stem {
+    font-size: 1.02rem;
+    margin-bottom: 18px;
+  }
+  .q-stem p { margin-bottom: 10px; }
+  .q-ask {
+    font-weight: 700;
+    margin-top: 12px;
+    color: var(--text);
+  }
+  .stmt-list {
+    margin: 10px 0 12px 22px;
+  }
+  .stmt-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+  }
+  .stmt-box {
+    background: var(--surface-2);
+    border-left: 4px solid var(--primary);
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+  }
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  .match-table th, .match-table td {
+    border: 1px solid var(--border);
+    padding: 9px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .match-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* Elimination helper notice */
+  .elim-hint {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .opt-row {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: all 0.15s ease;
+    overflow: hidden;
+  }
+  .opt-row:hover {
+    border-color: var(--primary);
+  }
+  .opt-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+  .opt-text {
+    font-size: 0.96rem;
+    font-weight: 500;
+  }
+  .opt-elim-btn {
+    background: var(--surface-2);
+    border: none;
+    border-left: 1px solid var(--border);
+    padding: 0 12px;
+    cursor: pointer;
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .opt-elim-btn:hover {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+
+  /* Option States */
+  .opt-row.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-row.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .opt-row.eliminated {
+    opacity: 0.52;
+    border-style: dashed;
+    border-color: var(--elim-border);
+    background: var(--danger-bg);
+  }
+  .opt-row.eliminated .opt-text {
+    text-decoration: line-through;
+    color: var(--danger);
+  }
+  .opt-row.eliminated .opt-letter {
+    text-decoration: line-through;
+    background: var(--danger-bg);
+    color: var(--danger);
+    border-color: var(--elim-border);
+  }
+  .opt-row.eliminated .opt-elim-btn {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-row.correct {
+    border-color: var(--success) !important;
+    background: var(--success-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.correct .opt-letter {
+    background: var(--success) !important;
+    color: #fff !important;
+    border-color: var(--success) !important;
+    text-decoration: none !important;
+  }
+  .opt-row.correct .opt-text {
+    text-decoration: none !important;
+    color: var(--text) !important;
+    font-weight: 700;
+  }
+  .opt-row.wrong {
+    border-color: var(--danger) !important;
+    background: var(--danger-bg) !important;
+    opacity: 1 !important;
+  }
+  .opt-row.wrong .opt-letter {
+    background: var(--danger) !important;
+    color: #fff !important;
+    border-color: var(--danger) !important;
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: none;
+  }
+  .exp-box.show { display: block; }
+  .exp-header {
+    padding: 10px 16px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .exp-header.ok { background: var(--success-bg); color: var(--success); border-bottom: 1px solid var(--border); }
+  .exp-header.bad { background: var(--danger-bg); color: var(--danger); border-bottom: 1px solid var(--border); }
+  .exp-header.info { background: var(--primary-light); color: var(--primary); border-bottom: 1px solid var(--border); }
+  .exp-body {
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    background: var(--surface-2);
+  }
+  .exp-body ul { margin-left: 18px; margin-top: 6px; }
+  .exp-body li { margin-bottom: 5px; }
+  .elim-strategy {
+    margin-top: 12px;
+    padding: 11px 14px;
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.88rem;
+  }
+  .elim-strategy strong { color: var(--warn); }
+
+  /* Action Footer */
+  .q-footer {
+    padding: 14px 22px;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    padding: 9px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:hover { background: var(--surface-2); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { filter: brightness(1.1); background: var(--primary); }
+  .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+  .btn-success:hover { filter: brightness(1.1); background: var(--success); }
+  .btn-review { background: var(--review-bg); color: var(--review); border-color: var(--review); }
+  .btn-review.active { background: var(--review); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* Sidebar Palette */
+  .sidebar .card { padding: 16px; }
+  .side-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stats-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+  .stat-chip {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 4px;
+  }
+  .stat-chip .val { font-size: 1rem; font-weight: 800; display: block; }
+  .stat-chip .lbl { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .pal-btn {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.1s;
+  }
+  .pal-btn:hover { transform: translateY(-1px); border-color: var(--primary); }
+  .pal-btn.current { outline: 2.5px solid #f59e0b; outline-offset: 1px; }
+  .pal-btn.answered { background: #15803d; color: #fff; border-color: #15803d; }
+  .pal-btn.wrong-ans { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+  .pal-btn.marked { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+  .pal-btn.ans-marked {
+    background: #15803d;
+    color: #fff;
+    border-color: #6d28d9;
+    box-shadow: inset 0 0 0 3px #a78bfa;
+  }
+  .legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Modal / View */
+  #resultView {
+    display: none;
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px 50px;
+  }
+  .score-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    padding: 28px 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .score-big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #fbbf24;
+  }
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .res-card .num { font-size: 1.5rem; font-weight: 800; }
+  .res-card .cap { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .breakdown-table th, .breakdown-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .breakdown-table th { background: var(--surface-2); font-weight: 700; }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 14px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+  .progress-bar-wrap {
+    height: 6px;
+    background: var(--border);
+    width: 100%;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #10b981);
+    width: 4%;
+    transition: width 0.25s ease;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">
+        <span class="brand-badge">Test 13 / 50</span>
+        <span>Missions, Portals, Polity, AI Impact Summit &amp; India–France — February 2026</span>
+      </div>
+      <div class="brand-sub">25 UPSC / BPSC Prelims Standard Questions &bull; Statements, Match, Pairs &amp; Option Elimination</div>
+    </div>
+    <div class="top-controls">
+      <select id="modeSelect" class="pill-select" title="Quiz Mode">
+        <option value="practice">Practice Mode (Instant Check)</option>
+        <option value="exam">Exam Mode (Submit at End)</option>
+      </select>
+      <select id="schemeSelect" class="pill-select" title="Marking Scheme">
+        <option value="bpsc">BPSC (+1 / -0.33)</option>
+        <option value="upsc">UPSC (+2 / -0.66)</option>
+        <option value="none">No Negative (+1 / 0)</option>
+      </select>
+      <button id="elimModeBtn" class="elim-toggle" title="Toggle direct tap-to-eliminate mode">
+        <span>✂</span> <span id="elimModeLabel">Eliminate Tool: OFF</span>
+      </button>
+      <div id="timerBtn" class="timer-pill" title="Click to Pause/Resume Timer">
+        <span>⏱</span> <span id="timerDisplay">30:00</span>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressFill"></div></div>
+
+<main id="quizView" class="container">
+  <!-- Question Area -->
+  <section class="card">
+    <div class="q-header">
+      <div class="q-num-wrap">
+        <span class="q-num" id="qNumber">Question 1 of 25</span>
+        <span class="tag tag-type" id="qType">Statement-Based</span>
+        <span class="tag tag-topic" id="qTopic">Schemes</span>
+        <span class="tag tag-tough" id="qDiff">Tough</span>
+      </div>
+      <button class="btn btn-review" id="markBtn">⚑ Mark for Review</button>
+    </div>
+
+    <div class="q-body">
+      <div class="q-stem" id="qStem"></div>
+
+      <div class="elim-hint">
+        <span><strong>✂ Option Elimination:</strong> Click <em>Eliminate</em> (or <strong>Right-Click</strong> any option) to cross out wrong choices before locking your answer.</span>
+        <button class="btn" id="clearElimBtn" style="padding:4px 9px;font-size:0.74rem;">Reset Eliminations</button>
+      </div>
+
+      <div class="options-list" id="optionsList"></div>
+
+      <div class="exp-box" id="expBox">
+        <div class="exp-header" id="expHeader">Explanation</div>
+        <div class="exp-body">
+          <div id="expText"></div>
+          <div class="elim-strategy" id="elimStrategy"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-footer">
+      <div class="btn-group">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="clearBtn">Clear Choice</button>
+      </div>
+      <div class="btn-group">
+        <button class="btn btn-success" id="checkBtn">Check Answer</button>
+        <button class="btn btn-primary" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="card">
+      <div class="side-title">
+        <span>Question Palette</span>
+        <span style="font-size:0.78rem;color:var(--text-muted);" id="liveScoreChip">Score: 0.00</span>
+      </div>
+
+      <div class="stats-mini">
+        <div class="stat-chip"><span class="val" id="statAns">0</span><span class="lbl">Attempted</span></div>
+        <div class="stat-chip"><span class="val" id="statLeft">25</span><span class="lbl">Remaining</span></div>
+        <div class="stat-chip"><span class="val" id="statMark">0</span><span class="lbl">Review</span></div>
+      </div>
+
+      <div class="palette-grid" id="paletteGrid"></div>
+
+      <div class="legend">
+        <div class="leg-item"><span class="dot" style="background:#15803d;"></span> Attempted / Correct</div>
+        <div class="leg-item"><span class="dot" style="background:#b91c1c;"></span> Incorrect (Practice)</div>
+        <div class="leg-item"><span class="dot" style="background:#6d28d9;"></span> Marked for Review</div>
+        <div class="leg-item"><span class="dot" style="background:var(--surface-2);border:1px solid var(--border);"></span> Unattempted</div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="btn btn-primary" id="submitTestBtn" style="width:100%;">📊 Submit &amp; View Analysis</button>
+        <button class="btn" id="resetTestBtn" style="width:100%;">↺ Restart Test 13</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Result Dashboard -->
+<section id="resultView">
+  <div class="score-hero">
+    <div>
+      <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#93c5fd;font-weight:700;">Test 13 — Final Scorecard</div>
+      <h2 style="font-size:1.55rem;margin:4px 0;">Missions, Portals, Polity, AI Impact Summit &amp; India–France — February 2026</h2>
+      <div style="font-size:0.88rem;color:#cbd5e1;" id="resMeta"></div>
+    </div>
+    <div style="text-align:right;">
+      <div class="score-big" id="resScore">0.00 / 25</div>
+      <div style="font-size:0.88rem;color:#e2e8f0;" id="resAccuracy">Accuracy: 0%</div>
+    </div>
+  </div>
+
+  <div class="result-grid">
+    <div class="res-card"><div class="num" style="color:var(--success);" id="resCorrect">0</div><div class="cap">Correct</div></div>
+    <div class="res-card"><div class="num" style="color:var(--danger);" id="resWrong">0</div><div class="cap">Incorrect</div></div>
+    <div class="res-card"><div class="num" style="color:var(--text-muted);" id="resSkip">0</div><div class="cap">Unattempted</div></div>
+    <div class="res-card"><div class="num" style="color:var(--primary);" id="resTime">00:00</div><div class="cap">Time Taken</div></div>
+    <div class="res-card"><div class="num" style="color:var(--warn);" id="resElims">0</div><div class="cap">Options Eliminated</div></div>
+  </div>
+
+  <div class="card" style="padding:18px;margin-bottom:20px;">
+    <h3 style="margin-bottom:12px;font-size:1rem;">Question-Type Performance Breakdown</h3>
+    <table class="breakdown-table" id="breakdownTable">
+      <thead><tr><th>Question Format</th><th>Total</th><th>Correct</th><th>Wrong</th><th>Accuracy</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+    <div class="filter-bar" id="filterBar" style="margin:0;">
+      <button class="btn btn-primary" data-filter="all">All (25)</button>
+      <button class="btn" data-filter="wrong">Incorrect</button>
+      <button class="btn" data-filter="correct">Correct</button>
+      <button class="btn" data-filter="skipped">Unattempted</button>
+      <button class="btn" data-filter="marked">Marked</button>
+    </div>
+    <div class="btn-group">
+      <button class="btn" id="backToQuizBtn">← Back to Quiz</button>
+      <button class="btn btn-danger" id="reattemptBtn">↺ Re-attempt Test 13</button>
+    </div>
+  </div>
+
+  <div id="reviewList" style="margin-top:16px;"></div>
+</section>
+
+<script>
+const QUESTIONS = [{"id": 1, "type": "Statement-Based", "topic": "Export Promotion Mission & Gyan Bharatam Mission", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding two flagship Central missions in news in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Under the <em>Export Promotion Mission (EPM)</em> (outlay ₹25,060 crore for 2025-26 to 2030-31), <em>Niryat Disha</em> serves as the trade-support arm (testing, certification, overseas warehousing, freight), and 7 more interventions launched on 20 February 2026 brought operational measures to 10 out of 11 planned.</li>\n            <li>The <em>Gyan Bharatam Mission</em> is dedicated to locating, protecting, and preserving India's ancient manuscripts across 5 verticals, with over 7.5 lakh manuscripts digitised as of February 2026.</li>\n            <li><em>Niryat Protsahan</em> is the non-financial warehousing arm of the Export Promotion Mission.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> EPM (₹25,060 cr, FY26–31) has <em>Niryat Disha</em> as its trade-support arm (10 of 11 interventions operational); <em>Gyan Bharatam Mission</em> preserves manuscripts across 5 verticals (&gt;7.5 lakh digitised).<br><strong>Statement 3 is incorrect:</strong> <em>Niryat Protsahan</em> is the <strong>financial arm</strong> (cheaper export credit &amp; credit guarantees), whereas warehousing/testing falls under <em>Niryat Disha</em>!", "elimination": "Statement 1 already assigns overseas warehousing to <em>Niryat Disha</em>, directly clashing with Statement 3! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 2, "type": "Analytical", "topic": "Culture & Heritage: Gyan Bharatam Mission Verticals", "difficulty": "Tough", "stem": "<p>The <strong>Gyan Bharatam Mission</strong> for preserving India's manuscripts operates across five designated verticals. Which of the following is <strong>NOT</strong> one of its five verticals?</p>", "options": ["Survey and Cataloguing; Conservation and Capacity Building", "Technology and Digitisation", "Linguistics and Translation; Research, Publication and Outreach", "Commercial Auctioning and Private Monetisation"], "answer": 3, "explanation": "<strong>Option (D) is NOT a vertical:</strong> The five verticals of Gyan Bharatam Mission are: (1) Survey and Cataloguing, (2) Conservation and Capacity Building, (3) Technology and Digitisation, (4) Linguistics and Translation, and (5) Research, Publication and Outreach.", "elimination": "Options (A), (B), and (C) account for 2 + 1 + 2 = <strong>all 5 verticals</strong>, and heritage preservation missions never have a 'Commercial Auctioning' vertical → (D)."}, {"id": 3, "type": "Statement-Based", "topic": "Public Health: Lymphatic Filariasis (MDA Campaign)", "difficulty": "Tough", "stem": "<p>With reference to the <strong>Mass Drug Administration (MDA) Campaign for Lymphatic Filariasis</strong> launched on 10 February 2026 across 12 endemic States, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Lymphatic filariasis (elephantiasis or <em>Hathipaon</em>) is transmitted by the female <em>Culex</em> mosquito.</li>\n            <li>India has set a national target to eliminate lymphatic filariasis as a public health problem by 2027, three years ahead of the global target of 2030.</li>\n            <li>Lymphatic filariasis is caused by a viral pathogen transmitted by the <em>Aedes aegypti</em> mosquito.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Spread by the female <strong><em>Culex</em> mosquito</strong>; India targets elimination by <strong>2027</strong> (ahead of the WHO global target of <strong>2030</strong>).<br><strong>Statement 3 is incorrect:</strong> Filariasis is caused by microscopic filarial worms (nematodes) spread by female <em>Culex</em> mosquitoes—<em>not</em> a virus spread by <em>Aedes aegypti</em> (which spreads dengue/chikungunya).", "elimination": "Statements 1 and 3 directly contradict each other on the mosquito vector (<em>Culex</em> vs <em>Aedes aegypti</em>)! Remembering <em>Culex</em> = Filariasis (and <em>Aedes</em> = Dengue) eliminates Statement 3 and knocks out (C) and (D)."}, {"id": 4, "type": "Match the Following", "topic": "New Missions, Campaigns & Operations (Feb 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Initiative / Campaign — February 2026)</strong> with <strong>List-II (Implementing Agency / Key Feature)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Initiative / Campaign)</th><th>List-II (Agency / Feature)</th></tr></thead>\n            <tbody>\n                <tr><td>A. State Innovation Mission (SIM) — 1st in Tripura (Agartala)</td><td>1. NHAI — continuous flowering stretches along National Highways for pollinators</td></tr>\n                <tr><td>B. Bee Corridors</td><td>2. CBI with Interpol &amp; 5 foreign agencies — searches in Delhi &amp; 9 States (incl. Bihar)</td></tr>\n                <tr><td>C. 'Badhna Hai Toh Yahan Judna Hai'</td><td>3. Atal Innovation Mission (AIM 2.0), NITI Aayog</td></tr>\n                <tr><td>D. Operation Cystrike</td><td>4. Skill India Digital Hub (SIDH) awareness drive; face: Amitabh Bachchan</td></tr>\n            </tbody>\n        </table>", "options": ["A-3, B-1, C-4, D-2", "A-3, B-4, C-1, D-2", "A-1, B-3, C-4, D-2", "A-3, B-1, C-2, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–3:</strong> Tripura became the 1st State to launch a State Innovation Mission (Agartala, 26 Feb 2026) under NITI Aayog's AIM 2.0.</li><li><strong>B–1:</strong> NHAI announced India's first-of-its-kind Bee Corridors (17 Feb 2026) to sustain honeybees &amp; pollinators along National Highways.</li><li><strong>C–4:</strong> <em>'Badhna Hai Toh Yahan Judna Hai'</em> promotes Skill India Digital Hub (SIDH) with Amitabh Bachchan as its face.</li><li><strong>D–2:</strong> CBI-led <em>Operation Cystrike</em> (with Interpol, USA, UK, Kuwait, Ireland, Singapore) targeted transnational cybercrime across Delhi &amp; 9 States including Bihar (30 Jan 2026).</li></ul>", "elimination": "Keyword matching makes this instant: <em>Bee</em> → pollinators (B–1, eliminates B & C) and <em>Cystrike</em> = Cyber strike → CBI/Interpol (D–2, eliminates D). Only (A) remains!"}, {"id": 5, "type": "Statement-Based", "topic": "Agri-Tech & BPSC Special: Bharat-VISTAAR", "difficulty": "Tough", "stem": "<p>With reference to <strong>Bharat-VISTAAR (Virtually Integrated System to Access Agricultural Resources)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>Announced in Union Budget 2026-27, it is a multilingual AI voice/chat tool integrating AgriStack digital registries and ICAR's package of practices, featuring a talking AI assistant named <em>Bharati</em>.</li>\n            <li>Phase 1 was launched on 17 February 2026 at Jaipur (Rajasthan) by Union Agriculture Minister Shivraj Singh Chouhan, connecting States including Maharashtra, Bihar, and Gujarat.</li>\n            <li>Bihar became the first State to adopt the official logo of Bharat-VISTAAR, with Bihar's farmers accessing it through the <em>Bihar Krishi</em> app.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three high-yield (and BPSC-special!) facts about <strong>Bharat-VISTAAR</strong> are exact:<br>1. Multilingual AI tool combining <strong>AgriStack + ICAR package of practices</strong>; AI voice assistant = <strong><em>Bharati</em></strong>.<br>2. Phase 1 launched at <strong>Jaipur (17 Feb 2026)</strong> by Shivraj Singh Chouhan (Maharashtra, Bihar, Gujarat connected).<br>3. <strong>Bihar</strong> is the <strong>1st State</strong> to adopt Bharat-VISTAAR's official logo (via <em>Bihar Krishi</em> app).", "elimination": "All details—AgriStack + ICAR, voice assistant <em>Bharati</em>, Jaipur launch, and Bihar's 1st-state logo adoption—are completely accurate → <strong>All three</strong>."}, {"id": 6, "type": "Pair-Based", "topic": "Digital Portals & Apps (February 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of Central Government portals/apps in February 2026 news:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Portal / App</th><th>Key Feature / Launch Details</th></tr></thead>\n            <tbody>\n                <tr><td>1. NIGRANI App</td><td>AI-based app monitoring PM Jan Vikas Karyakram (PMJVK); launched 19 Feb 2026 at Nalanda University, Rajgir by Kiren Rijiju</td></tr>\n                <tr><td>2. RAJMARG PRAVESH Portal</td><td>Online NOCs for access to National Highways (fuel stations, wayside amenities, connecting roads); upgraded 25 Feb 2026</td></tr>\n                <tr><td>3. PANKHUDI Portal</td><td>Non-cash contributions only, channelled to Mission Saksham Anganwadi &amp; Poshan 2.0, Mission Vatsalya, and Mission Shakti</td></tr>\n                <tr><td>4. India's National Highway Network (Feb 2026)</td><td>91,287 km (down from 1,46,572 km in March 2014)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> NIGRANI App (PMJVK monitoring) launched at <strong>Nalanda University, Rajgir (Bihar)</strong> by Union Minister Kiren Rijiju on 19 Feb 2026!</li><li><strong>Pair 2 (Correct):</strong> Upgraded RAJMARG PRAVESH portal (25 Feb 2026) processes online NH access NOCs.</li><li><strong>Pair 3 (Correct):</strong> PANKHUDI accepts <strong>only non-cash contributions</strong> for the 3 WCD missions (Saksham Anganwadi &amp; Poshan 2.0, Vatsalya, Shakti).</li><li><strong>Pair 4 (Incorrect):</strong> Reversed! India's National Highway network <strong>grew from 91,287 km (March 2014) to 1,46,572 km (February 2026)</strong>!</li></ul>", "elimination": "Highway length obviously expanded since 2014 (91,287 km → 1,46,572 km), never shrank! Spotting the reversal in Pair 4 eliminates 'All four pairs', locking <strong>Only three pairs</strong>."}, {"id": 7, "type": "Statement-Based", "topic": "Polity & Northeast: Frontier Nagaland Territorial Authority (FNTA)", "difficulty": "Tough", "stem": "<p>With reference to the agreement on the <strong>Frontier Nagaland Territorial Authority (FNTA)</strong> signed on 5 February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>It was signed by the Central Government, the Nagaland State Government, and the Eastern Nagaland Peoples' Organisation (ENPO).</li>\n            <li>It covers 6 eastern districts of Nagaland—Tuensang, Mon, Kiphire, Longleng, Noklak, and Shamator—with powers over 46 subjects devolved to it.</li>\n            <li>The creation of FNTA repeals Article 371(A) of the Constitution across these six eastern districts.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Tripartite agreement (Centre + Nagaland Govt + ENPO) on 5 Feb 2026 covering 6 eastern districts (Tuensang, Mon, Kiphire, Longleng, Noklak, Shamator) with 46 subjects.<br><strong>Statement 3 is incorrect:</strong> The agreement explicitly stipulates that <strong>Article 371(A)</strong> (protecting Naga customary law, land, and resources) <strong>is NOT affected</strong>!", "elimination": "Politically and constitutionally, no tripartite Nagaland agreement with ENPO could ever 'repeal Article 371(A)'—that protection is sacrosanct! Eliminating Statement 3 immediately knocks out (C) and (D)."}, {"id": 8, "type": "Statement-Based", "topic": "Polity & States: Manipur Governance & Appointments", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding political developments and appointments in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>President's Rule in Manipur (in force since 13 February 2025 following N. Biren Singh's resignation on 9 February 2025) was revoked on 4 February 2026, and Yumnam Khemchand Singh (Singjamei MLA and former Speaker) was sworn in as Chief Minister by Governor Ajay Kumar Bhalla.</li>\n            <li>Nemcha Kipgen and Losii Dikho were sworn in as Deputy Chief Ministers of Manipur, while Sunetra Pawar became the first woman Deputy Chief Minister of Maharashtra.</li>\n            <li>Prof. Balaraman Ravindran of IIT Madras was named on 4 February 2026 to the UN Secretary-General's 40-member scientific panel on Artificial Intelligence.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three polity and appointment developments from February 2026 are exact:<br>1. Manipur President's Rule revoked 4 Feb 2026; <strong>Yumnam Khemchand Singh</strong> sworn in by Governor Ajay Kumar Bhalla.<br>2. Manipur Deputy CMs: <strong>Nemcha Kipgen &amp; Losii Dikho</strong>; Maharashtra's 1st woman Deputy CM: <strong>Sunetra Pawar</strong>.<br>3. UN SG's 40-expert AI Scientific Panel: <strong>Prof. Balaraman Ravindran (IIT Madras)</strong>.", "elimination": "Check the institutional match: Prof. Balaraman Ravindran heads IIT Madras's AI research (exact!), and Governor Ajay Kumar Bhalla (former Union Home Secretary) administers Manipur → <strong>All three</strong>."}, {"id": 9, "type": "Assertion-Reason", "topic": "Supreme Court: Spectrum Ownership & IBC", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding the Supreme Court's landmark ruling of <strong>13 February 2026</strong> on telecom spectrum:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Telecom spectrum cannot be treated as an asset of a telecom company during corporate insolvency resolution or liquidation under the Insolvency and Bankruptcy Code (IBC).</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The Supreme Court held that telecom companies do not own spectrum, as it is a scarce natural resource owned by the people of India.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Because spectrum is a public natural resource owned by the people of India (held in public trust by the State) and never owned by private telcos, it cannot be folded into a defaulting telco's liquidation estate under the IBC.", "elimination": "Direct legal syllogism: A company's IBC liquidation estate can only include assets it <em>owns</em>. Since telcos do not own spectrum (Statement-II), it cannot be counted as their asset under IBC (Statement-I) → (A)."}, {"id": 10, "type": "Statement-Based", "topic": "Supreme Court, High Courts & Inter-State Disputes", "difficulty": "Tough", "stem": "<p>Consider the following judicial developments of February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On 2 February 2026, the Supreme Court directed the Centre to constitute an inter-State water disputes tribunal within a month to resolve the Pennaiyar river water dispute between Tamil Nadu and Karnataka.</li>\n            <li>On 3 February 2026, the Supreme Court Collegium approved 5 retired judges as ad hoc judges of the Allahabad High Court under Article 224A of the Constitution.</li>\n            <li>Under Article 224A, ad hoc judges of a High Court are drawn from serving Supreme Court judges temporarily deputed to High Courts.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> SC directed setting up a Pennaiyar River Water Disputes Tribunal (Tamil Nadu vs Karnataka) on 2 Feb 2026; SC Collegium approved 5 retired judges as ad hoc judges for Allahabad HC on 3 Feb 2026 under Article 224A.<br><strong>Statement 3 is incorrect:</strong> Statement 2 itself tells you Article 224A appoints <strong>retired High Court judges</strong> (not serving Supreme Court judges!) to sit and act as ad hoc High Court judges.", "elimination": "Laxmikanth Polity bedrock + self-contradiction between Statements 2 &amp; 3! Article 224A explicitly deals with <strong>retired judges</strong> (not serving SC judges). Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 11, "type": "Match the Following", "topic": "Committees & Commissions (February 2026)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Committee / Commission — February 2026)</strong> with <strong>List-II (Chairperson &amp; Mandate)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Committee / Commission)</th><th>List-II (Chairperson &amp; Mandate)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Commission of Inquiry on Manipur Violence (set up 2023)</td><td>1. Ajay Sawhney (former MeitY Secretary) — review Digital Locker Rules</td></tr>\n                <tr><td>B. High-Level Committee on Union–State Relations (Tamil Nadu)</td><td>2. Justice Balbir Singh Chauhan (replaced Justice Ajai Lamba)</td></tr>\n                <tr><td>C. High-Level Committee for Harmonization of Regulatory Framework of DigiLocker</td><td>3. Justice Kurian Joseph — tabled Part I in TN Assembly (18 Feb 2026)</td></tr>\n            </tbody>\n        </table>", "options": ["A-2, B-3, C-1", "A-3, B-2, C-1", "A-2, B-1, C-3", "A-1, B-3, C-2"], "answer": 0, "explanation": "<ul><li><strong>A–2:</strong> Justice Balbir Singh Chauhan (former SC judge) became Chair of the Manipur Violence Inquiry Commission after Justice Ajai Lamba resigned.</li><li><strong>B–3:</strong> Justice Kurian Joseph chaired TN's High-Level Committee on Union–State Relations (set up April 2025; Part I tabled 18 Feb 2026).</li><li><strong>C–1:</strong> Former MeitY Secretary Ajay Sawhney chairs the DigiLocker Regulatory Harmonization Committee.</li></ul>", "elimination": "Domain matching solves it cleanly: Former MeitY Secretary → DigiLocker digital wallet (<strong>C–1</strong>, eliminates C & D), and Justice Kurian Joseph → Tamil Nadu Union–State Relations Committee (<strong>B–3</strong>, eliminates B) → locks (A)."}, {"id": 12, "type": "Statement-Based", "topic": "Federalism: Justice Kurian Joseph Committee (Tamil Nadu)", "difficulty": "Tough", "stem": "<p>With reference to Part I of the report of Tamil Nadu's <strong>High-Level Committee on Union–State Relations</strong> (chaired by Justice Kurian Joseph, tabled on 18 February 2026), consider the following recommendations:</p>\n        <ol class=\"stmt-list\">\n            <li>The Governor of a State should be appointed from a panel of 3 names approved by the State Legislative Assembly, for a single 5-year term.</li>\n            <li>The subject of 'Education' should be restored to the State List (from the Concurrent List).</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Part I of the Justice Kurian Joseph Committee report (tabled in the Tamil Nadu Assembly on 18 Feb 2026) recommended: (i) appointing the Governor from a 3-name panel approved by the State Assembly for a single 5-year term, and (ii) returning Education to the State List (it was moved to the Concurrent List by the 42nd Constitutional Amendment Act, 1976).", "elimination": "Both recommendations align closely with Tamil Nadu's longstanding federalist stance (echoing the earlier Rajamannar Committee spirit on Governor reform and Education in the State List) → (C)."}, {"id": 13, "type": "Statement-Based", "topic": "India AI Impact Summit 2026 (New Delhi)", "difficulty": "Tough", "stem": "<p>Consider the following outcomes of the <strong>India AI Impact Summit 2026</strong> held in New Delhi in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>Leading global and Indian AI companies signed the voluntary <em>New Delhi Frontier AI Impact Commitments</em> for inclusive and responsible AI.</li>\n            <li>A Guinness World Record was set for the most pledges received in 24 hours for a responsible AI campaign (2,50,946 pledges).</li>\n            <li>IndiaAI Mission and Business Sweden signed a Statement of Intent for the Sweden–India Technology and Artificial Intelligence Corridor (SITAC).</li>\n            <li>India joined the USA-led <em>Pax Silica</em> coalition on 20 February 2026 by signing the Pax Silica Declaration at the Summit.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "Only three", "All four"], "answer": 3, "explanation": "All four landmark outcomes of the <strong>India AI Impact Summit 2026</strong> (New Delhi) are exact:<br>1. Voluntary <em>New Delhi Frontier AI Impact Commitments</em>.<br>2. Guinness World Record: <strong>2,50,946 pledges</strong> in 24 hours.<br>3. <strong>SITAC</strong> (Sweden–India Technology &amp; AI Corridor) — IndiaAI Mission + Business Sweden.<br>4. <strong>Pax Silica Declaration</strong> signed by India on 20 Feb 2026.", "elimination": "Every institutional pairing (IndiaAI + Business Sweden = SITAC; US-led Pax Silica signed 20 Feb at New Delhi; 2.5L+ pledges Guinness record) is crisp and consistent → <strong>All four</strong>."}, {"id": 14, "type": "Assertion-Reason", "topic": "Geopolitics & Critical Tech: Pax Silica", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding <strong>Pax Silica</strong>, which India joined on 20 February 2026:</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> Originally launched in Washington on 12 December 2025, Pax Silica is a USA-led international coalition aimed at securing the 'silicon stack'—comprising critical minerals, semiconductor chips, and AI systems.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> The term 'Silica' refers to silicon dioxide, the foundational raw material used to manufacture semiconductor wafers that power modern AI computing systems.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 0, "explanation": "<strong>Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I.</strong> Naming the US-led critical minerals–chips–AI coalition <em>Pax Silica</em> (echoing <em>Pax Romana</em> / <em>Pax Americana</em>) directly reflects the centrality of silica/silicon in the global semiconductor and AI supply chain.", "elimination": "Verify both facts (launched Washington 12 Dec 2025, India joined 20 Feb 2026, silicon stack = critical minerals + chips + AI → eliminates C and D). Silica being the basis of silicon chips directly explains the coalition's name and scope → (A)."}, {"id": 15, "type": "Statement-Based", "topic": "India–France Special Global Strategic Partnership (Feb 2026)", "difficulty": "Tough", "stem": "<p>With reference to French President <strong>Emmanuel Macron's visit to India (17–19 February 2026)</strong>, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>India and France elevated their bilateral relationship to a 'Special Global Strategic Partnership', and PM Modi and President Macron inaugurated the <em>India–France Year of Innovation 2026</em> in Mumbai on 17 February.</li>\n            <li>During the visit, both nations renewed their Defence Cooperation Agreement for 10 years, signed an Amending Protocol to the 1992 Double Taxation Avoidance Convention, and launched the Indo-French Centre for AI in Health at AIIMS, New Delhi.</li>\n            <li>Bharat Electronics Limited (BEL) and France's Safran agreed to a joint venture to manufacture <em>HAMMER</em> missiles in India, alongside the 6th India–France Annual Defence Dialogue held in Bengaluru on 17 February.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three major outcomes of President Emmanuel Macron's February 2026 visit are exact:<br>1. Elevated to <strong>Special Global Strategic Partnership</strong>; Year of Innovation 2026 opened at Mumbai (17 Feb).<br>2. 10-year Defence Cooperation renewal; 1992 DTAC Amending Protocol; Indo-French Centre for AI in Health at AIIMS, New Delhi.<br>3. <strong>BEL–Safran JV for HAMMER missiles</strong>; 6th Annual Defence Dialogue at Bengaluru (17 Feb).", "elimination": "Check the defence PSU &amp; OEM link: Safran manufactures the AASM <strong>HAMMER</strong> precision-guided munition used on India's Rafale jets, and BEL is headquartered in Bengaluru (where the 6th Defence Dialogue was held!). All three hold → <strong>All three</strong>."}, {"id": 16, "type": "Pair-Based", "topic": "International Summits, Visits & Partnerships (Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs from February 2026 International Current Affairs:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Event / Visit</th><th>Key Outcome / Report</th></tr></thead>\n            <tbody>\n                <tr><td>1. 62nd Munich Security Conference (13–15 Feb 2026)</td><td>Munich Security Report 2026 titled <em>'Under Destruction'</em>; EAM S. Jaishankar &amp; FM Nirmala Sitharaman spoke</td></tr>\n                <tr><td>2. Crown Prince of Abu Dhabi (Sheikh Khaled bin Mohamed bin Zayed Al Nahyan) visit (18–19 Feb 2026)</td><td>Term sheet finalised for supercomputer cluster in India (C-DAC + UAE's G42 + MBZUAI)</td></tr>\n                <tr><td>3. Operation Cystrike (30 Jan 2026)</td><td>CBI-led transnational cybercrime crackdown with Interpol across Delhi &amp; 9 States including Bihar</td></tr>\n                <tr><td>4. 6th India–France Annual Defence Dialogue (17 Feb 2026)</td><td>Held in Paris between the two Foreign Ministers</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> 62nd MSC (Munich, 13–15 Feb 2026) report = <em>'Under Destruction'</em>; Jaishankar &amp; Sitharaman addressed it.</li><li><strong>Pair 2 (Correct):</strong> Crown Prince Sheikh Khaled visited for AI Impact Summit; supercomputer cluster term sheet between C-DAC, G42, and Mohamed Bin Zayed University of AI (MBZUAI).</li><li><strong>Pair 3 (Correct):</strong> CBI's Operation Cystrike searched Delhi &amp; 9 States (Bihar included).</li><li><strong>Pair 4 (Incorrect):</strong> Double error! The 6th India–France Annual Defence Dialogue was held in <strong>Bengaluru</strong> (not Paris) between the two <strong>Defence Ministers</strong> (not Foreign Ministers)!</li></ul>", "elimination": "A 'Defence Dialogue' is chaired by <strong>Defence Ministers</strong> (not Foreign Ministers), and it took place in <strong>Bengaluru</strong> during Macron's India visit! Catching Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 17, "type": "Analytical", "topic": "Polity & Geography: 6 Districts of Eastern Nagaland (FNTA)", "difficulty": "Tough", "stem": "<p>The <strong>Frontier Nagaland Territorial Authority (FNTA)</strong> agreement (5 February 2026) covers six eastern districts of Nagaland. Which of the following districts is <strong>NOT</strong> one of those six eastern districts?</p>", "options": ["Tuensang and Mon", "Kiphire and Longleng", "Noklak and Shamator", "Kohima and Dimapur"], "answer": 3, "explanation": "<strong>Option (D) is NOT included:</strong> The 6 eastern Nagaland districts covered under FNTA are <strong>Tuensang, Mon, Kiphire, Longleng, Noklak, and Shamator</strong>. <strong>Kohima</strong> (state capital) and <strong>Dimapur</strong> (commercial hub) lie in western/southern Nagaland, not eastern Nagaland.", "elimination": "Count the districts in Options (A), (B), and (C): 2 + 2 + 2 = <strong>all 6 eastern districts</strong>! Plus Kohima (capital) and Dimapur are western Nagaland's main centres → (D)."}, {"id": 18, "type": "Statement-Based", "topic": "WCD Portal: PANKHUDI & Bihar Connect (NIGRANI)", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding two Central digital platforms featured in February 2026:</p>\n        <ol class=\"stmt-list\">\n            <li>On the <em>PANKHUDI</em> portal (launched 8 January 2026), individuals, NGOs, corporates, and NRIs can contribute to women and child development exclusively through non-cash modes, supporting Mission Saksham Anganwadi &amp; Poshan 2.0, Mission Vatsalya, and Mission Shakti.</li>\n            <li>The AI-based <em>NIGRANI App</em>, launched at Nalanda University (Rajgir, Bihar) on 19 February 2026 by Union Minister Kiren Rijiju, monitors infrastructure works under the PM Jan Vikas Karyakram (PMJVK) in minority-concentration areas.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> <em>PANKHUDI</em> takes strictly non-cash contributions for WCD's three umbrella missions (Poshan 2.0, Vatsalya, Shakti), while <em>NIGRANI App</em> (launched at Nalanda University, Rajgir by Minority Affairs Minister Kiren Rijiju) monitors PMJVK assets.", "elimination": "Check the exact WCD mission trio (Poshan 2.0, Vatsalya, Shakti) and the minister–scheme fit (Kiren Rijiju = Minority Affairs → PMJVK). Both statements are 100% accurate → (C)."}, {"id": 19, "type": "Statement-Based", "topic": "State Innovation Mission & Bee Corridors", "difficulty": "Moderate", "stem": "<p>Consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>On 26 February 2026, Tripura became the first State to get a State Innovation Mission (SIM), launched at Agartala by NITI Aayog's Atal Innovation Mission under AIM 2.0.</li>\n            <li>On 17 February 2026, NHAI announced India's first 'Bee Corridors'—continuous stretches of flowering trees and plants along National Highways to provide year-round nectar and pollen to honeybees and pollinators.</li>\n            <li>Bee Corridors are being implemented solely by the Ministry of Agriculture and Farmers Welfare without involvement of NHAI.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explanation": "<strong>Statements 1 and 2 are correct:</strong> Tripura launched India's first SIM under AIM 2.0 (26 Feb 2026); NHAI announced Bee Corridors along National Highways (17 Feb 2026).<br><strong>Statement 3 is incorrect:</strong> Directly contradicts Statement 2—Bee Corridors are an <strong>NHAI</strong> initiative along National Highways!", "elimination": "Statements 2 and 3 cannot both be true (NHAI initiative vs 'without involvement of NHAI'), and 'solely' is a classic red flag! Eliminating Statement 3 knocks out (C) and (D)."}, {"id": 20, "type": "Analytical", "topic": "Cybercrime: Operation Cystrike Partner Countries", "difficulty": "Tough", "stem": "<p><strong>Operation Cystrike</strong>, the CBI-led crackdown on transnational cybercrime networks (searches on 30 January 2026 across Delhi and 9 States including Bihar), was coordinated with Interpol and agencies of five partner countries. Which of the following countries was <strong>NOT</strong> among those five partner nations?</p>", "options": ["United States and United Kingdom", "Kuwait and Ireland", "Singapore", "Russia and North Korea"], "answer": 3, "explanation": "<strong>Option (D) is NOT included:</strong> CBI ran Operation Cystrike jointly with Interpol and law-enforcement agencies of <strong>the USA, the UK, Kuwait, Ireland, and Singapore</strong>.", "elimination": "Count the countries in Options (A), (B), and (C): 2 + 2 + 1 = <strong>5 partner countries</strong>! Plus North Korea does not cooperate with CBI/Interpol/USA on transnational cybercrime crackdowns → (D)."}, {"id": 21, "type": "Statement-Based", "topic": "Inter-State Water Dispute: Pennaiyar River", "difficulty": "Moderate", "stem": "<p>With reference to the <strong>Pennaiyar (Thenpennai / Ponnaiyar) river water dispute</strong>, in news on 2 February 2026, consider the following statements:</p>\n        <ol class=\"stmt-list\">\n            <li>The dispute is primarily between Tamil Nadu and Karnataka over sharing the waters of the Pennaiyar river.</li>\n            <li>On 2 February 2026, the Supreme Court directed the Central Government to set up an inter-State water disputes tribunal within one month.</li>\n        </ol>\n        <p class=\"q-ask\">Which of the statements given above is/are correct?</p>", "options": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"], "answer": 2, "explanation": "<strong>Both 1 and 2 are correct.</strong> Originating in the Nandi Hills of Karnataka and flowing through Tamil Nadu (into the Bay of Bengal), the Pennaiyar river is the subject of a dispute between Karnataka and Tamil Nadu, for which the SC directed the Centre (2 Feb 2026) to constitute an Inter-State River Water Disputes Tribunal within a month.", "elimination": "South Indian river geography confirms Pennaiyar flows from Karnataka into Tamil Nadu (distinguishing it from Mahadayi = Goa/Karnataka or Vansadhara = Odisha/AP). Both statements are exact → (C)."}, {"id": 22, "type": "Pair-Based", "topic": "AI & Global Tech Corridors (Feb 2026)", "difficulty": "Tough", "stem": "<p>Consider the following pairs of February 2026 AI &amp; Tech partnerships and their exact partners:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>Initiative / Partnership</th><th>Partners</th></tr></thead>\n            <tbody>\n                <tr><td>1. SITAC (Sweden–India Tech &amp; AI Corridor)</td><td>IndiaAI Mission and Business Sweden</td></tr>\n                <tr><td>2. Supercomputer Cluster in India (term sheet, Feb 2026)</td><td>C-DAC, UAE's G42, and Mohamed Bin Zayed University of AI</td></tr>\n                <tr><td>3. Indo-French Centre for AI in Health</td><td>Launched at AIIMS, New Delhi</td></tr>\n                <tr><td>4. HAMMER Missiles Joint Venture in India</td><td>HAL and Lockheed Martin (USA)</td></tr>\n            </tbody>\n        </table>\n        <p class=\"q-ask\">How many of the pairs given above are correctly matched?</p>", "options": ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"], "answer": 2, "explanation": "<ul><li><strong>Pair 1 (Correct):</strong> SITAC = IndiaAI Mission + Business Sweden.</li><li><strong>Pair 2 (Correct):</strong> India–UAE supercomputer cluster = C-DAC + G42 + MBZUAI.</li><li><strong>Pair 3 (Correct):</strong> Indo-French Centre for AI in Health launched at AIIMS, New Delhi.</li><li><strong>Pair 4 (Incorrect):</strong> HAMMER missiles are <strong>French</strong> (by <strong>Safran</strong>), and the Indian JV partner is <strong>Bharat Electronics Limited (BEL)</strong>—not HAL and Lockheed Martin!</li></ul>", "elimination": "HAMMER is France's Safran munition (for Rafale), partnered with <strong>BEL</strong> during Macron's visit—not US firm Lockheed Martin! Eliminating Pair 4 leaves <strong>Only three pairs</strong>."}, {"id": 23, "type": "Assertion-Reason", "topic": "Digital Governance & Highway Access: RAJMARG PRAVESH", "difficulty": "Moderate", "stem": "<p>Consider the following statements regarding the upgraded <strong>RAJMARG PRAVESH portal</strong> (25 February 2026):</p>\n        <div class=\"stmt-box\"><strong>Statement-I:</strong> The RAJMARG PRAVESH portal provides an online platform for obtaining No Objection Certificates (NOCs) for access permissions to National Highways, including fuel stations, wayside amenities, private properties, and connecting roads.</div>\n        <div class=\"stmt-box\"><strong>Statement-II:</strong> India's National Highway network has expanded significantly from 91,287 km in March 2014 to 1,46,572 km in February 2026.</div>\n        <p class=\"q-ask\">Which one of the following is correct in respect of the above statements?</p>", "options": ["Both Statement-I and Statement-II are correct and Statement-II explains Statement-I", "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I", "Statement-I is correct, but Statement-II is incorrect", "Statement-I is incorrect, but Statement-II is correct"], "answer": 1, "explanation": "Both statements are factually correct (RAJMARG PRAVESH processes online NH access NOCs; NH length expanded from 91,287 km to 1,46,572 km). However, Statement-II states the historical expansion of highway length rather than directly explaining the specific NOC categories covered by RAJMARG PRAVESH in Statement-I.", "elimination": "Decode the Hindi name: <em>Rajmarg Pravesh</em> = Highway Entry/Access (Statement-I is clearly true), and NH network growth 91k → 1.46L km is exact (Statement-II is true). No direct causal link → (B)."}, {"id": 24, "type": "Statement-Based", "topic": "Constitutional Articles in February 2026 News", "difficulty": "Tough", "stem": "<p>Consider the following statements regarding constitutional articles featured in February 2026 current affairs:</p>\n        <ol class=\"stmt-list\">\n            <li>Article 371(A) of the Constitution protects Naga customary law, land, and resources in Nagaland, and remains unaffected by the Frontier Nagaland Territorial Authority (FNTA) agreement.</li>\n            <li>Article 224A of the Constitution empowers the appointment of retired judges to sit and act as ad hoc judges of a High Court (invoked for 5 retired judges at Allahabad High Court on 3 February 2026).</li>\n            <li>In Manipur, President's Rule under Article 356 remained in force for nearly one year—from 13 February 2025 until its revocation on 4 February 2026.</li>\n        </ol>\n        <p class=\"q-ask\">How many of the statements given above are correct?</p>", "options": ["Only one", "Only two", "All three", "None"], "answer": 2, "explanation": "All three constitutional connections are completely accurate:<br>1. <strong>Article 371(A):</strong> Special provision for Nagaland, unaffected by FNTA.<br>2. <strong>Article 224A:</strong> Appointment of retired judges as ad hoc High Court judges (5 approved for Allahabad HC).<br>3. <strong>Manipur President's Rule:</strong> 13 Feb 2025 to 4 Feb 2026 (just under 1 year).", "elimination": "Check both Laxmikanth articles (371A = Nagaland; 224A = retired HC judges as ad hoc judges) and the exact Manipur dates (13 Feb 2025 → 4 Feb 2026 = ~11.7 months). All three hold → <strong>All three</strong>."}, {"id": 25, "type": "Match the Following", "topic": "High-Yield Places & Persons Revision (Test 13)", "difficulty": "Moderate", "stem": "<p>Match <strong>List-I (Person / Place in February 2026 News)</strong> with <strong>List-II (Exact Role / Significance)</strong>:</p>\n        <table class=\"match-table\">\n            <thead><tr><th>List-I (Person / Place)</th><th>List-II (Role / Significance)</th></tr></thead>\n            <tbody>\n                <tr><td>A. Sunetra Pawar</td><td>1. First woman Deputy Chief Minister of Maharashtra</td></tr>\n                <tr><td>B. Yumnam Khemchand Singh</td><td>2. Newly sworn-in Chief Minister of Manipur (Singjamei MLA)</td></tr>\n                <tr><td>C. Nalanda University, Rajgir</td><td>3. Venue for launch of AI-based NIGRANI App (PMJVK monitoring)</td></tr>\n                <tr><td>D. Jaipur (Rajasthan)</td><td>4. Venue for Phase 1 launch of Bharat-VISTAAR agri-AI tool</td></tr>\n            </tbody>\n        </table>", "options": ["A-1, B-2, C-3, D-4", "A-2, B-1, C-3, D-4", "A-1, B-2, C-4, D-3", "A-1, B-3, C-2, D-4"], "answer": 0, "explanation": "<ul><li><strong>A–1:</strong> Sunetra Pawar became Maharashtra's first woman Deputy CM.</li><li><strong>B–2:</strong> Yumnam Khemchand Singh became Chief Minister of Manipur on 4 Feb 2026.</li><li><strong>C–3:</strong> NIGRANI App launched at Nalanda University, Rajgir on 19 Feb 2026.</li><li><strong>D–4:</strong> Bharat-VISTAAR Phase 1 launched at Jaipur on 17 Feb 2026.</li></ul>", "elimination": "Surname &amp; regional cues lock A–1 (Pawar → Maharashtra, eliminates B) and B–2 (Yumnam → Manipur, eliminates D). Remembering NIGRANI was launched at Nalanda University (C–3, eliminates C) confirms (A)."}];
+const STORAGE_KEY = "upsc_bpsc_quiz_state_test_13";
+const LETTERS = ["A", "B", "C", "D"];
+
+let state = {
+  current: 0,
+  mode: "practice",
+  scheme: "bpsc",
+  answers: {},       // qId -> selected option index
+  checked: {},       // qId -> boolean (revealed in practice mode)
+  eliminated: {},    // qId -> array of eliminated option indices
+  marked: {},        // qId -> boolean
+  elimToolMode: false,
+  submitted: false,
+  elapsedSec: 0,
+  timerPaused: false,
+  theme: "light"
+};
+
+// Load saved state
+try {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) state = Object.assign(state, JSON.parse(saved));
+} catch(e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+function getMarking() {
+  if (state.scheme === "upsc") return { pos: 2, neg: 2/3, label: "UPSC (+2 / -0.66)", max: QUESTIONS.length * 2 };
+  if (state.scheme === "none") return { pos: 1, neg: 0, label: "No Negative (+1 / 0)", max: QUESTIONS.length };
+  return { pos: 1, neg: 1/3, label: "BPSC (+1 / -0.33)", max: QUESTIONS.length };
+}
+
+function computeScore(onlyCheckedInPractice = false) {
+  const m = getMarking();
+  let correct = 0, wrong = 0, skipped = 0;
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const allow = !onlyCheckedInPractice || state.submitted || state.mode === "exam" || state.checked[q.id];
+    if (ans === undefined || !allow) {
+      skipped++;
+    } else if (ans === q.answer) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+  const score = correct * m.pos - wrong * m.neg;
+  return { correct, wrong, skipped, score, max: m.max };
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+// Timer loop
+const EXAM_DURATION = 30 * 60;
+setInterval(() => {
+  if (state.submitted || state.timerPaused) return;
+  state.elapsedSec++;
+  updateTimerUI();
+  if (state.mode === "exam" && state.elapsedSec >= EXAM_DURATION) {
+    submitTest();
+  }
+  if (state.elapsedSec % 5 === 0) saveState();
+}, 1000);
+
+function updateTimerUI() {
+  const el = document.getElementById("timerDisplay");
+  if (state.mode === "exam") {
+    const rem = Math.max(0, EXAM_DURATION - state.elapsedSec);
+    el.textContent = formatTime(rem) + (state.timerPaused ? " ⏸" : "");
+  } else {
+    el.textContent = formatTime(state.elapsedSec) + (state.timerPaused ? " ⏸" : "");
+  }
+}
+
+function toggleEliminate(qId, idx) {
+  const q = QUESTIONS.find(x => x.id === qId);
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (!state.eliminated[qId]) state.eliminated[qId] = [];
+  const pos = state.eliminated[qId].indexOf(idx);
+  if (pos === -1) {
+    state.eliminated[qId].push(idx);
+    if (state.answers[qId] === idx) delete state.answers[qId];
+  } else {
+    state.eliminated[qId].splice(pos, 1);
+  }
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function selectOption(qId, idx) {
+  if (state.submitted || (state.mode === "practice" && state.checked[qId])) return;
+  if (state.elimToolMode) {
+    toggleEliminate(qId, idx);
+    return;
+  }
+  const elims = state.eliminated[qId] || [];
+  if (elims.includes(idx)) return; // Prevent selecting an eliminated option
+  state.answers[qId] = idx;
+  saveState();
+  renderQuestion();
+  renderPalette();
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+  const selected = state.answers[q.id];
+  const elims = state.eliminated[q.id] || [];
+
+  document.getElementById("qNumber").textContent = `Question ${state.current + 1} of ${QUESTIONS.length}`;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qTopic").textContent = q.topic;
+  const diffEl = document.getElementById("qDiff");
+  diffEl.textContent = q.difficulty;
+  diffEl.className = "tag " + (q.difficulty === "Tough" ? "tag-tough" : "tag-mod");
+  document.getElementById("qStem").innerHTML = q.stem;
+
+  const markBtn = document.getElementById("markBtn");
+  markBtn.classList.toggle("active", !!state.marked[q.id]);
+  markBtn.textContent = state.marked[q.id] ? "⚑ Marked for Review" : "⚑ Mark for Review";
+
+  const optList = document.getElementById("optionsList");
+  optList.innerHTML = "";
+  q.options.forEach((optText, idx) => {
+    const row = document.createElement("div");
+    row.className = "opt-row";
+    const isElim = elims.includes(idx);
+    if (isElim) row.classList.add("eliminated");
+    if (selected === idx) row.classList.add("selected");
+    if (isRevealed) {
+      if (idx === q.answer) row.classList.add("correct");
+      else if (selected === idx && selected !== q.answer) row.classList.add("wrong");
+    }
+
+    const main = document.createElement("div");
+    main.className = "opt-main";
+    main.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span class="opt-text">${optText}</span>`;
+    main.addEventListener("click", () => selectOption(q.id, idx));
+    main.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      toggleEliminate(q.id, idx);
+    });
+
+    const elimBtn = document.createElement("button");
+    elimBtn.className = "opt-elim-btn";
+    elimBtn.type = "button";
+    elimBtn.innerHTML = isElim ? "↺ Restore" : "✕ Eliminate";
+    elimBtn.disabled = isRevealed;
+    elimBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEliminate(q.id, idx);
+    });
+
+    row.appendChild(main);
+    row.appendChild(elimBtn);
+    optList.appendChild(row);
+  });
+
+  // Explanation box
+  const expBox = document.getElementById("expBox");
+  const expHeader = document.getElementById("expHeader");
+  if (isRevealed) {
+    expBox.classList.add("show");
+    if (selected === q.answer) {
+      expHeader.className = "exp-header ok";
+      expHeader.textContent = `✓ Correct! Answer: (${LETTERS[q.answer]})`;
+    } else if (selected !== undefined) {
+      expHeader.className = "exp-header bad";
+      expHeader.textContent = `✕ Incorrect — Your choice: (${LETTERS[selected]}) | Correct Answer: (${LETTERS[q.answer]})`;
+    } else {
+      expHeader.className = "exp-header info";
+      expHeader.textContent = `ℹ Unattempted — Correct Answer: (${LETTERS[q.answer]})`;
+    }
+    document.getElementById("expText").innerHTML = q.explanation;
+    document.getElementById("elimStrategy").innerHTML = `<strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}`;
+  } else {
+    expBox.classList.remove("show");
+  }
+
+  // Footer controls
+  document.getElementById("prevBtn").disabled = state.current === 0;
+  document.getElementById("nextBtn").textContent = state.current === QUESTIONS.length - 1 ? "Finish →" : "Next →";
+  const checkBtn = document.getElementById("checkBtn");
+  checkBtn.style.display = state.mode === "practice" && !state.submitted ? "inline-block" : "none";
+  checkBtn.disabled = !!state.checked[q.id];
+  document.getElementById("clearBtn").disabled = isRevealed || selected === undefined;
+  document.getElementById("clearElimBtn").disabled = isRevealed || elims.length === 0;
+
+  // Progress bar
+  const attemptedCount = Object.keys(state.answers).length;
+  document.getElementById("progressFill").style.width = `${Math.max(4, (attemptedCount / QUESTIONS.length) * 100)}%`;
+}
+
+function renderPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  let attempted = 0, marked = 0;
+
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.textContent = q.id;
+    const ans = state.answers[q.id];
+    const isMarked = !!state.marked[q.id];
+    const isRevealed = state.submitted || (state.mode === "practice" && state.checked[q.id]);
+
+    if (ans !== undefined) attempted++;
+    if (isMarked) marked++;
+
+    if (idx === state.current) btn.classList.add("current");
+
+    if (isRevealed && ans !== undefined) {
+      btn.classList.add(ans === q.answer ? "answered" : "wrong-ans");
+    } else if (ans !== undefined && isMarked) {
+      btn.classList.add("ans-marked");
+    } else if (ans !== undefined) {
+      btn.classList.add("answered");
+    } else if (isMarked) {
+      btn.classList.add("marked");
+    }
+
+    btn.addEventListener("click", () => {
+      state.current = idx;
+      saveState();
+      renderQuestion();
+      renderPalette();
+    });
+    grid.appendChild(btn);
+  });
+
+  document.getElementById("statAns").textContent = attempted;
+  document.getElementById("statLeft").textContent = QUESTIONS.length - attempted;
+  document.getElementById("statMark").textContent = marked;
+
+  const sc = computeScore(true);
+  const chip = document.getElementById("liveScoreChip");
+  if (state.mode === "exam" && !state.submitted) {
+    chip.textContent = "Exam Mode";
+  } else {
+    chip.textContent = `Score: ${sc.score.toFixed(2)} / ${sc.max}`;
+  }
+}
+
+function submitTest() {
+  state.submitted = true;
+  saveState();
+  showResults("all");
+}
+
+function showResults(filter = "all") {
+  document.getElementById("quizView").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  const sc = computeScore(false);
+  const m = getMarking();
+  const attempted = sc.correct + sc.wrong;
+  const acc = attempted ? ((sc.correct / attempted) * 100).toFixed(1) : "0.0";
+  let totalElims = 0;
+  Object.values(state.eliminated).forEach(arr => totalElims += arr.length);
+
+  document.getElementById("resScore").textContent = `${sc.score.toFixed(2)} / ${sc.max}`;
+  document.getElementById("resAccuracy").textContent = `Accuracy: ${acc}% (${attempted}/${QUESTIONS.length} attempted)`;
+  document.getElementById("resMeta").textContent = `Marking Scheme: ${m.label} | Mode: ${state.mode.toUpperCase()}`;
+  document.getElementById("resCorrect").textContent = sc.correct;
+  document.getElementById("resWrong").textContent = sc.wrong;
+  document.getElementById("resSkip").textContent = sc.skipped;
+  document.getElementById("resTime").textContent = formatTime(state.elapsedSec);
+  document.getElementById("resElims").textContent = totalElims;
+
+  // Type breakdown
+  const types = {};
+  QUESTIONS.forEach(q => {
+    if (!types[q.type]) types[q.type] = { total: 0, correct: 0, wrong: 0 };
+    types[q.type].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) types[q.type].correct++;
+    else if (ans !== undefined) types[q.type].wrong++;
+  });
+  const tbody = document.querySelector("#breakdownTable tbody");
+  tbody.innerHTML = "";
+  Object.entries(types).forEach(([t, d]) => {
+    const att = d.correct + d.wrong;
+    const a = att ? ((d.correct / att) * 100).toFixed(0) + "%" : "—";
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td><strong>${t}</strong></td><td>${d.total}</td><td style="color:var(--success);font-weight:700;">${d.correct}</td><td style="color:var(--danger);font-weight:700;">${d.wrong}</td><td>${a}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Filter buttons
+  document.querySelectorAll("#filterBar button").forEach(b => {
+    b.className = b.dataset.filter === filter ? "btn btn-primary" : "btn";
+  });
+
+  // Render Review List
+  const reviewList = document.getElementById("reviewList");
+  reviewList.innerHTML = "";
+  QUESTIONS.forEach(q => {
+    const ans = state.answers[q.id];
+    const isCorrect = ans === q.answer;
+    const isWrong = ans !== undefined && ans !== q.answer;
+    const isSkipped = ans === undefined;
+    const isMarked = !!state.marked[q.id];
+
+    if (filter === "correct" && !isCorrect) return;
+    if (filter === "wrong" && !isWrong) return;
+    if (filter === "skipped" && !isSkipped) return;
+    if (filter === "marked" && !isMarked) return;
+
+    const statusBadge = isCorrect
+      ? `<span class="tag" style="background:var(--success-bg);color:var(--success);">✓ Correct</span>`
+      : isWrong
+      ? `<span class="tag" style="background:var(--danger-bg);color:var(--danger);">✕ Incorrect (Your: ${LETTERS[ans]})</span>`
+      : `<span class="tag" style="background:var(--surface-2);color:var(--text-muted);">○ Unattempted</span>`;
+
+    const optsHtml = q.options.map((o, idx) => {
+      let style = "padding:6px 10px;border-radius:6px;margin:4px 0;font-size:0.9rem;border:1px solid var(--border);";
+      if (idx === q.answer) style += "background:var(--success-bg);border-color:var(--success);font-weight:700;";
+      else if (idx === ans) style += "background:var(--danger-bg);border-color:var(--danger);";
+      return `<div style="${style}"><strong>(${LETTERS[idx]})</strong> ${o}</div>`;
+    }).join("");
+
+    const div = document.createElement("div");
+    div.className = "review-item";
+    div.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <div><strong>Q${q.id}.</strong> <span class="tag tag-type">${q.type}</span> <span class="tag tag-topic">${q.topic}</span></div>
+        <div>${statusBadge}</div>
+      </div>
+      <div class="q-stem" style="font-size:0.95rem;">${q.stem}</div>
+      <div style="margin:10px 0;">${optsHtml}</div>
+      <div style="background:var(--surface-2);padding:12px 14px;border-radius:8px;font-size:0.88rem;margin-top:10px;">
+        <div><strong>Explanation:</strong> ${q.explanation}</div>
+        <div class="elim-strategy"><strong>🎯 Option Elimination Strategy:</strong> ${q.elimination}</div>
+      </div>
+    `;
+    reviewList.appendChild(div);
+  });
+
+  if (!reviewList.children.length) {
+    reviewList.innerHTML = `<div class="review-item" style="text-align:center;color:var(--text-muted);">No questions match this filter.</div>`;
+  }
+}
+
+function resetQuiz() {
+  if (!confirm("Restart Test 13? All your answers, eliminations, and timer will be reset.")) return;
+  const keepTheme = state.theme;
+  const keepMode = state.mode;
+  const keepScheme = state.scheme;
+  state = {
+    current: 0, mode: keepMode, scheme: keepScheme,
+    answers: {}, checked: {}, eliminated: {}, marked: {},
+    elimToolMode: false, submitted: false, elapsedSec: 0, timerPaused: false, theme: keepTheme
+  };
+  saveState();
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  syncControls();
+  renderQuestion();
+  renderPalette();
+}
+
+function syncControls() {
+  document.getElementById("modeSelect").value = state.mode;
+  document.getElementById("schemeSelect").value = state.scheme;
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  const elimBtn = document.getElementById("elimModeBtn");
+  elimBtn.classList.toggle("active", state.elimToolMode);
+  document.getElementById("elimModeLabel").textContent = state.elimToolMode ? "Eliminate Tool: ON" : "Eliminate Tool: OFF";
+  updateTimerUI();
+}
+
+// Event Listeners
+document.getElementById("prevBtn").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; saveState(); renderQuestion(); renderPalette(); }
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  if (state.current < QUESTIONS.length - 1) {
+    state.current++; saveState(); renderQuestion(); renderPalette();
+  } else {
+    submitTest();
+  }
+});
+document.getElementById("checkBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.checked[q.id] = true;
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  delete state.answers[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("clearElimBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.eliminated[q.id] = [];
+  saveState();
+  renderQuestion();
+});
+document.getElementById("markBtn").addEventListener("click", () => {
+  const q = QUESTIONS[state.current];
+  state.marked[q.id] = !state.marked[q.id];
+  saveState();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("modeSelect").addEventListener("change", (e) => {
+  state.mode = e.target.value;
+  saveState();
+  updateTimerUI();
+  renderQuestion();
+  renderPalette();
+});
+document.getElementById("schemeSelect").addEventListener("change", (e) => {
+  state.scheme = e.target.value;
+  saveState();
+  renderPalette();
+  if (state.submitted) showResults("all");
+});
+document.getElementById("elimModeBtn").addEventListener("click", () => {
+  state.elimToolMode = !state.elimToolMode;
+  saveState();
+  syncControls();
+});
+document.getElementById("timerBtn").addEventListener("click", () => {
+  state.timerPaused = !state.timerPaused;
+  updateTimerUI();
+});
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "dark" ? "light" : "dark";
+  saveState();
+  syncControls();
+});
+document.getElementById("submitTestBtn").addEventListener("click", () => {
+  if (state.submitted || confirm("Submit Test 13 and view detailed scorecard & explanations?")) {
+    submitTest();
+  }
+});
+document.getElementById("resetTestBtn").addEventListener("click", resetQuiz);
+document.getElementById("reattemptBtn").addEventListener("click", resetQuiz);
+document.getElementById("backToQuizBtn").addEventListener("click", () => {
+  document.getElementById("resultView").style.display = "none";
+  document.getElementById("quizView").style.display = "grid";
+  renderQuestion();
+  renderPalette();
+});
+document.querySelectorAll("#filterBar button").forEach(btn => {
+  btn.addEventListener("click", () => showResults(btn.dataset.filter));
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", (e) => {
+  if (document.getElementById("resultView").style.display === "block") return;
+  if (e.key === "ArrowRight") document.getElementById("nextBtn").click();
+  else if (e.key === "ArrowLeft") document.getElementById("prevBtn").click();
+  else if (e.key.toLowerCase() === "e") document.getElementById("elimModeBtn").click();
+  else if (["1","2","3","4"].includes(e.key)) {
+    selectOption(QUESTIONS[state.current].id, parseInt(e.key) - 1);
+  }
+});
+
+// Init
+syncControls();
+if (state.submitted) {
+  showResults("all");
+} else {
+  renderQuestion();
+  renderPalette();
+}
+</script>
+</body>
+</html>
